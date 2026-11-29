@@ -34,14 +34,16 @@ _Describe the high-level user-facing capabilities of this app once they exist._
 
 ## User preferences
 
-- Build one approved phase at a time and stop after each phase for review. Phase 1 was approved; later phases require approval.
+- Build one approved phase at a time and stop after each phase for review. The user accepted Phase 1 and authorized Phase 2. Phases 3 and 4 require approval.
 - Phase 1: tokens, fonts, theme toggle, SVG logo, floating navbar, hero, footer, routing.
 - Phase 2: brands marquee, work grid, project template with all block types, Insutech case study.
 - Phase 3: testimonials, about and identity bento, teaching, AI products, philosophy, contact.
 - Phase 4: motion, responsive/accessibility/SEO polish, performance check, deployment.
 - Static frontend only: no backend, database, authentication, CMS, or analytics.
 - Content belongs in typed data files; UI labels go through an English-only i18n layer. Use logical CSS properties to prepare for future Arabic without loading Arabic fonts.
+- Adding a case study must require adding only one object to `projects.ts`, never component, routing, or filter edits.
 - Use supplied brand assets and facts. Missing content must be marked `[ADD]`; never invent testimonials, client names, social profiles, or impact results.
+- Brands: show only the eight supplied client logos in one row, with legible light/dark artwork. No text-only brands or unprovided logos.
 
 ## Gotchas
 

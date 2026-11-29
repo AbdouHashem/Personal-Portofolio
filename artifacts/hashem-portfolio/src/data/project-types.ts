@@ -1,0 +1,78 @@
+/**
+ * Case-study content model. Every project page, card, filter and
+ * "other projects" link is derived from these types — see docs/AUTHORING-PROJECTS.md.
+ * Any text may contain the literal token [ADD] (or [ADD something]); it renders highlighted.
+ */
+
+export interface ProjectImage {
+  src: string;
+  /** Describe what the image shows, not what it is ("Mega menu grouped by business line"). */
+  alt: string;
+  caption?: string;
+}
+
+/** Backdrop used behind contained (non-photographic) imagery. */
+export type Tone = 'ink' | 'paper' | 'surface' | 'accent';
+
+export interface CoverImage extends ProjectImage {
+  /** 'cover' crops to fill; 'contain' floats the artwork on the tone backdrop. */
+  fit: 'cover' | 'contain';
+  tone: Tone;
+}
+
+export type Block =
+  | { type: 'heading'; text: string }
+  | { type: 'paragraph'; text: string }
+  | { type: 'list'; items: string[]; ordered?: boolean }
+  | { type: 'chips'; label?: string; items: string[] }
+  | { type: 'image'; image: ProjectImage; tone?: Tone }
+  | { type: 'twoUp'; images: [ProjectImage, ProjectImage]; tone?: Tone }
+  | { type: 'gallery'; images: ProjectImage[]; tone?: Tone }
+  | { type: 'fullBleed'; image: ProjectImage; tone?: Tone }
+  | { type: 'quote'; text: string; attribution: string }
+  | { type: 'callout'; label?: string; text: string }
+  | { type: 'numbers'; items: { value: string; label: string }[] }
+  /** A stepped hierarchy, e.g. an information-architecture path. */
+  | { type: 'path'; items: { label: string; optional?: boolean }[]; caption?: string }
+  /** embedUrl must be a real embeddable URL. Use null until one exists — never a made-up link. */
+  | { type: 'video'; title: string; embedUrl: string | null; caption?: string };
+
+export type BlockType = Block['type'];
+
+export interface ProjectSection {
+  /** Anchor id, unique within the project ("context"). */
+  id: string;
+  /** Short label used in the numbered kicker and contents rail ("Context"). */
+  label: string;
+  /** Section headline, written as a short question. */
+  question: string;
+  /** 2–3 lines that answer the question before the visuals. */
+  intro: string;
+  blocks: Block[];
+}
+
+export interface ProjectMeta {
+  role: string;
+  timeline: string;
+  team: string;
+  domain: string;
+  tools: string[];
+}
+
+export interface Project {
+  /** URL segment: /work/:slug. Lowercase, hyphenated, unique. */
+  slug: string;
+  title: string;
+  /** One line under the page title and in the meta description. */
+  summary: string;
+  /** Two short lines for the home-page card. */
+  description: string;
+  /** 2–3 chips. Also feed the home-page filter row automatically. */
+  categories: string[];
+  cover: CoverImage;
+  meta: ProjectMeta;
+  /** Context → Problem → Process → Solution → Impact. Empty array = "being written" page. */
+  sections: ProjectSection[];
+  /** True while the entry is a labelled placeholder. */
+  placeholder?: boolean;
+}

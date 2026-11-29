@@ -1,6 +1,6 @@
 import { useTranslation } from 'react-i18next';
 
-interface Props { id: 'work' | 'about'; phase: 2 | 3; index: string; tone?: 'bg' | 'surface' }
+interface Props { id: 'about'; phase: 3; index: string; tone?: 'bg' | 'surface' }
 
 /** Honest anchor target for sections scheduled in a later build phase. */
 export function PhasePlaceholder({ id, phase, index, tone = 'bg' }: Props) {

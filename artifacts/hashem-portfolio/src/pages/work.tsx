@@ -1,23 +1,145 @@
+import { useMemo, useState } from 'react';
 import { Link, useParams } from 'react-router-dom';
 import { useTranslation } from 'react-i18next';
-import { ArrowLeft, ArrowRight } from 'lucide-react';
+import { ArrowLeft, Maximize2 } from 'lucide-react';
 import { useMeta } from '@/components/site/use-meta';
-import { useSectionNav } from '@/lib/use-section-nav';
+import { getOtherProjects, getProject, projects } from '@/data/projects';
+import type { Project, ProjectImage } from '@/data/project-types';
+import { BlockView } from '@/components/work/blocks';
+import { Lightbox } from '@/components/work/lightbox';
+import { ProjectCard } from '@/components/work/project-card';
+import { AddText } from '@/lib/add-text';
+import NotFound from '@/pages/not-found';
 
-export default function WorkPlaceholder() {
+/** Cover first, then every image in reading order — the lightbox sequence. */
+function collectImages(p: Project): ProjectImage[] {
+  const out: ProjectImage[] = [p.cover];
+  for (const s of p.sections) for (const b of s.blocks) {
+    if (b.type === 'image' || b.type === 'fullBleed') out.push(b.image);
+    else if (b.type === 'twoUp' || b.type === 'gallery') out.push(...b.images);
+  }
+  return out;
+}
+
+export default function WorkPage() {
   const { slug = '' } = useParams();
+  const project = getProject(slug);
+  if (!project) return <NotFound />;
+  return <CaseStudy key={project.slug} project={project} />;
+}
+
+function CaseStudy({ project }: { project: Project }) {
   const { t } = useTranslation();
-  const go = useSectionNav();
-  useMeta(t('meta.work'));
+  useMeta(t('meta.project', { title: project.title }), project.summary);
+  const images = useMemo(() => collectImages(project), [project]);
+  const [active, setActive] = useState<number | null>(null);
+  // Index by object identity so a file reused in two blocks still opens the right slot.
+  const open = (img: ProjectImage) => setActive(images.indexOf(img));
+  const others = getOtherProjects(project.slug);
+  const number = String(projects.indexOf(project) + 1).padStart(2, '0');
+
+  const meta: [string, string][] = [
+    [t('case.role'), project.meta.role],
+    [t('case.timeline'), project.meta.timeline],
+    [t('case.team'), project.meta.team],
+    [t('case.domain'), project.meta.domain],
+    [t('case.tools'), project.meta.tools.join(' · ')],
+  ];
+
   return (
-    <section className="container-site flex min-h-[80dvh] flex-col justify-center pb-24 pt-36">
-      <Link to="/" className="chip self-start" data-testid="link-back-home"><ArrowLeft size={16} className="arrow" aria-hidden /> {t('work.back')}</Link>
-      <p className="kicker mt-16">{t('work.kicker')} · /{slug}</p>
-      <h1 className="display mt-5 max-w-[16ch] text-[clamp(2.75rem,7vw,5.5rem)]">{t('work.title')}</h1>
-      <p className="mt-6 max-w-[54ch] text-lg text-[var(--muted-c)]">{t('work.body', { slug })}</p>
-      <button type="button" onClick={() => go('contact')} className="btn-primary mt-10 self-start" data-testid="button-ask-project">
-        {t('work.ask')} <ArrowRight size={18} className="arrow" aria-hidden />
-      </button>
-    </section>
+    <article data-testid={'page-project-' + project.slug}>
+      <Link to="/#work" className="back-sticky chip" data-testid="link-back-sticky" aria-label={t('case.back')}>
+        <ArrowLeft size={16} className="arrow" aria-hidden /> <span className="hidden sm:inline">{t('case.backShort')}</span>
+      </Link>
+
+      <header className="relative overflow-hidden">
+        <div aria-hidden className="kufic-grid pointer-events-none absolute inset-0" />
+        <div className="container-site relative pb-12 pt-32 md:pt-40">
+          <Link to="/#work" className="link-u inline-flex items-center gap-2 text-[var(--muted-c)] hover:text-[var(--text)]" data-testid="link-back-home">
+            <ArrowLeft size={16} className="arrow" aria-hidden /> {t('case.back')}
+          </Link>
+          <p className="kicker mt-12 flex items-center gap-3">
+            <span>{t('case.kicker')} {number}</span>
+            {project.placeholder && <span className="todo normal-case tracking-normal">{t('case.placeholder')}</span>}
+          </p>
+          <h1 className="display mt-5 max-w-[15ch] text-[clamp(2.75rem,8vw,6.25rem)] leading-[1.02]" data-testid="text-project-title">
+            <AddText text={project.title} />
+          </h1>
+          <p className="mt-6 max-w-[48ch] text-[clamp(1.125rem,1.8vw,1.375rem)] text-[var(--soft)]"><AddText text={project.summary} /></p>
+          <dl className="mt-10 flex flex-wrap gap-2">
+            {meta.map(([k, v]) => (
+              <div key={k} className="chip chip-meta" data-testid={'meta-' + k.toLowerCase()}>
+                <dt className="text-[var(--muted-c)]">{k}</dt><dd className="font-semibold"><AddText text={v} /></dd>
+              </div>
+            ))}
+          </dl>
+        </div>
+      </header>
+
+      <div className="container-wide">
+        <button type="button" onClick={() => setActive(0)} className={'case-cover tone-' + project.cover.tone} aria-label={t('lightbox.open', { alt: project.cover.alt })} data-testid="button-cover">
+          <img src={project.cover.src} alt={project.cover.alt} fetchPriority="high"
+            className={'size-full ' + (project.cover.fit === 'contain' ? 'object-contain p-[5%]' : 'object-cover')} />
+          <span className="figure-zoom" aria-hidden><Maximize2 size={16} /></span>
+        </button>
+      </div>
+
+      {project.sections.length === 0 ? (
+        <section className="container-site py-24">
+          <div className="callout max-w-3xl">
+            <span className="pixel-divider" aria-hidden><span /><span /><span /></span>
+            <p className="display mt-4 text-[clamp(1.5rem,3vw,2.25rem)]">{t('case.writingTitle')}</p>
+            <p className="mt-3 opacity-80">{t('case.writingBody')}</p>
+          </div>
+        </section>
+      ) : (
+        <div className="container-site grid gap-12 py-[clamp(4rem,8vw,7rem)]">
+          <nav aria-label={t('case.contents')} className="hidden lg:block">
+            <ol className="flex flex-wrap gap-3 text-sm">
+              {project.sections.map((s, i) => (
+                <li key={s.id}>
+                  <a href={'#' + s.id} className="toc-link" data-testid={'link-toc-' + s.id}>
+                    <span className="tabular-nums text-[var(--accent-c)]">{String(i + 1).padStart(2, '0')}</span> {s.label}
+                  </a>
+                </li>
+              ))}
+            </ol>
+          </nav>
+          <div className="grid min-w-0 gap-[clamp(5rem,10vw,8rem)]">
+            {project.sections.map((s, i) => (
+              <section key={s.id} id={s.id} aria-labelledby={s.id + '-q'} className="case-section">
+                <p className="kicker flex items-center gap-3">
+                  <span className="tabular-nums">{String(i + 1).padStart(2, '0')}</span>
+                  <span className="h-px w-8 bg-[var(--accent-c)]" aria-hidden />
+                  <span>{s.label}</span>
+                </p>
+                <h2 id={s.id + '-q'} className="display mt-4 text-[clamp(2.25rem,5vw,3.5rem)]"><AddText text={s.question} /></h2>
+                <p className="mt-5 max-w-[58ch] text-lg text-[var(--soft)]"><AddText text={s.intro} /></p>
+                <div className="mt-10 grid gap-10">
+                  {s.blocks.map((b, j) => <BlockView key={j} block={b} open={open} />)}
+                </div>
+              </section>
+            ))}
+          </div>
+        </div>
+      )}
+
+      <section aria-labelledby="others-title" className="border-t border-[var(--line)] bg-[var(--surface)]">
+        <div className="container-site py-[clamp(4.5rem,9vw,7rem)]">
+          <div className="flex flex-wrap items-end justify-between gap-6">
+            <h2 id="others-title" className="display text-[clamp(2rem,4.4vw,3rem)]">{t('case.others')}</h2>
+            <Link to="/#work" className="chip" data-testid="link-all-work">{t('case.allWork')}</Link>
+          </div>
+          <ul className="mt-12 grid gap-10 md:grid-cols-2">
+            {others.map((p) => <li key={p.slug}><ProjectCard project={p} index={projects.indexOf(p)} size="sm" /></li>)}
+          </ul>
+          <Link to="/" className="btn-primary mt-16" data-testid="link-back-home-bottom">
+            <ArrowLeft size={18} className="arrow" aria-hidden /> {t('case.backHome')}
+          </Link>
+        </div>
+      </section>
+
+      <Lightbox images={images} index={active} onChange={setActive} onClose={() => setActive(null)} />
+    </article>
   );
 }
