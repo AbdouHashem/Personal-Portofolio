@@ -1,4 +1,4 @@
-import portrait from '@/assets/portrait.webp';
+import portrait from '@/assets/portrait-cutout.webp';
 
 export type IdentityIcon = 'science' | 'code' | 'volunteer' | 'teacher' | 'calligraphy' | 'trainer' | 'values' | 'hobbies';
 
@@ -46,8 +46,8 @@ export const identity: Identity = {
     portrait: {
       src: portrait,
       alt: 'Abdulrahman M. Hashem smiling, wearing a black shirt.',
-      width: 800,
-      height: 800,
+      width: 900,
+      height: 900,
     },
   },
   tiles: [
