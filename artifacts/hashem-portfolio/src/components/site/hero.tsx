@@ -54,18 +54,6 @@ export function Hero() {
                 <Intro text={identity.intro} />
               </p>
             </div>
-            <div className="flex flex-col items-start gap-5 md:col-span-5 md:items-end">
-              {identity.available && (
-                <span className="chip chip-quiet" data-testid="status-availability">
-                  <span className="status-dot" aria-hidden /> <span className="text-[var(--text)]">{t('hero.available')}</span>
-                </span>
-              )}
-              <div className="flex flex-wrap gap-3">
-                <button type="button" onClick={() => go('contact')} className="chip min-h-[3.25rem] px-6" data-testid="button-say-hello">
-                  {t('hero.sayHello')}
-                </button>
-              </div>
-            </div>
           </motion.div>
         </div>
 
