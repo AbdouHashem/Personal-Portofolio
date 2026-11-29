@@ -28,7 +28,7 @@ export function IdentityBento() {
   return (
     <div id="identity" className="container-site pb-[clamp(5rem,10vw,8rem)]" data-marquee-paused={paused}>
       <div className="mb-6 flex items-center justify-between gap-6">
-        <p className="kicker">{t('story.identityKicker')}</p>
+        <h3 className="display whitespace-pre-line text-[clamp(1.25rem,4.2vw,3rem)]">{t('story.identityKicker')}</h3>
         <button type="button" className="lb-btn motion-reduce:hidden" onClick={() => setPaused(!paused)}
           aria-label={t(paused ? 'story.identityResume' : 'story.identityPause')} aria-pressed={paused}>
           {paused ? <Play size={18} aria-hidden /> : <Pause size={18} aria-hidden />}
