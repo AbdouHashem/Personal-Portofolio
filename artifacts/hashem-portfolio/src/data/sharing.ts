@@ -35,7 +35,7 @@ export interface SharingPlace {
 }
 
 export const sharingHeader = {
-  headline: 'What I learn, I share.',
+  headline: 'Sharing What I Know',
   paragraph:
     'Alongside designing products, I share what I learn through trainings, live talks and communities. I enjoy making ideas clear and helping others build the confidence to make their own design decisions.',
 };
