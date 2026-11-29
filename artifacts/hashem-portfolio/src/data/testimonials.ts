@@ -14,6 +14,7 @@ export interface Testimonial {
   featured?: boolean;
   /** Display initials until permission to show the full name is confirmed. */
   nameConfirmed?: boolean;
+  hidden?: boolean;
 }
 
 /** Supplied recommendations, preserved in the authors' own words. */
@@ -46,46 +47,46 @@ I'm glad to be working alongside him and I'm looking forward to seeing how much 
   { id: 'placeholder-4', quote: null, name: '[ADD] Name', role: '[ADD] Role', company: '[ADD] Company' },
 ];
 
-/** Supplied English translations. Personal names await display consent; render initials until confirmed. */
+/** Supplied English translations. Named entries are shown; anonymous entries are retained for later. */
 export const studentTestimonials: Testimonial[] = [
   {
-    id: 'st-1', name: 'Mohrail Magdy', role: 'Training participant [CONFIRM]', company: '',
+    id: 'st-1', name: 'Mohrail Magdy', role: 'Training participant', company: '',
     quote: 'We are truly happy to have met you. Thank you for your time and effort, and for your cooperation. All of us benefited. You never held back any information from anyone, even the simplest, and you were with us step by step. Creativa Center really made the best choice.',
-    source: 'student', featured: true, nameConfirmed: false,
+    source: 'student', featured: true, nameConfirmed: true,
   },
   {
-    id: 'st-2', name: 'N. Kamal', role: 'Training participant [CONFIRM]', company: '',
+    id: 'st-2', name: 'N. Kamal', role: 'Training participant', company: '',
     quote: 'Thank you so much for your effort and everything you taught us. I hope there will be another round, God willing, to continue this track with you again.',
-    source: 'student', featured: true, nameConfirmed: false,
+    source: 'student', featured: true, nameConfirmed: true,
   },
   {
-    id: 'st-3', name: 'Tasneem Emad Eldeen', role: 'Training participant [CONFIRM]', company: '',
+    id: 'st-3', name: 'Tasneem Emad Eldeen', role: 'Training participant', company: '',
     quote: 'Thank you so much for your effort. The atmosphere was lovely and relaxed, and may God grant us all success.',
-    source: 'student', nameConfirmed: false,
+    source: 'student', nameConfirmed: true,
   },
   {
-    id: 'st-4', name: 'Kholoud Magdy Asc', role: 'Training participant [CONFIRM]', company: '',
+    id: 'st-4', name: 'Kholoud Magdy Asc', role: 'Training participant', company: '',
     quote: 'Thank you, and thanks for your effort and cooperation with us.',
-    source: 'student', nameConfirmed: false,
+    source: 'student', nameConfirmed: true,
   },
   {
-    id: 'st-5', name: 'AbuTalep', role: 'Training participant [CONFIRM]', company: '',
+    id: 'st-5', name: 'AbuTalep', role: 'Training participant', company: '',
     quote: 'Thank you so much for your efforts with us.',
-    source: 'student', nameConfirmed: false,
+    source: 'student', nameConfirmed: true,
   },
   {
     id: 'st-6', name: 'Training participant', role: '', company: '',
     quote: 'Truly an enjoyable experience. Thank you all.',
-    source: 'student',
+    source: 'student', hidden: true,
   },
   {
     id: 'st-7', name: 'Training participant', role: '', company: '',
     quote: 'The session was enjoyable.',
-    source: 'student',
+    source: 'student', hidden: true,
   },
   {
     id: 'st-8', name: 'Training participant', role: '', company: '',
     quote: 'The session was lovely.',
-    source: 'student',
+    source: 'student', hidden: true,
   },
 ];

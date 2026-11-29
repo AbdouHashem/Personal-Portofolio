@@ -62,7 +62,7 @@
   #teaching .sh-voices-featured > li { inline-size: auto; }
 }
 #teaching .sh-voice {
-  display: flex; flex-direction: column; inline-size: 100%; padding: 1.5rem; border-radius: 20px;
+  display: flex; flex-direction: column; inline-size: 100%; min-block-size: 20rem; padding: 1.75rem; border-radius: 20px;
   border: 1px solid var(--line); background: color-mix(in srgb, var(--card-c) 55%, transparent);
 }
 #teaching .sh-voice.is-featured { padding: clamp(1.75rem, 3.5vw, 2.75rem); border-style: solid; background: var(--card-c); }

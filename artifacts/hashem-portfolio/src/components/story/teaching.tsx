@@ -3,6 +3,7 @@ import { ArrowUpRight } from 'lucide-react';
 import { sharingHeader, sharingPlaces, sharingUi, sharingVoices, sharingWall, type PlaceId, type SharingPlace } from '@/data/sharing';
 import { studentTestimonials, type Testimonial } from '@/data/testimonials';
 import { SharingLightbox } from './sharing-lightbox';
+import { SnapRail } from './snap-rail';
 import './sharing.css';
 
 const placeById = (id: PlaceId) => sharingPlaces.find((p) => p.id === id)!;
@@ -48,27 +49,21 @@ function PlaceCard({ place, onOpen }: { place: SharingPlace; onOpen: (p: Sharing
   );
 }
 
-function Voice({ item, featured }: { item: Testimonial; featured: boolean }) {
+function Voice({ item }: { item: Testimonial }) {
   const anon = !item.name.trim() || isPending(item.name) || item.name === sharingVoices.anonymousName;
   const name = anon ? sharingVoices.anonymousName
     : item.nameConfirmed === false ? initials(item.name).split('').join('. ') + '.' : item.name;
   const meta = item.role && !isPending(item.role) ? item.role : '';
-  const creativa = placeById('creativa').gallery.find((g) => g.id === 'creativa-logo')!;
   return (
-    <figure className={'sh-voice' + (featured ? ' is-featured' : '')} data-testid={'card-voice-' + item.id}>
+    <figure className="sh-voice" data-testid={'card-voice-' + item.id}>
       <div className="flex items-start justify-between gap-4">
         <span className="sh-marks" aria-hidden>&ldquo;</span>
-        {item.id === sharingVoices.logoQuoteId && (
-          <span className="sh-logo-tile" title={sharingVoices.featuredLogoCaption}>
-            <img src={creativa.src} alt={sharingVoices.featuredLogoAlt} width={64} height={64} loading="lazy" />
-          </span>
-        )}
       </div>
       <blockquote className="mt-4 flex-1">
         {item.quote ? (
-          <p className={featured ? 'text-2xl leading-snug' : 'text-lg leading-relaxed'}>{item.quote}</p>
+          <p className="text-lg leading-relaxed">{item.quote}</p>
         ) : (
-          <p className={'leading-relaxed text-[var(--muted-c)] ' + (featured ? 'text-xl' : '')}>
+          <p className="leading-relaxed text-[var(--muted-c)]">
             <span className="todo">{sharingVoices.quoteMissing}</span> {sharingVoices.quoteMissingBody}
           </p>
         )}
@@ -124,16 +119,13 @@ export function Teaching() {
 
         <div id="sharing-voices" data-reveal className="mt-20">
           <h3 className="font-[family-name:var(--font-display)] text-2xl font-extrabold tracking-[-.01em]">{sharingVoices.title}</h3>
-          <ul className="sh-voices sh-voices-featured mt-6" aria-label={sharingVoices.featuredLabel} tabIndex={0} data-testid="list-voices-featured">
-            {studentTestimonials.filter((item) => item.featured).map((item) => (
-              <li key={item.id}><Voice item={item} featured /></li>
-            ))}
-          </ul>
-          <ul className="sh-voices mt-6" aria-label={sharingVoices.railLabel} tabIndex={0} data-testid="list-voices">
-            {studentTestimonials.filter((item) => !item.featured).map((item) => (
-              <li key={item.id}><Voice item={item} featured={false} /></li>
-            ))}
-          </ul>
+          <div className="mt-6">
+            <SnapRail label={sharingVoices.railLabel} id="rail-students">
+              {studentTestimonials.filter((item) => !item.hidden && item.name.trim() && !isPending(item.name) && item.name !== sharingVoices.anonymousName).map((item) => (
+                <div key={item.id} data-rail-item className="snap-item"><Voice item={item} /></div>
+              ))}
+            </SnapRail>
+          </div>
         </div>
       </div>
       {open && <SharingLightbox place={open.place} startIndex={open.index} onClose={() => setOpen(null)} />}
