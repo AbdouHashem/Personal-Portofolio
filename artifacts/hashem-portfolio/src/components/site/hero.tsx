@@ -45,7 +45,7 @@ export function Hero() {
               <p className="font-[family-name:var(--font-display)] text-[clamp(1.5rem,3vw,2.375rem)] leading-tight font-light tracking-[-0.01em] text-[var(--soft)]" data-testid="text-hero-role">
                 {identity.role}
               </p>
-              <SocialIcons className="mt-3" />
+              <SocialIcons className="mt-8" />
             </div>
           </motion.div>
         </div>
