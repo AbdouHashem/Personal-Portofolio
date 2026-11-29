@@ -1,4 +1,4 @@
-import type { Testimonial } from './testimonials';
+import { studentTestimonials, type Testimonial } from './testimonials';
 
 export interface Initiative {
   id: string;
@@ -23,9 +23,5 @@ export const teaching: Teaching = {
     { id: 'ti-2', name: '[ADD] Initiative or program', role: '[ADD] Role', year: '[ADD]', learners: null },
     { id: 'ti-3', name: '[ADD] Initiative or program', role: '[ADD] Role', year: '[ADD]', learners: null },
   ],
-  studentTestimonials: [
-    { id: 'st-1', quote: null, name: '[ADD] Student', role: '[ADD] Program', company: '[ADD] Year' },
-    { id: 'st-2', quote: null, name: '[ADD] Student', role: '[ADD] Program', company: '[ADD] Year' },
-    { id: 'st-3', quote: null, name: '[ADD] Student', role: '[ADD] Program', company: '[ADD] Year' },
-  ],
+  studentTestimonials,
 };

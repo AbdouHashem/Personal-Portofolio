@@ -41,3 +41,10 @@ I'm glad to be working alongside him and I'm looking forward to seeing how much 
   { id: 'placeholder-3', quote: null, name: '[ADD] Name', role: '[ADD] Role', company: '[ADD] Company' },
   { id: 'placeholder-4', quote: null, name: '[ADD] Name', role: '[ADD] Role', company: '[ADD] Company' },
 ];
+
+/** Training participant voices for the Sharing knowledge section. Quotes stay null until real words are supplied. */
+export const studentTestimonials: Testimonial[] = [
+  { id: 'st-1', quote: null, name: '[ADD] Student', role: '[ADD] Program', company: '[ADD] Year' },
+  { id: 'st-2', quote: null, name: '[ADD] Student', role: '[ADD] Program', company: '[ADD] Year' },
+  { id: 'st-3', quote: null, name: '[ADD] Student', role: '[ADD] Program', company: '[ADD] Year' },
+];
