@@ -23,8 +23,8 @@ export default function Home() {
       <Hero />
       <BrandsMarquee />
       <WorkSection />
-      <KindWords />
       <About after={SHOW_IDENTITY_SLIDER ? <IdentityBento /> : undefined} />
+      <KindWords />
       <Teaching />
       <BuildingWithAi />
       <Philosophy />
