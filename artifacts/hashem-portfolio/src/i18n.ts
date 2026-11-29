@@ -40,6 +40,8 @@ const en = {
     quoteMissing: '[ADD] Real quote.',
     quoteMissingBody: 'Add an approved quote in the person’s own words.',
     identityKicker: 'Who I am, in tiles',
+    identityPause: 'Pause identity cards',
+    identityResume: 'Resume identity cards',
     teachKicker: 'Teaching and mentoring',
     teachTitle: 'The part of the work I care about most.',
     colInitiative: 'Initiative', colRole: 'Role', colYear: 'Year', colLearners: 'Learners',

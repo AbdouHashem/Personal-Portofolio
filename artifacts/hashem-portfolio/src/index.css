@@ -517,21 +517,14 @@ a.social-circle:hover { transform: translateY(-2px); }
 }
 .is-empty .quote-avatar { background: transparent; border: 1px dashed var(--line); }
 
-.identity-strip {
-  display: flex; align-items: stretch; gap: .75rem; overflow-x: auto;
-  scroll-snap-type: x proximity; scroll-padding-inline: 1px; overscroll-behavior-inline: contain;
-  padding: 1px 1px .75rem; scrollbar-width: thin; scrollbar-color: var(--line) transparent;
-  border-radius: 14px;
-}
 .bento-tile {
-  display: grid; grid-template-columns: 2rem minmax(0, 1fr); align-content: center; align-items: start; gap: .65rem;
-  flex: 0 0 13.5rem; min-block-size: 5.5rem; padding: .85rem;
-  border-radius: 14px; border: 1px solid var(--line); background: var(--surface); color: var(--text);
-  scroll-snap-align: start;
+  display: flex; flex-direction: column; align-items: flex-start; gap: 1rem;
+  flex: 0 0 clamp(18rem, 28vw, 22rem); min-block-size: 10.5rem; padding: 1.25rem;
+  border-radius: 1rem; border: 1px solid var(--line); background: var(--surface); color: var(--text);
 }
 .bento-tile.is-empty { border-style: dashed; background: transparent; }
 .bento-icon {
-  display: grid; place-items: center; inline-size: 2rem; block-size: 2rem; border-radius: 8px;
+  display: grid; place-items: center; inline-size: 2.5rem; block-size: 2.5rem; border-radius: 10px;
   background: color-mix(in srgb, var(--accent-c) 14%, transparent); color: var(--accent-c);
 }
 .bento-note { color: var(--muted-c); }
