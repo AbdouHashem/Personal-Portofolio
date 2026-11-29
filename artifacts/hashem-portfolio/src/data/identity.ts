@@ -39,8 +39,9 @@ export const identity: Identity = {
   available: true,
   about: {
     paragraphs: [
-      'I’m a UI/UX designer with over four years of experience. Design is more than my career—it shapes how I think, see the world, and approach everyday life.',
-      'I’m always learning and putting new skills into practice to create intuitive, useful, and enjoyable products that make life simpler. My process is about finding the right balance between what people need and what a business wants to achieve.',
+      "I'm a Product Designer with 4+ years of experience turning complex problems into intuitive digital experiences.",
+      "With a background in Mathematics and Computer Science, I bring analytical thinking and a user-centered mindset to every project. I've worked across different industries, collaborating with teams to transform business requirements and user needs into meaningful products.",
+      'Beyond design, I enjoy teaching, exploring emerging technologies, and experimenting with AI to turn ideas into working products.',
     ],
     portrait: {
       src: portrait,
