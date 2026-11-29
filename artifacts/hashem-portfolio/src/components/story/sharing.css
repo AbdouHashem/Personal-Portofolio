@@ -54,16 +54,16 @@
 #teaching .sh-carousel-slide { flex: 0 0 100%; min-inline-size: 0; block-size: 100%; scroll-snap-align: start; cursor: zoom-in; }
 #teaching .sh-carousel-slide img { inline-size: 100%; block-size: 100%; object-fit: cover; }
 #teaching .sh-carousel-slide:focus-visible { outline: 3px solid var(--accent-c); outline-offset: -4px; }
-#teaching .sh-carousel-dots {
-  position: absolute; inset-block-end: .5rem; inset-inline-start: 50%; transform: translateX(-50%);
-  display: flex; padding-inline: .125rem; border-radius: 999px;
-  background: color-mix(in srgb, var(--ink) 24%, transparent);
+#teaching .sh-carousel-controls {
+  position: absolute; inset-block-end: .75rem; inset-inline-end: .75rem;
+  display: flex; align-items: center; border-radius: 999px; color: var(--on-accent-surface);
+  background: color-mix(in srgb, var(--ink) 65%, transparent);
   -webkit-backdrop-filter: blur(6px); backdrop-filter: blur(6px);
 }
-#teaching .sh-carousel-dot { display: grid; place-items: center; inline-size: 1.75rem; block-size: 2rem; border-radius: 999px; }
-#teaching .sh-carousel-dot span { inline-size: .375rem; block-size: .375rem; border-radius: 999px; background: color-mix(in srgb, var(--on-accent-surface) 65%, transparent); }
-#teaching .sh-carousel-dot[aria-pressed='true'] span { inline-size: 1rem; background: var(--accent-c); }
-#teaching .sh-carousel-dot:focus-visible { outline: 2px solid var(--accent-c); outline-offset: -2px; }
+#teaching .sh-carousel-arrow { display: grid; place-items: center; inline-size: 2rem; block-size: 2rem; border-radius: 999px; }
+#teaching .sh-carousel-arrow:hover { background: color-mix(in srgb, var(--on-accent-surface) 12%, transparent); }
+#teaching .sh-carousel-count { min-inline-size: 2.5rem; text-align: center; font-size: .75rem; font-weight: 500; font-variant-numeric: tabular-nums; white-space: nowrap; }
+#teaching .sh-carousel-arrow:focus-visible { outline: 2px solid var(--accent-c); outline-offset: -2px; }
 @media (min-width: 768px) {
   #teaching .sh-card-live { grid-column: 1 / -1; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); }
   #teaching .sh-card-live .sh-cover { aspect-ratio: auto; min-block-size: 18rem; }

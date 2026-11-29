@@ -1,12 +1,14 @@
-import { useRef, useState } from 'react';
+import { useId, useRef, useState } from 'react';
+import { ChevronLeft, ChevronRight } from 'lucide-react';
 import { sharingUi, type SharingImage, type SharingPlace } from '@/data/sharing';
 
-/** Manual photo carousel: native touch scrolling, keyboard navigation, and clickable dots. */
+/** Manual photo carousel with native touch scrolling and compact counter controls. */
 export function SharingCarousel({ place, onOpen }: {
   place: SharingPlace;
   onOpen: (place: SharingPlace, index: number) => void;
 }) {
   const track = useRef<HTMLDivElement>(null);
+  const trackId = useId();
   const [active, setActive] = useState(0);
   const photos = place.gallery.filter((image) => image.fit === 'cover');
   const cover = photos.find((image) => image.id === place.coverId);
@@ -25,7 +27,7 @@ export function SharingCarousel({ place, onOpen }: {
 
   return (
     <div className="sh-carousel" role="region" aria-roledescription="carousel" aria-label={sharingUi.viewCover(place.name)}>
-      <div ref={track} className="sh-carousel-track"
+      <div ref={track} id={trackId} className="sh-carousel-track"
         onScroll={() => {
           const el = track.current;
           if (el?.clientWidth) setActive(Math.min(slides.length - 1, Math.round(Math.abs(el.scrollLeft) / el.clientWidth)));
@@ -45,14 +47,18 @@ export function SharingCarousel({ place, onOpen }: {
           </button>
         ))}
       </div>
-      <div className="sh-carousel-dots" aria-label={sharingUi.photoNavigation}>
-        {slides.map((image, index) => (
-          <button key={image.id} type="button" className="sh-carousel-dot"
-            aria-label={sharingUi.showPhoto(index + 1, slides.length)} aria-pressed={active === index}
-            onClick={() => go(index)} data-testid={'button-dot-' + image.id}>
-            <span aria-hidden />
-          </button>
-        ))}
+      <div className="sh-carousel-controls" role="group" aria-label={sharingUi.photoNavigation}>
+        <button type="button" className="sh-carousel-arrow" aria-label={sharingUi.prev} aria-controls={trackId}
+          onClick={() => go(active - 1)} data-testid="button-creativa-prev">
+          <ChevronLeft size={15} strokeWidth={1.75} aria-hidden className="rtl:rotate-180" />
+        </button>
+        <span className="sh-carousel-count" aria-live="polite" aria-atomic="true">
+          {sharingUi.counter(active + 1, slides.length)}
+        </span>
+        <button type="button" className="sh-carousel-arrow" aria-label={sharingUi.next} aria-controls={trackId}
+          onClick={() => go(active + 1)} data-testid="button-creativa-next">
+          <ChevronRight size={15} strokeWidth={1.75} aria-hidden className="rtl:rotate-180" />
+        </button>
       </div>
     </div>
   );
