@@ -11,6 +11,9 @@ import { Philosophy } from '@/components/story/philosophy';
 import { useMeta } from '@/components/site/use-meta';
 import { useReveal } from '@/lib/use-reveal';
 
+// Keep the identity slider available for a future revisit without rendering it.
+const SHOW_IDENTITY_SLIDER = false;
+
 export default function Home() {
   const { t } = useTranslation();
   useMeta(t('meta.home'));
@@ -21,7 +24,7 @@ export default function Home() {
       <BrandsMarquee />
       <WorkSection />
       <KindWords />
-      <About after={<IdentityBento />} />
+      <About after={SHOW_IDENTITY_SLIDER ? <IdentityBento /> : undefined} />
       <Teaching />
       <BuildingWithAi />
       <Philosophy />
