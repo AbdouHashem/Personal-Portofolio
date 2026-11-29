@@ -61,13 +61,15 @@
 #teaching .sh-carousel-slide img { inline-size: 100%; block-size: 100%; object-fit: cover; }
 #teaching .sh-carousel-slide:focus-visible { outline: 3px solid var(--accent-c); outline-offset: -4px; }
 #teaching .sh-carousel-dots {
-  position: absolute; inset-block-end: .25rem; inset-inline-start: 50%; transform: translateX(-50%);
-  display: flex; padding-inline: .25rem; border-radius: 999px;
-  background: color-mix(in srgb, var(--ink) 65%, transparent);
+  position: absolute; inset-block-end: .5rem; inset-inline-start: 50%; transform: translateX(-50%);
+  display: flex; padding-inline: .125rem; border-radius: 999px;
+  background: color-mix(in srgb, var(--ink) 24%, transparent);
+  -webkit-backdrop-filter: blur(6px); backdrop-filter: blur(6px);
 }
-#teaching .sh-carousel-dot { display: grid; place-items: center; inline-size: 2rem; block-size: 2.75rem; border-radius: 999px; }
-#teaching .sh-carousel-dot span { inline-size: .75rem; block-size: .75rem; border-radius: 50%; background: var(--on-accent-surface); }
-#teaching .sh-carousel-dot[aria-pressed='true'] span { background: var(--accent-c); box-shadow: 0 0 0 2px var(--ink); }
+#teaching .sh-carousel-dot { display: grid; place-items: center; inline-size: 1.75rem; block-size: 2rem; border-radius: 999px; }
+#teaching .sh-carousel-dot span { inline-size: .375rem; block-size: .375rem; border-radius: 999px; background: color-mix(in srgb, var(--on-accent-surface) 65%, transparent); }
+#teaching .sh-carousel-dot[aria-pressed='true'] span { inline-size: 1rem; background: var(--accent-c); }
+#teaching .sh-carousel-dot:focus-visible { outline: 2px solid var(--accent-c); outline-offset: -2px; }
 @media (min-width: 768px) {
   #teaching .sh-card-live { grid-column: 1 / -1; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); }
   #teaching .sh-card-live .sh-cover { aspect-ratio: auto; min-block-size: 18rem; }
