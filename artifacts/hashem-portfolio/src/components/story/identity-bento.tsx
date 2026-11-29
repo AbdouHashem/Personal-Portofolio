@@ -10,21 +10,19 @@ const icons: Record<IdentityIcon, LucideIcon> = {
 export function IdentityBento() {
   const { t } = useTranslation();
   return (
-    <div className="container-site pb-[clamp(5rem,10vw,8rem)]">
+    <div id="identity" className="container-site pb-[clamp(5rem,10vw,8rem)]">
       <p className="kicker">{t('story.identityKicker')}</p>
-      <ul className="mt-6 grid grid-cols-2 gap-3 md:gap-4 lg:grid-cols-5" aria-label={t('story.identityKicker')}>
-        {identity.tiles.map((tile, i) => {
+      <ul className="identity-strip mt-4" tabIndex={0} aria-label={t('story.identityKicker')}>
+        {identity.tiles.map((tile) => {
           const Icon = icons[tile.icon];
-          const accent = tile.id === 'calligrapher';
           return (
             <li key={tile.id}
-              className={'bento-tile' + (tile.size === 'wide' ? ' col-span-2' : '') + (accent ? ' is-accent' : '') + (tile.placeholder ? ' is-empty' : '')}
-              style={{ animationDelay: i * 60 + 'ms' }}
+              className={'bento-tile' + (tile.placeholder ? ' is-empty' : '')}
               data-testid={'tile-identity-' + tile.id}>
-              <span className="bento-icon" aria-hidden><Icon size={20} strokeWidth={1.75} /></span>
-              <span className="mt-auto block pt-10">
-                <span className="block font-[family-name:var(--font-display)] text-lg font-extrabold leading-tight tracking-[-.01em]">{tile.label}</span>
-                <span className={'mt-1.5 block text-sm ' + (tile.placeholder ? 'todo' : 'bento-note')}>{tile.note}</span>
+              <span className="bento-icon" aria-hidden><Icon size={16} strokeWidth={1.75} /></span>
+              <span className="block min-w-0">
+                <span className="block text-sm font-semibold leading-snug">{tile.label}</span>
+                <span className={'mt-1 block text-xs leading-relaxed ' + (tile.placeholder ? 'todo' : 'bento-note')}>{tile.note}</span>
               </span>
             </li>
           );

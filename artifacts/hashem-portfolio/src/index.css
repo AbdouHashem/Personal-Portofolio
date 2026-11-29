@@ -517,21 +517,24 @@ a.social-circle:hover { transform: translateY(-2px); }
 }
 .is-empty .quote-avatar { background: transparent; border: 1px dashed var(--line); }
 
-.bento-tile {
-  position: relative; display: flex; flex-direction: column; min-block-size: 11rem; padding: 1.35rem;
-  border-radius: 20px; border: 1px solid var(--line); background: var(--card-c); color: var(--text);
-  animation: fade-up .5s var(--ease) both; transition: transform .4s var(--ease), border-color .4s var(--ease);
+.identity-strip {
+  display: flex; align-items: stretch; gap: .75rem; overflow-x: auto;
+  scroll-snap-type: x proximity; scroll-padding-inline: 1px; overscroll-behavior-inline: contain;
+  padding: 1px 1px .75rem; scrollbar-width: thin; scrollbar-color: var(--line) transparent;
+  border-radius: 14px;
 }
-.bento-tile:hover { transform: translateY(-3px); border-color: color-mix(in srgb, var(--accent-c) 50%, var(--line)); }
-.bento-tile.is-accent { background: var(--card-c); border-color: var(--accent-c); color: var(--text); }
+.bento-tile {
+  display: grid; grid-template-columns: 2rem minmax(0, 1fr); align-content: center; align-items: start; gap: .65rem;
+  flex: 0 0 13.5rem; min-block-size: 5.5rem; padding: .85rem;
+  border-radius: 14px; border: 1px solid var(--line); background: var(--surface); color: var(--text);
+  scroll-snap-align: start;
+}
 .bento-tile.is-empty { border-style: dashed; background: transparent; }
 .bento-icon {
-  display: grid; place-items: center; inline-size: 2.75rem; block-size: 2.75rem; border-radius: 12px;
+  display: grid; place-items: center; inline-size: 2rem; block-size: 2rem; border-radius: 8px;
   background: color-mix(in srgb, var(--accent-c) 14%, transparent); color: var(--accent-c);
 }
-.is-accent .bento-icon { background: var(--accent-surface); color: var(--on-accent-surface); }
 .bento-note { color: var(--muted-c); }
-.is-accent .bento-note { color: var(--muted-c); }
 
 .teach-row { transition: background-color .3s var(--ease); }
 .teach-row:hover { background: color-mix(in srgb, var(--text) 3%, transparent); }
