@@ -57,6 +57,5 @@ export const identity: Identity = {
     { id: 'trainer', label: 'Trainer', note: 'Turns practice into programs.', icon: 'trainer', size: 'square' },
     { id: 'volunteer', label: 'Volunteer', note: 'Gives time where it counts.', icon: 'volunteer', size: 'square' },
     { id: 'values', label: 'Value driven', note: 'Work that is useful before it is shiny.', icon: 'values', size: 'wide' },
-    { id: 'hobbies', label: 'Hobbies', note: '[ADD] Hobbies', icon: 'hobbies', size: 'square', placeholder: true },
   ],
 };
