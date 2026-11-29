@@ -49,7 +49,7 @@ export function Hero() {
           </motion.div>
         </div>
 
-        <motion.div {...up(0.36)} className="flex flex-wrap items-center gap-3 border-t border-[var(--line)] pt-6 sm:pe-20">
+        <motion.div {...up(0.36)} className="flex flex-wrap items-center gap-3 pt-6 sm:pe-20">
           <SocialIcons className="sm:ms-auto" />
         </motion.div>
       </div>
