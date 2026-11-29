@@ -8,8 +8,8 @@ export const philosophy: Philosophy = {
   statement: 'Design is not a job. It is a way of seeing, and a philosophy of life:',
   emphasis: 'the constant balance between function and beauty.',
   principles: [
-    { id: 'p-1', title: 'I think beyond the interface', body: 'I start by understanding the problem, the people, and the business behind every product.' },
-    { id: 'p-2', title: 'I collaborate to create impact', body: 'I work with stakeholders, teams, and users to align needs and shape meaningful solutions.' },
-    { id: 'p-3', title: 'I build, iterate, and test', body: 'I turn ideas into prototypes, test them with users, and iterate based on what I learn.' },
+    { id: 'p-1', title: 'Look beyond the screen', body: 'My process starts with understanding the people, the problem, and the business before exploring solutions.' },
+    { id: 'p-2', title: 'Find direction together', body: 'Working with stakeholders, teams, and users turns different perspectives into a shared direction.' },
+    { id: 'p-3', title: 'Build, test, and iterate', body: 'I turn ideas into prototypes, learn from user feedback, and refine the solution with each round.' },
   ],
 };
