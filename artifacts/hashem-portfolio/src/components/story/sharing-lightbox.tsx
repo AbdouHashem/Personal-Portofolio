@@ -4,7 +4,7 @@ import { ChevronLeft, ChevronRight, X } from 'lucide-react';
 import { sharingUi, type SharingPlace } from '@/data/sharing';
 
 interface Props {
-  place: SharingPlace;
+  place: Pick<SharingPlace, 'name' | 'gallery'>;
   startIndex: number;
   onClose: () => void;
 }

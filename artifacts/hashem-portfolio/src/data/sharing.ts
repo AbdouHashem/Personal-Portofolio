@@ -17,8 +17,8 @@ export interface SharingImage {
   src: string;
   alt: string;
   caption: string;
-  width: number;
-  height: number;
+  width?: number;
+  height?: number;
   /** contain = never crop (posters, logos). */
   fit: 'cover' | 'contain';
 }

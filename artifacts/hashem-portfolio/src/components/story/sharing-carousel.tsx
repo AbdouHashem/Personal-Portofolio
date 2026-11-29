@@ -3,9 +3,10 @@ import { ChevronLeft, ChevronRight } from 'lucide-react';
 import { sharingUi, type SharingImage, type SharingPlace } from '@/data/sharing';
 
 /** Manual photo carousel with native touch scrolling and compact counter controls. */
-export function SharingCarousel({ place, onOpen }: {
-  place: SharingPlace;
-  onOpen: (place: SharingPlace, index: number) => void;
+export function SharingCarousel<T extends Pick<SharingPlace, 'name' | 'chipLabel' | 'gallery' | 'coverId'>>({ place, onOpen, testIdPrefix = 'creativa' }: {
+  place: T;
+  onOpen: (place: T, index: number) => void;
+  testIdPrefix?: string;
 }) {
   const track = useRef<HTMLDivElement>(null);
   const trackId = useId();
@@ -47,19 +48,19 @@ export function SharingCarousel({ place, onOpen }: {
           </button>
         ))}
       </div>
-      <div className="sh-carousel-controls" role="group" aria-label={sharingUi.photoNavigation}>
+      {slides.length > 1 && <div className="sh-carousel-controls" role="group" aria-label={sharingUi.photoNavigation}>
         <button type="button" className="sh-carousel-arrow" aria-label={sharingUi.prev} aria-controls={trackId}
-          onClick={() => go(active - 1)} data-testid="button-creativa-prev">
+          onClick={() => go(active - 1)} data-testid={'button-' + testIdPrefix + '-prev'}>
           <ChevronLeft size={15} strokeWidth={1.75} aria-hidden className="rtl:rotate-180" />
         </button>
         <span className="sh-carousel-count" aria-live="polite" aria-atomic="true">
           {sharingUi.counter(active + 1, slides.length)}
         </span>
         <button type="button" className="sh-carousel-arrow" aria-label={sharingUi.next} aria-controls={trackId}
-          onClick={() => go(active + 1)} data-testid="button-creativa-next">
+          onClick={() => go(active + 1)} data-testid={'button-' + testIdPrefix + '-next'}>
           <ChevronRight size={15} strokeWidth={1.75} aria-hidden className="rtl:rotate-180" />
         </button>
-      </div>
+      </div>}
     </div>
   );
 }

@@ -1,0 +1,34 @@
+#recognition .recognition-card {
+  transition: transform .5s var(--ease), box-shadow .5s var(--ease);
+}
+#recognition .recognition-card:hover, #recognition .recognition-card:focus-within {
+  transform: translateY(-4px);
+  box-shadow: 0 24px 48px -30px color-mix(in srgb, var(--accent-surface) 70%, transparent);
+}
+#recognition .recognition-result {
+  display: inline-flex; align-items: center; min-block-size: 2.5rem; padding-inline: .75rem;
+  border-radius: 999px; font-size: .8125rem; font-weight: 600;
+  background: var(--accent-surface); color: #fff;
+}
+#recognition .sh-carousel { position: relative; min-inline-size: 0; aspect-ratio: 2 / 1; background: var(--ink); }
+#recognition .sh-carousel-track {
+  position: absolute; inset: 0; display: flex; inline-size: 100%; block-size: 100%;
+  overflow-x: auto; scroll-snap-type: x mandatory; overscroll-behavior-x: contain; scrollbar-width: none;
+}
+#recognition .sh-carousel-track::-webkit-scrollbar { display: none; }
+#recognition .sh-carousel-slide { flex: 0 0 100%; min-inline-size: 0; block-size: 100%; scroll-snap-align: start; cursor: zoom-in; }
+#recognition .sh-carousel-slide img { inline-size: 100%; block-size: 100%; object-fit: cover; }
+#recognition .sh-carousel-slide:focus-visible { outline: 3px solid var(--accent-c); outline-offset: -4px; }
+#recognition .sh-carousel-controls {
+  position: absolute; inset-block-end: .75rem; inset-inline-end: .75rem;
+  display: flex; align-items: center; border-radius: 999px; color: var(--on-accent-surface);
+  background: color-mix(in srgb, var(--ink) 65%, transparent);
+  -webkit-backdrop-filter: blur(6px); backdrop-filter: blur(6px);
+}
+#recognition .sh-carousel-arrow { display: grid; place-items: center; inline-size: 2rem; block-size: 2rem; border-radius: 999px; }
+#recognition .sh-carousel-arrow:hover { background: color-mix(in srgb, var(--on-accent-surface) 12%, transparent); }
+#recognition .sh-carousel-count { min-inline-size: 2.5rem; text-align: center; font-size: .75rem; font-weight: 500; font-variant-numeric: tabular-nums; white-space: nowrap; }
+#recognition .sh-carousel-arrow:focus-visible { outline: 2px solid var(--accent-c); outline-offset: -2px; }
+@media (prefers-reduced-motion: reduce) {
+  #recognition .recognition-card { transform: none !important; transition: none; }
+}
