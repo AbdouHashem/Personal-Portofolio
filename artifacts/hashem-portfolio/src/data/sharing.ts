@@ -28,7 +28,6 @@ export interface SharingPlace {
 }
 
 export const sharingHeader = {
-  kicker: 'Sharing knowledge',
   headline: 'What I learn, I share.',
   paragraph:
     'Alongside designing products, I share what I learn through trainings, live talks and communities. I enjoy making ideas clear and helping others build the confidence to make their own design decisions.',
@@ -92,7 +91,7 @@ export const sharingPlaces: SharingPlace[] = [
     chips: ['Guest speaker', 'Live talk'],
     coverId: 'community-poster',
     text: 'Invited to present our graduation case study live: the full journey from problem to final solution, the challenges we faced, and how we overcame them.',
-    link: { label: 'Watch / Join', href: 'https://www.youtube.com/watch?v=ak1c9mO15Gs&t=1245s' },
+    link: { label: 'Watch', href: 'https://www.youtube.com/watch?v=ak1c9mO15Gs&t=1245s' },
     gallery: [
       {
         id: 'community-poster',
@@ -136,7 +135,6 @@ export const sharingUi = {
   showPhoto: (i: number, n: number) => `Show photo ${i} of ${n}`,
   wallLabel: 'Memory wall: photos from trainings and talks',
   openGallery: (place: string) => `Open ${place} gallery`,
-  readMore: 'Read full description',
   linkPending: '[ADD URL]',
   linkPendingLabel: (label: string) => `${label}, link coming soon`,
   opensNewTab: '(opens in a new tab)',

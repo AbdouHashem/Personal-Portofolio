@@ -31,12 +31,7 @@ function PlaceCard({ place, onOpen }: { place: SharingPlace; onOpen: (p: Sharing
         <ul className="mt-4 flex flex-wrap gap-2">
           {place.chips.map((c) => <li key={c} className="chip chip-quiet min-h-8 px-3 text-[.8125rem]">{c}</li>)}
         </ul>
-        <details className="sh-desc mt-4 flex-1">
-          <summary className="rounded-sm text-[var(--soft)]">
-            <span className="sh-clamp leading-relaxed">{place.text}</span>
-            <span className="sh-more" aria-hidden>{sharingUi.readMore}</span>
-          </summary>
-        </details>
+        <p className="mt-4 flex-1 leading-relaxed text-[var(--soft)]">{place.text}</p>
         {link && <div className="mt-6 flex items-center justify-between gap-4 border-t border-[var(--line)] pt-5">
             <a href={link.href} target="_blank" rel="noopener noreferrer" className="flex w-full items-center justify-between gap-4 rounded-full font-semibold" data-testid={'link-place-' + place.id}>
               <span>{link.label}<span className="sr-only"> {sharingUi.opensNewTab}</span></span>
@@ -87,8 +82,7 @@ export function Teaching() {
       <div className="container-site py-[clamp(5rem,10vw,8rem)]">
         <header data-reveal>
           <div>
-            <p className="kicker">{sharingHeader.kicker}</p>
-            <h2 id="teaching-title" className="display mt-5 max-w-[11ch] text-[clamp(2.75rem,7vw,5.5rem)]">{sharingHeader.headline}</h2>
+            <h2 id="teaching-title" className="display max-w-[11ch] text-[clamp(2.75rem,7vw,5.5rem)]">{sharingHeader.headline}</h2>
           </div>
           <p className="mt-8 max-w-[80ch] text-lg leading-relaxed text-[var(--soft)]">{sharingHeader.paragraph}</p>
         </header>
