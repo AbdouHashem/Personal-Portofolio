@@ -8,11 +8,6 @@ import { useSectionNav } from '@/lib/use-section-nav';
 
 const ease = [0.2, 0.8, 0.2, 1] as const;
 
-function Intro({ text }: { text: string }) {
-  if (!text.startsWith('[ADD]')) return <>{text}</>;
-  return <><span className="todo">[ADD]</span>{text.slice(5)}</>;
-}
-
 export function Hero() {
   const { t } = useTranslation();
   const go = useSectionNav();
@@ -49,9 +44,6 @@ export function Hero() {
             <div className="md:col-span-7">
               <p className="font-[family-name:var(--font-display)] text-[clamp(1.5rem,3vw,2.375rem)] font-light tracking-[-0.01em] text-[var(--soft)]" data-testid="text-hero-role">
                 {identity.role}
-              </p>
-              <p className="mt-5 max-w-[46ch] text-[1.0625rem] text-[var(--muted-c)] md:text-lg" data-testid="text-hero-intro">
-                <Intro text={identity.intro} />
               </p>
             </div>
           </motion.div>
