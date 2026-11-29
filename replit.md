@@ -33,6 +33,8 @@ _Describe the high-level user-facing capabilities of this app once they exist._
 
 - GDSC and Creativa have no outbound resource links: use matching training cards without link footers. Creativa uses its classroom photos in an inline carousel. The YouTube talk has a distinct wide layout because it has a watch link.
 
+- Keep the Creativa carousel's compact bottom-right arrow-and-counter control (`‹ 1 / 5 ›`), not dots. The user selected this version after comparison.
+
 - Keep the Sharing knowledge photo collage (memory wall) hidden for now because it feels crowded. Preserve its code and assets for a future revisit; keep the place cards and participant slider visible.
 
 - Default to dark mode regardless of system preference. Keep the light-mode toggle and remember the visitor's explicit choice.
