@@ -21,8 +21,8 @@ export const contact: Contact = {
   phoneHref: 'tel:+201025338680',
   whatsapp: 'https://wa.me/201025338680',
   socials: [
-    { id: 'linkedin', label: 'LinkedIn', url: null }, // [ADD]
-    { id: 'behance', label: 'Behance', url: null }, // [ADD]
-    { id: 'dribbble', label: 'Dribbble', url: null }, // [ADD]
+    { id: 'linkedin', label: 'LinkedIn', url: 'https://www.linkedin.com/in/a-m-hashem/' },
+    { id: 'behance', label: 'Behance', url: 'https://www.behance.net/amhashem' },
+    { id: 'dribbble', label: 'Dribbble', url: 'https://dribbble.com/Abdou_Hashem' },
   ],
 };
