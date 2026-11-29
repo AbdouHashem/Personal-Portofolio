@@ -46,6 +46,7 @@ _Describe the high-level user-facing capabilities of this app once they exist._
 - Reuse the same spacing scale, kicker style, and card style from Phases 1 and 2 throughout Phase 3.
 - Keep About Me visible, including its portrait and navigation link. Preserve the approved two-column layout: heading/story left and portrait right on desktop, stacked on mobile.
 - Hide the “Crafting UX with Diverse Experiences” identity slider for now; keep its component, content, and styling in code for a future revisit.
+- Hide the section eyebrows for My work, Kind words, Teaching and mentoring, Building with AI, Design philosophy, and How to contact for now. Preserve their text and leave main headings and navigation links unchanged.
 - Keep “Who I am, in tiles” compact and visually secondary, like the company-logo strip, not a large bento grid.
 - Identity cards use stacked icon, title, and description in a single auto-scrolling row like the company logos, with a pause control.
 - Do not use the decorative three-square dividers anywhere; they look like non-working pagination indicators.

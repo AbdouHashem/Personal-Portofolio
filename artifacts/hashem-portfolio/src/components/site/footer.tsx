@@ -16,7 +16,7 @@ export function Footer() {
       <div aria-hidden className="kufic-grid pointer-events-none absolute inset-0" />
       <Logo className="pointer-events-none absolute -bottom-[6%] -end-[4%] w-[min(70vw,720px)] text-[var(--text)] opacity-[0.06]" />
       <div className="container-site relative pb-10 pt-[clamp(5rem,12vw,9rem)]">
-        <p className="kicker">{t('footer.kicker')}</p>
+        <p className="kicker section-eyebrow">{t('footer.kicker')}</p>
         <h2 id="contact-title" className="display mt-5 max-w-[14ch] text-[clamp(2.5rem,6.5vw,5.5rem)]">{t('footer.title')}</h2>
 
         <p className="mt-6 max-w-[52ch] text-lg leading-relaxed text-[var(--soft)]">{t('contact.lead')}</p>

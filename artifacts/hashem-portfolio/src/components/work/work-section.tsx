@@ -21,7 +21,7 @@ export function WorkSection() {
       <div className="container-site py-[clamp(5rem,10vw,8.5rem)]">
         <div className="grid gap-8 md:grid-cols-12 md:items-end">
           <div className="md:col-span-7">
-            <p className="kicker">{t('work.kicker')}</p>
+            <p className="kicker section-eyebrow">{t('work.kicker')}</p>
             <h2 id="work-title" className="display mt-4 text-[clamp(2.5rem,5.6vw,3.75rem)]">{t('work.title')}</h2>
           </div>
           <p className="text-[var(--muted-c)] md:col-span-5 md:text-end">{t('work.intro')}</p>
