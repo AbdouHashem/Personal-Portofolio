@@ -10,7 +10,9 @@ export function Footer() {
   return (
     <footer id="contact" tabIndex={-1} aria-labelledby="contact-title" className="relative overflow-hidden border-t border-[var(--line)] bg-[var(--surface)] outline-none">
       <div aria-hidden className="kufic-grid pointer-events-none absolute inset-0" />
-      <Logo className="pointer-events-none absolute -bottom-[6%] -end-[4%] w-[min(70vw,720px)] text-[var(--text)] opacity-[0.06]" />
+      <div aria-hidden className="pointer-events-none absolute inset-y-8 start-5 w-[min(70vw,560px)] md:start-8">
+        <Logo className="h-full w-full text-[var(--text)] opacity-[0.06]" />
+      </div>
       <div className="container-site relative pb-10 pt-[clamp(5rem,12vw,9rem)]">
         <p className="kicker section-eyebrow">{t('footer.kicker')}</p>
         <h2 id="contact-title" className="display mt-5 max-w-[14ch] text-[clamp(2.5rem,6.5vw,5.5rem)]">{t('footer.title')}</h2>
