@@ -10,7 +10,7 @@ export function About({ after }: { after?: ReactNode }) {
     <section id="about" tabIndex={-1} aria-labelledby="about-title"
       className="border-t border-[var(--line)] bg-[var(--bg)] outline-none">
       <div className={'container-site grid items-center gap-10 pt-[clamp(5rem,10vw,8rem)] md:grid-cols-2 lg:gap-20 ' + (after ? 'pb-10 md:pb-12' : 'pb-[clamp(5rem,10vw,8rem)]')}>
-        <div className="min-w-0">
+        <div className="min-w-0 md:translate-y-6">
           <h2 id="about-title" className="display text-[clamp(2.5rem,5vw,3.5rem)]">{t('about.title')}</h2>
           <div className="mt-8 grid max-w-[58ch] gap-5 text-lg leading-relaxed text-[var(--soft)]">
             {paragraphs.map((paragraph) => <p key={paragraph}>{paragraph}</p>)}
