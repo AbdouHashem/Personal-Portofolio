@@ -134,7 +134,7 @@ const en = {
     home: 'Back to home',
   },
   meta: {
-    home: 'Abdulrahman M. Hashem — Product / UX Designer',
+    home: 'Abdulrahman M. Hashem — UI/UX Designer',
     project: '{{title}} — Abdulrahman M. Hashem',
     notFound: 'Page not found — Abdulrahman M. Hashem',
   },
