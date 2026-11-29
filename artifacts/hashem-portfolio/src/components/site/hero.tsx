@@ -2,6 +2,7 @@ import { useTranslation } from 'react-i18next';
 import { motion, useReducedMotion } from 'framer-motion';
 import { ArrowDownRight } from 'lucide-react';
 import { Logo } from './logo';
+import { SocialIcons } from './social-icons';
 import { identity } from '@/data/identity';
 import { useSectionNav } from '@/lib/use-section-nav';
 
@@ -44,6 +45,7 @@ export function Hero() {
               <p className="font-[family-name:var(--font-display)] text-[clamp(1.5rem,3vw,2.375rem)] font-light tracking-[-0.01em] text-[var(--soft)]" data-testid="text-hero-role">
                 {identity.role}
               </p>
+              <SocialIcons className="mt-5" />
             </div>
           </motion.div>
         </div>

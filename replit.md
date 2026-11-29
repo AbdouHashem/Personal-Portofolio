@@ -59,7 +59,7 @@ _Describe the high-level user-facing capabilities of this app once they exist._
 - Show the first four projects in the data order on the homepage with a “View all projects” link to `/work`, which lists all projects.
 - On the homepage, place the subtle “View all projects” text link beside “Selected work” on desktop and below it on mobile, replacing the intro paragraph and bottom button.
 - Keep the project filter bar hidden for now because there are few projects. Preserve the filter code for future use; the homepage shows four featured projects and the dedicated projects page shows all.
-- Keep social media icons out of the hero; retain them in the footer.
+- Show the LinkedIn, Behance, and Dribbble social icons directly beneath the hero job title; retain them in the footer as well.
 - Do not restore removed hero chips, intro, availability status, or CTA buttons. Keep email addresses and phone numbers out of visible copy; retain floating WhatsApp access.
 
 ## Gotchas
