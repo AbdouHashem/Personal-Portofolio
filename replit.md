@@ -4,21 +4,18 @@ A static English-language Product / UX Designer portfolio with a square-Kufic vi
 
 ## Run & Operate
 
-- `pnpm --filter @workspace/api-server run dev` — run the API server (port 5000)
+- `pnpm --filter @workspace/hashem-portfolio run dev` — portfolio frontend (start using its managed workflow)
 - `pnpm run typecheck` — full typecheck across all packages
 - `pnpm run build` — typecheck + build all packages
 - `pnpm --filter @workspace/api-spec run codegen` — regenerate API hooks and Zod schemas from the OpenAPI spec
 - `pnpm --filter @workspace/db run push` — push DB schema changes (dev only)
-- Required env: `DATABASE_URL` — Postgres connection string
+- The portfolio does not use the scaffold's API server or database.
 
 ## Stack
 
 - pnpm workspaces, Node.js 24, TypeScript 5.9
-- API: Express 5
-- DB: PostgreSQL + Drizzle ORM
-- Validation: Zod (`zod/v4`), `drizzle-zod`
-- API codegen: Orval (from OpenAPI spec)
-- Build: esbuild (CJS bundle)
+- Portfolio: React + Vite + TypeScript, Tailwind CSS, React Router, Framer Motion, react-i18next
+- Unused API/database scaffold remains separate from the static portfolio.
 
 ## Where things live
 
@@ -34,7 +31,7 @@ _Describe the high-level user-facing capabilities of this app once they exist._
 
 ## User preferences
 
-- Build one approved phase at a time and stop after each phase for review. The user accepted Phase 1 and authorized Phase 2. Phases 3 and 4 require approval.
+- Build one approved phase at a time and stop after each phase for review. Phase 3 is authorized; Phase 4 requires approval.
 - Phase 1: tokens, fonts, theme toggle, SVG logo, floating navbar, hero, footer, routing.
 - Phase 2: brands marquee, work grid, project template with all block types, Insutech case study.
 - Phase 3: testimonials, about and identity bento, teaching, AI products, philosophy, contact.
@@ -44,6 +41,9 @@ _Describe the high-level user-facing capabilities of this app once they exist._
 - Adding a case study must require adding only one object to `projects.ts`, never component, routing, or filter edits.
 - Use supplied brand assets and facts. Missing content must be marked `[ADD]`; never invent testimonials, client names, social profiles, or impact results.
 - Brands: show only the eight supplied client logos in one row, with legible light/dark artwork. No text-only brands or unprovided logos.
+- Reuse the same spacing scale, kicker style, and card style from Phases 1 and 2 throughout Phase 3.
+- Keep the approved two-column About layout: heading/story left, supplied portrait right on desktop; stacked on mobile.
+- Do not restore removed hero chips, intro, availability status, or CTA buttons. Keep email addresses and phone numbers out of visible copy; retain floating WhatsApp access.
 
 ## Gotchas
 

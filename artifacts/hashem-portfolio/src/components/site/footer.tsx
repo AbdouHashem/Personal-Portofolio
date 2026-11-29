@@ -3,12 +3,13 @@ import { ArrowUp, ArrowUpRight } from 'lucide-react';
 import { Logo } from './logo';
 import { SocialIcons } from './social-icons';
 import { contact } from '@/data/contact';
+import { EmailActions } from './copy-email';
 
 export function Footer() {
   const { t } = useTranslation();
   const toTop = () => window.scrollTo({ top: 0, behavior: window.matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' });
   const rows = [
-    { label: t('footer.whatsapp'), value: t('footer.whatsapp'), href: contact.whatsapp, id: 'whatsapp', ext: true },
+    { label: t('footer.whatsapp'), value: t('contact.whatsappValue'), href: contact.whatsapp, id: 'whatsapp', ext: true },
   ];
   return (
     <footer id="contact" tabIndex={-1} aria-labelledby="contact-title" className="relative overflow-hidden border-t border-[var(--line)] bg-[var(--surface)] outline-none">
@@ -17,6 +18,9 @@ export function Footer() {
       <div className="container-site relative pb-10 pt-[clamp(5rem,12vw,9rem)]">
         <p className="kicker">{t('footer.kicker')}</p>
         <h2 id="contact-title" className="display mt-5 max-w-[14ch] text-[clamp(2.5rem,6.5vw,5.5rem)]">{t('footer.title')}</h2>
+
+        <p className="mt-6 max-w-[52ch] text-lg leading-relaxed text-[var(--soft)]">{t('contact.lead')}</p>
+        <div className="mt-10"><EmailActions /></div>
 
         <ul className="mt-14 grid gap-px overflow-hidden rounded-[20px] border border-[var(--line)] bg-[var(--line)]">
           {rows.map((r) => (

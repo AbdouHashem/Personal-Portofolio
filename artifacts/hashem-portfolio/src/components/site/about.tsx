@@ -1,7 +1,8 @@
 import { useTranslation } from 'react-i18next';
+import type { ReactNode } from 'react';
 import { identity } from '@/data/identity';
 
-export function About() {
+export function About({ after }: { after?: ReactNode }) {
   const { t } = useTranslation();
   const { paragraphs, portrait } = identity.about;
 
@@ -28,6 +29,7 @@ export function About() {
           />
         </div>
       </div>
+      {after}
     </section>
   );
 }

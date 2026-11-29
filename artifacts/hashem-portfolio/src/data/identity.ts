@@ -1,5 +1,17 @@
 import portrait from '@/assets/portrait.webp';
 
+export type IdentityIcon = 'science' | 'code' | 'volunteer' | 'teacher' | 'calligraphy' | 'trainer' | 'values' | 'hobbies';
+
+export interface IdentityTile {
+  id: string;
+  label: string;
+  note: string;
+  icon: IdentityIcon;
+  /** Bento size: 'wide' spans two columns on desktop. */
+  size: 'wide' | 'square';
+  placeholder?: boolean;
+}
+
 export interface Identity {
   firstName: string;
   lastName: string;
@@ -14,6 +26,7 @@ export interface Identity {
     paragraphs: string[];
     portrait: { src: string; alt: string; width: number; height: number };
   };
+  tiles: IdentityTile[];
 }
 
 export const identity: Identity = {
@@ -36,4 +49,14 @@ export const identity: Identity = {
       height: 800,
     },
   },
+  tiles: [
+    { id: 'science', label: 'Faculty of Science graduate', note: 'Trained to observe before concluding.', icon: 'science', size: 'wide' },
+    { id: 'cs', label: 'Computer Science', note: 'Knows how it gets built.', icon: 'code', size: 'square' },
+    { id: 'calligrapher', label: 'Calligrapher', note: 'Proportion, rhythm, the square module.', icon: 'calligraphy', size: 'square' },
+    { id: 'teacher', label: 'Teacher', note: 'Explains decisions out loud.', icon: 'teacher', size: 'square' },
+    { id: 'trainer', label: 'Trainer', note: 'Turns practice into programs.', icon: 'trainer', size: 'square' },
+    { id: 'volunteer', label: 'Volunteer', note: 'Gives time where it counts.', icon: 'volunteer', size: 'square' },
+    { id: 'values', label: 'Value driven', note: 'Work that is useful before it is shiny.', icon: 'values', size: 'wide' },
+    { id: 'hobbies', label: 'Hobbies', note: '[ADD] Hobbies', icon: 'hobbies', size: 'square', placeholder: true },
+  ],
 };

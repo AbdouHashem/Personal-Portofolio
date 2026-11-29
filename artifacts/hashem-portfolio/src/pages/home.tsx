@@ -3,6 +3,11 @@ import { Hero } from '@/components/site/hero';
 import { About } from '@/components/site/about';
 import { BrandsMarquee } from '@/components/work/brands-marquee';
 import { WorkSection } from '@/components/work/work-section';
+import { KindWords } from '@/components/story/kind-words';
+import { IdentityBento } from '@/components/story/identity-bento';
+import { Teaching } from '@/components/story/teaching';
+import { BuildingWithAi } from '@/components/story/building-with-ai';
+import { Philosophy } from '@/components/story/philosophy';
 import { useMeta } from '@/components/site/use-meta';
 
 export default function Home() {
@@ -13,7 +18,11 @@ export default function Home() {
       <Hero />
       <BrandsMarquee />
       <WorkSection />
-      <About />
+      <KindWords />
+      <About after={<IdentityBento />} />
+      <Teaching />
+      <BuildingWithAi />
+      <Philosophy />
     </>
   );
 }
