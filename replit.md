@@ -44,7 +44,7 @@ _Describe the high-level user-facing capabilities of this app once they exist._
 - Use supplied brand assets and facts. Missing content must be marked `[ADD]`; never invent testimonials, client names, social profiles, or impact results.
 - Brands: show only the eight supplied client logos in one row, with legible light/dark artwork. No text-only brands or unprovided logos.
 - Reuse the same spacing scale, kicker style, and card style from Phases 1 and 2 throughout Phase 3.
-- Keep About Me visible, including its portrait and navigation link. Use the supplied transparent portrait without a frame, left of the biography on desktop, with “Meet Abdulrahman” centered above; stack portrait and biography on mobile.
+- Keep About Me visible, including its portrait and navigation link. Preserve the original layout: large “Meet Abdulrahman” heading and biography on the left, transparent portrait without a frame on the right, stacked text then photo on mobile. The supplied reference was only for the PNG image treatment, not the title, typography, or layout.
 - Hide the “Crafting UX with Diverse Experiences” identity slider for now; keep its component, content, and styling in code for a future revisit.
 - Hide the section eyebrows for My work, Kind words, Teaching and mentoring, Building with AI, Design philosophy, and How to contact for now. Preserve their text and leave main headings and navigation links unchanged.
 - Keep “Who I am, in tiles” compact and visually secondary, like the company-logo strip, not a large bento grid.
