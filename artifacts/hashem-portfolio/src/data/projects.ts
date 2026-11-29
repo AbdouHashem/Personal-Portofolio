@@ -4,11 +4,7 @@ import insutechTemplates from '@/assets/insutech/page-templates.webp';
 import insutechRepository from '@/assets/insutech/content-repository.webp';
 import insutechMegaMenu from '@/assets/insutech/mega-menu.webp';
 import insutechLogo from '@/assets/brands/insutech.svg';
-import cover1 from '@/assets/covers/cover-1.svg';
-import cover2 from '@/assets/covers/cover-2.svg';
-import cover3 from '@/assets/covers/cover-3.svg';
-import cover4 from '@/assets/covers/cover-4.svg';
-import cover5 from '@/assets/covers/cover-5.svg';
+import placeholderCover from '@/assets/covers/placeholder.svg';
 
 /**
  * To add a case study, append ONE object to this array. Nothing else changes:
@@ -181,7 +177,7 @@ export const projects: Project[] = [
     summary: '[ADD one-line summary]',
     description: '[ADD two lines: who it was for, and what changed.]',
     categories: ['Mobile app', 'UX research', 'Fintech'],
-    cover: { src: cover4, alt: 'Abstract cover: a phone outline built from square modules [ADD real cover]', fit: 'cover', tone: 'paper' },
+    cover: { src: placeholderCover, alt: 'Project cover placeholder', fit: 'cover', tone: 'surface' },
     meta: { role: '[ADD]', timeline: '[ADD]', team: '[ADD]', domain: '[ADD]', tools: ['[ADD]'] },
     sections: [],
     placeholder: true,
@@ -192,7 +188,7 @@ export const projects: Project[] = [
     summary: '[ADD one-line summary]',
     description: '[ADD two lines: who it was for, and what changed.]',
     categories: ['Dashboard', 'Data', 'Government'],
-    cover: { src: cover3, alt: 'Abstract cover: dashboard panels and bar columns [ADD real cover]', fit: 'cover', tone: 'ink' },
+    cover: { src: placeholderCover, alt: 'Project cover placeholder', fit: 'cover', tone: 'surface' },
     meta: { role: '[ADD]', timeline: '[ADD]', team: '[ADD]', domain: '[ADD]', tools: ['[ADD]'] },
     sections: [],
     placeholder: true,
@@ -203,7 +199,7 @@ export const projects: Project[] = [
     summary: '[ADD one-line summary]',
     description: '[ADD two lines: who it was for, and what changed.]',
     categories: ['Website', 'Real estate', 'UI design'],
-    cover: { src: cover2, alt: 'Abstract cover: interlocking blocks on a grid [ADD real cover]', fit: 'cover', tone: 'paper' },
+    cover: { src: placeholderCover, alt: 'Project cover placeholder', fit: 'cover', tone: 'surface' },
     meta: { role: '[ADD]', timeline: '[ADD]', team: '[ADD]', domain: '[ADD]', tools: ['[ADD]'] },
     sections: [],
     placeholder: true,
@@ -214,7 +210,7 @@ export const projects: Project[] = [
     summary: '[ADD one-line summary]',
     description: '[ADD two lines: who it was for, and what changed.]',
     categories: ['Design system', 'UI design', 'B2B'],
-    cover: { src: cover1, alt: 'Abstract cover: a square-Kufic letterform of bars and squares [ADD real cover]', fit: 'cover', tone: 'accent' },
+    cover: { src: placeholderCover, alt: 'Project cover placeholder', fit: 'cover', tone: 'surface' },
     meta: { role: '[ADD]', timeline: '[ADD]', team: '[ADD]', domain: '[ADD]', tools: ['[ADD]'] },
     sections: [],
     placeholder: true,
@@ -225,7 +221,7 @@ export const projects: Project[] = [
     summary: '[ADD one-line summary]',
     description: '[ADD two lines: who it was for, and what changed.]',
     categories: ['Service design', 'UX research', 'Healthcare'],
-    cover: { src: cover5, alt: 'Abstract cover: four squares orbiting a centre [ADD real cover]', fit: 'cover', tone: 'ink' },
+    cover: { src: placeholderCover, alt: 'Project cover placeholder', fit: 'cover', tone: 'surface' },
     meta: { role: '[ADD]', timeline: '[ADD]', team: '[ADD]', domain: '[ADD]', tools: ['[ADD]'] },
     sections: [],
     placeholder: true,
