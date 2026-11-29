@@ -44,7 +44,7 @@ _Describe the high-level user-facing capabilities of this app once they exist._
 - Use supplied brand assets and facts. Missing content must be marked `[ADD]`; never invent testimonials, client names, social profiles, or impact results.
 - Brands: show only the eight supplied client logos in one row, with legible light/dark artwork. No text-only brands or unprovided logos.
 - Reuse the same spacing scale, kicker style, and card style from Phases 1 and 2 throughout Phase 3.
-- Keep the approved two-column About layout: heading/story left, supplied portrait right on desktop; stacked on mobile.
+- Keep the About Me section (including its portrait and identity tiles) and its navigation link hidden. Disregard earlier instructions for that section unless the user asks to restore it.
 - Do not restore removed hero chips, intro, availability status, or CTA buttons. Keep email addresses and phone numbers out of visible copy; retain floating WhatsApp access.
 
 ## Gotchas
