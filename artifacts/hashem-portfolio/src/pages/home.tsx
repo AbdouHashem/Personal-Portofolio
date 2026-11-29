@@ -1,6 +1,6 @@
 import { useTranslation } from 'react-i18next';
 import { Hero } from '@/components/site/hero';
-import { PhasePlaceholder } from '@/components/site/phase-placeholder';
+import { About } from '@/components/site/about';
 import { BrandsMarquee } from '@/components/work/brands-marquee';
 import { WorkSection } from '@/components/work/work-section';
 import { useMeta } from '@/components/site/use-meta';
@@ -13,7 +13,7 @@ export default function Home() {
       <Hero />
       <BrandsMarquee />
       <WorkSection />
-      <PhasePlaceholder id="about" phase={3} index="02" />
+      <About />
     </>
   );
 }

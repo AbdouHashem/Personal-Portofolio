@@ -15,6 +15,7 @@ const en = {
     menu: 'Menu',
   },
   theme: { toLight: 'Switch to light theme', toDark: 'Switch to dark theme' },
+  about: { title: 'About me' },
   hero: {
     kicker: 'Portfolio',
     toWork: 'Scroll to my work',
