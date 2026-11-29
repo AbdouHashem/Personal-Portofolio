@@ -17,7 +17,7 @@
 }
 #recognition .sh-carousel-track::-webkit-scrollbar { display: none; }
 #recognition .sh-carousel-slide { flex: 0 0 100%; min-inline-size: 0; block-size: 100%; scroll-snap-align: start; cursor: zoom-in; }
-#recognition .sh-carousel-slide img { inline-size: 100%; block-size: 100%; object-fit: cover; }
+#recognition .sh-carousel-slide img { inline-size: 100%; block-size: 100%; object-fit: cover; object-position: center 15%; }
 #recognition .sh-carousel-slide:focus-visible { outline: 3px solid var(--accent-c); outline-offset: -4px; }
 #recognition .sh-carousel-controls {
   position: absolute; inset-block-end: .75rem; inset-inline-end: .75rem;

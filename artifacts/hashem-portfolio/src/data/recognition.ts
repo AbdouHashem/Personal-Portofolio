@@ -16,15 +16,18 @@ export const header = {
   paragraph: 'Design competitions let me test my thinking against other designers. These are the ones where the work placed.',
 };
 
-// Vite watches these folders in development and includes their public URLs in builds.
-const imageFiles = import.meta.glob<string>(
+// Discover filenames without importing /public URLs into the page.
+const imageFiles = import.meta.glob(
   '../../public/recognition/**/*.{png,jpg,jpeg,webp,avif,gif,PNG,JPG,JPEG,WEBP,AVIF,GIF}',
-  { eager: true, query: '?url', import: 'default' },
+  { query: '?url', import: 'default' },
 );
 
 const publicPath = (path: string) => path.replace('../../public', '');
-const sortedFiles = Object.entries(imageFiles)
-  .map(([path, url]) => ({ path: publicPath(path), url }))
+const sortedFiles = Object.keys(imageFiles)
+  .map((path) => ({
+    path: publicPath(path),
+    url: import.meta.env.BASE_URL + publicPath(path).slice(1),
+  }))
   .sort((a, b) => a.path.localeCompare(b.path, 'en', { numeric: true }));
 
 export const items: RecognitionItem[] = [
