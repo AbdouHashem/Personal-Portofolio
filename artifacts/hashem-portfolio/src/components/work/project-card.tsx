@@ -18,18 +18,15 @@ export function ProjectCard({ project, index, size = 'lg' }: Props) {
             className={'cover-img ' + (project.cover.fit === 'contain' ? 'object-contain p-[8%]' : 'object-cover')} />
           <span className="cover-index" aria-hidden>{n}</span>
           <div className="cover-bar">
-            <p className="min-w-0 truncate font-semibold"><AddText text={project.title} /></p>
-            <ul className="hidden flex-wrap justify-end gap-1.5 sm:flex" aria-label={t('work.categories')}>
+            <p className="cover-title font-semibold" title={project.title}><AddText text={project.title} /></p>
+            <ul className="flex flex-wrap gap-1.5" aria-label={t('work.categories')}>
               {project.categories.map((c) => <li key={c} className="bar-chip">{c}</li>)}
             </ul>
           </div>
         </div>
         <div className="mt-5 flex items-start gap-5">
           <div className="min-w-0 flex-1">
-            <ul className="flex flex-wrap gap-1.5 sm:hidden" aria-label={t('work.categories')}>
-              {project.categories.map((c) => <li key={c} className="chip chip-quiet !min-h-8 !px-3 text-sm">{c}</li>)}
-            </ul>
-            <p className="mt-3 max-w-[52ch] text-[var(--muted-c)] sm:mt-0"><AddText text={project.description} /></p>
+            <p className="max-w-[52ch] text-[var(--muted-c)]"><AddText text={project.description} /></p>
           </div>
           <span className="circle-btn size-12 sm:size-14" aria-hidden><ArrowUpRight className="arrow size-[45%]" strokeWidth={2.25} /></span>
         </div>
