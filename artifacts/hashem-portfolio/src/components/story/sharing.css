@@ -40,8 +40,8 @@
 #teaching .sh-card:hover, #teaching .sh-card:focus-within {
   transform: translateY(-4px); box-shadow: 0 24px 48px -30px color-mix(in srgb, var(--accent-surface) 70%, transparent);
 }
-#teaching .sh-cover { position: relative; display: block; inline-size: 100%; aspect-ratio: 4 / 3; overflow: hidden; cursor: zoom-in; background: var(--ink); }
-#teaching .sh-cover img { inline-size: 100%; block-size: 100%; transition: transform .8s var(--ease); }
+#teaching .sh-cover { position: relative; display: block; inline-size: 100%; aspect-ratio: 2 / 1; overflow: hidden; cursor: zoom-in; background: var(--ink); }
+#teaching .sh-cover img { position: absolute; inset: 0; inline-size: 100%; block-size: 100%; transition: transform .8s var(--ease); }
 #teaching .sh-card:hover .sh-cover img:not(.object-contain) { transform: scale(1.04); }
 #teaching .sh-desc summary { list-style: none; cursor: pointer; }
 #teaching .sh-desc summary::-webkit-details-marker { display: none; }
@@ -50,6 +50,28 @@
 #teaching .sh-desc .sh-more { font-size: .875rem; font-weight: 600; color: var(--accent-c); }
 #teaching .sh-desc[open] .sh-more { display: none; }
 #teaching .sh-card a:hover .circle-btn { transform: rotate(-45deg); }
+#teaching .sh-carousel { position: relative; min-inline-size: 0; aspect-ratio: 2 / 1; background: var(--ink); }
+#teaching .sh-carousel-track {
+  position: absolute; inset: 0;
+  display: flex; inline-size: 100%; block-size: 100%; overflow-x: auto; scroll-snap-type: x mandatory;
+  overscroll-behavior-x: contain; scrollbar-width: none;
+}
+#teaching .sh-carousel-track::-webkit-scrollbar { display: none; }
+#teaching .sh-carousel-slide { flex: 0 0 100%; min-inline-size: 0; block-size: 100%; scroll-snap-align: start; cursor: zoom-in; }
+#teaching .sh-carousel-slide img { inline-size: 100%; block-size: 100%; object-fit: cover; }
+#teaching .sh-carousel-slide:focus-visible { outline: 3px solid var(--accent-c); outline-offset: -4px; }
+#teaching .sh-carousel-dots {
+  position: absolute; inset-block-end: .25rem; inset-inline-start: 50%; transform: translateX(-50%);
+  display: flex; padding-inline: .25rem; border-radius: 999px;
+  background: color-mix(in srgb, var(--ink) 65%, transparent);
+}
+#teaching .sh-carousel-dot { display: grid; place-items: center; inline-size: 2rem; block-size: 2.75rem; border-radius: 999px; }
+#teaching .sh-carousel-dot span { inline-size: .75rem; block-size: .75rem; border-radius: 50%; background: var(--on-accent-surface); }
+#teaching .sh-carousel-dot[aria-pressed='true'] span { background: var(--accent-c); box-shadow: 0 0 0 2px var(--ink); }
+@media (min-width: 768px) {
+  #teaching .sh-card-live { grid-column: 1 / -1; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  #teaching .sh-card-live .sh-cover { aspect-ratio: auto; min-block-size: 18rem; }
+}
 
 /* Voices */
 #teaching .sh-voices {

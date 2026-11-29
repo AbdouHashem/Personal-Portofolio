@@ -3,6 +3,7 @@ import { ArrowUpRight } from 'lucide-react';
 import { sharingHeader, sharingPlaces, sharingUi, sharingVoices, sharingWall, type PlaceId, type SharingPlace } from '@/data/sharing';
 import { studentTestimonials, type Testimonial } from '@/data/testimonials';
 import { SharingLightbox } from './sharing-lightbox';
+import { SharingCarousel } from './sharing-carousel';
 import { SnapRail } from './snap-rail';
 import './sharing.css';
 
@@ -16,13 +17,15 @@ const initials = (name: string) => name.split(/\s+/).map((p) => p[0]).slice(0, 2
 function PlaceCard({ place, onOpen }: { place: SharingPlace; onOpen: (p: SharingPlace, i: number) => void }) {
   const coverIndex = Math.max(0, place.gallery.findIndex((g) => g.id === place.coverId));
   const cover = place.gallery[coverIndex];
-  const live = /^https?:\/\//.test(place.link.href);
+  const link = place.link && /^https?:\/\//.test(place.link.href) ? place.link : null;
   return (
-    <article data-reveal className="sh-card" data-testid={'card-place-' + place.id}>
+    <article data-reveal className={'sh-card' + (place.id === 'community' ? ' sh-card-live' : '')} data-testid={'card-place-' + place.id}>
+      {place.id === 'creativa' ? <SharingCarousel place={place} onOpen={onOpen} /> : (
       <button type="button" className="sh-cover" onClick={() => onOpen(place, coverIndex)} aria-label={sharingUi.viewCover(place.name)} data-testid={'button-cover-' + place.id}>
         <img src={cover.src} alt={cover.alt} width={cover.width} height={cover.height} loading="lazy" decoding="async"
           className={cover.fit === 'contain' ? 'object-contain' : 'object-cover'} />
       </button>
+      )}
       <div className="flex flex-1 flex-col p-6">
         <h3 className="font-[family-name:var(--font-display)] text-xl font-extrabold leading-tight tracking-[-.01em]">{place.name}</h3>
         <ul className="mt-4 flex flex-wrap gap-2">
@@ -34,19 +37,12 @@ function PlaceCard({ place, onOpen }: { place: SharingPlace; onOpen: (p: Sharing
             <span className="sh-more" aria-hidden>{sharingUi.readMore}</span>
           </summary>
         </details>
-        <div className="mt-6 flex items-center justify-between gap-4 border-t border-[var(--line)] pt-5">
-          {live ? (
-            <a href={place.link.href} target="_blank" rel="noopener noreferrer" className="flex w-full items-center justify-between gap-4 rounded-full font-semibold" data-testid={'link-place-' + place.id}>
-              <span>{place.link.label}<span className="sr-only"> {sharingUi.opensNewTab}</span></span>
+        {link && <div className="mt-6 flex items-center justify-between gap-4 border-t border-[var(--line)] pt-5">
+            <a href={link.href} target="_blank" rel="noopener noreferrer" className="flex w-full items-center justify-between gap-4 rounded-full font-semibold" data-testid={'link-place-' + place.id}>
+              <span>{link.label}<span className="sr-only"> {sharingUi.opensNewTab}</span></span>
               <span className="circle-btn h-11 w-11"><ArrowUpRight size={18} aria-hidden className="rtl:-scale-x-100" /></span>
             </a>
-          ) : (
-            <span className="flex w-full items-center justify-between gap-4" aria-label={sharingUi.linkPendingLabel(place.link.label)} data-testid={'text-link-pending-' + place.id}>
-              <span className="font-semibold text-[var(--muted-c)]">{place.link.label} <span className="todo">{sharingUi.linkPending}</span></span>
-              <span className="circle-btn h-11 w-11 opacity-40" aria-hidden><ArrowUpRight size={18} /></span>
-            </span>
-          )}
-        </div>
+        </div>}
       </div>
     </article>
   );
@@ -116,7 +112,7 @@ export function Teaching() {
           })}
         </ul>}
 
-        <div id="sharing-places" className="mt-16 grid gap-6 md:grid-cols-3">
+        <div id="sharing-places" className="mt-16 grid gap-5 md:grid-cols-2">
           {sharingPlaces.map((p) => <PlaceCard key={p.id} place={p} onOpen={openGallery} />)}
         </div>
 

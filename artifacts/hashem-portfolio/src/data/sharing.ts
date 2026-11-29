@@ -23,7 +23,7 @@ export interface SharingPlace {
   chips: string[];
   coverId: string;
   text: string;
-  link: { label: string; href: string };
+  link: { label: string; href: string } | null;
   gallery: SharingImage[];
 }
 
@@ -62,7 +62,7 @@ export const sharingPlaces: SharingPlace[] = [
     chips: ['UX Instructor', '8 weeks'],
     coverId: 'gdsc-poster',
     text: 'An 8-week UX program for university students, co-taught with ITI colleagues Dina Mansour and Rahma Awad: from mindset and fundamentals to hands-on Figma.',
-    link: { label: 'Lectures & Resources', href: '[ADD URL]' },
+    link: null,
     gallery: [
       {
         id: 'gdsc-poster',
@@ -82,7 +82,7 @@ export const sharingPlaces: SharingPlace[] = [
     chips: ['UX Instructor', '4 days · 18 hours'],
     coverId: 'creativa-02',
     text: 'An introduction to UX for university students and fresh graduates: principles, hands-on activities and help finding the right career path.',
-    link: { label: 'Lectures', href: '[ADD URL]' },
+    link: null,
     gallery: [...creativaSessions, creativaLogo],
   },
   {
@@ -132,6 +132,8 @@ export const sharingVoices = {
 };
 
 export const sharingUi = {
+  photoNavigation: 'Choose a training photo',
+  showPhoto: (i: number, n: number) => `Show photo ${i} of ${n}`,
   wallLabel: 'Memory wall: photos from trainings and talks',
   openGallery: (place: string) => `Open ${place} gallery`,
   readMore: 'Read full description',
