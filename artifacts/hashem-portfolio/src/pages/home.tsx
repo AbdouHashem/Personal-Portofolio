@@ -1,8 +1,10 @@
 import { useTranslation } from 'react-i18next';
 import { Hero } from '@/components/site/hero';
+import { About } from '@/components/site/about';
 import { BrandsMarquee } from '@/components/work/brands-marquee';
 import { WorkSection } from '@/components/work/work-section';
 import { KindWords } from '@/components/story/kind-words';
+import { IdentityBento } from '@/components/story/identity-bento';
 import { Teaching } from '@/components/story/teaching';
 import { BuildingWithAi } from '@/components/story/building-with-ai';
 import { Philosophy } from '@/components/story/philosophy';
@@ -19,6 +21,7 @@ export default function Home() {
       <BrandsMarquee />
       <WorkSection />
       <KindWords />
+      <About after={<IdentityBento />} />
       <Teaching />
       <BuildingWithAi />
       <Philosophy />

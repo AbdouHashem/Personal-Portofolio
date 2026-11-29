@@ -7,5 +7,6 @@ export interface NavItem {
 
 export const navItems: NavItem[] = [
   { key: 'nav.work', target: 'work' },
+  { key: 'nav.about', target: 'about' },
   { key: 'nav.contact', target: 'contact' },
 ];
