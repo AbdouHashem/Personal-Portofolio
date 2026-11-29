@@ -45,6 +45,7 @@ _Describe the high-level user-facing capabilities of this app once they exist._
 - Brands: show only the eight supplied client logos in one row, with legible light/dark artwork. No text-only brands or unprovided logos.
 - Reuse the same spacing scale, kicker style, and card style from Phases 1 and 2 throughout Phase 3.
 - Keep About Me visible, including its portrait, identity tiles, and navigation link. Preserve the approved two-column layout: heading/story left and portrait right on desktop, stacked on mobile.
+- Do not use the decorative three-square dividers anywhere; they look like non-working pagination indicators.
 - Do not restore removed hero chips, intro, availability status, or CTA buttons. Keep email addresses and phone numbers out of visible copy; retain floating WhatsApp access.
 
 ## Gotchas

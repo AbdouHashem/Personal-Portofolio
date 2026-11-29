@@ -29,7 +29,6 @@ export function Philosophy() {
         </ol>
 
         <div className="mt-16 flex flex-wrap items-center gap-6">
-          <div className="pixel-divider" aria-hidden><span /><span /><span /></div>
           <p className="display text-[clamp(1.5rem,3vw,2.25rem)]">{philosophy.closing}</p>
         </div>
       </div>

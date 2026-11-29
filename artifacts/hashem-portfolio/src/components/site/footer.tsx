@@ -38,7 +38,6 @@ export function Footer() {
 
         <div className="mt-16 flex flex-wrap items-center gap-x-8 gap-y-6">
           <Logo className="h-7 w-auto text-[var(--text)]" />
-          <div className="pixel-divider" aria-hidden><span /><span /><span /></div>
           <p className="text-sm text-[var(--muted-c)]">{t('footer.rights', { year: new Date().getFullYear() })}</p>
           <div className="ms-auto flex items-center gap-4">
             <SocialIcons />

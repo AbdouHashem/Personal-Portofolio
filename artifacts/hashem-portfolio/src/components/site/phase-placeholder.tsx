@@ -11,7 +11,6 @@ export function PhasePlaceholder({ id, phase, index, tone = 'bg' }: Props) {
       <div className="container-site grid gap-8 py-[clamp(5rem,10vw,8rem)] md:grid-cols-12">
         <div className="md:col-span-4">
           <p className="kicker">{index}</p>
-          <div className="pixel-divider mt-5" aria-hidden><span /><span /><span /></div>
         </div>
         <div className="md:col-span-8">
           <h2 id={id + '-title'} className="display text-[clamp(2.5rem,5vw,3.5rem)]">{t('phase.' + id + '.title')}</h2>

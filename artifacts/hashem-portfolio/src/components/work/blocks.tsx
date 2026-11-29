@@ -86,8 +86,7 @@ export function BlockView({ block, open }: { block: Block; open: OpenImage }) {
     case 'callout':
       return (
         <aside className="callout">
-          <span className="pixel-divider" aria-hidden><span /><span /><span /></span>
-          {block.label && <p className="kicker mt-4"><AddText text={block.label} /></p>}
+          {block.label && <p className="kicker"><AddText text={block.label} /></p>}
           <p className="display mt-3 text-[clamp(1.35rem,2.6vw,2rem)] font-bold leading-snug"><AddText text={block.text} /></p>
         </aside>
       );

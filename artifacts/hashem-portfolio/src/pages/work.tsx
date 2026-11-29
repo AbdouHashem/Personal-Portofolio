@@ -87,8 +87,7 @@ function CaseStudy({ project }: { project: Project }) {
       {project.sections.length === 0 ? (
         <section className="container-site py-24">
           <div className="callout max-w-3xl">
-            <span className="pixel-divider" aria-hidden><span /><span /><span /></span>
-            <p className="display mt-4 text-[clamp(1.5rem,3vw,2.25rem)]">{t('case.writingTitle')}</p>
+            <p className="display text-[clamp(1.5rem,3vw,2.25rem)]">{t('case.writingTitle')}</p>
             <p className="mt-3 opacity-80">{t('case.writingBody')}</p>
           </div>
         </section>
