@@ -24,16 +24,6 @@ export function ThemeProvider({ children }: { children: ReactNode }) {
 
   useEffect(() => { apply(theme); }, [theme]);
 
-  // Follow OS changes until the visitor picks a theme explicitly.
-  useEffect(() => {
-    const mq = window.matchMedia('(prefers-color-scheme: light)');
-    const onChange = (e: MediaQueryListEvent) => {
-      if (!localStorage.getItem(KEY)) setTheme(e.matches ? 'light' : 'dark');
-    };
-    mq.addEventListener('change', onChange);
-    return () => mq.removeEventListener('change', onChange);
-  }, []);
-
   const toggle = useCallback(() => {
     setTheme((t) => {
       const next = t === 'dark' ? 'light' : 'dark';
