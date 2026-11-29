@@ -5,6 +5,7 @@ import { ThemeProvider } from '@/lib/theme';
 import { Layout } from '@/components/site/layout';
 import Home from '@/pages/home';
 import WorkPage from '@/pages/work';
+import ProjectsPage from '@/pages/projects';
 import NotFound from '@/pages/not-found';
 import '@/i18n';
 
@@ -21,6 +22,7 @@ function App() {
           <RoutedErrorBoundary>
             <Routes>
               <Route path="/" element={<Home />} />
+              <Route path="/work" element={<ProjectsPage />} />
               <Route path="/work/:slug" element={<WorkPage />} />
               <Route path="*" element={<NotFound />} />
             </Routes>

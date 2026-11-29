@@ -90,6 +90,9 @@ const en = {
   work: {
     kicker: 'My work',
     title: 'Selected work',
+    allTitle: 'All projects',
+    viewAll: 'View all projects',
+    pageTitle: 'All projects — Abdulrahman M. Hashem',
     intro: 'Each project, told the way it happened: context, problem, process, solution, impact.',
     filterLabel: 'Filter projects by category',
     all: 'All',

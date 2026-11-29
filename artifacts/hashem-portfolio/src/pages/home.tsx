@@ -22,7 +22,7 @@ export default function Home() {
     <>
       <Hero />
       <BrandsMarquee />
-      <WorkSection />
+      <WorkSection featuredOnly />
       <About after={SHOW_IDENTITY_SLIDER ? <IdentityBento /> : undefined} />
       <KindWords />
       <Teaching />

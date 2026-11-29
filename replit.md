@@ -50,7 +50,8 @@ _Describe the high-level user-facing capabilities of this app once they exist._
 - Keep “Who I am, in tiles” compact and visually secondary, like the company-logo strip, not a large bento grid.
 - Identity cards use stacked icon, title, and description in a single auto-scrolling row like the company logos, with a pause control.
 - Do not use the decorative three-square dividers anywhere; they look like non-working pagination indicators.
-- Keep the project filter bar hidden for now because there are few projects. Preserve the filter code for future use and show every project while filters are hidden.
+- Show the first four projects in the data order on the homepage with a “View all projects” link to `/work`, which lists all projects.
+- Keep the project filter bar hidden for now because there are few projects. Preserve the filter code for future use; the homepage shows four featured projects and the dedicated projects page shows all.
 - Keep social media icons out of the hero; retain them in the footer.
 - Do not restore removed hero chips, intro, availability status, or CTA buttons. Keep email addresses and phone numbers out of visible copy; retain floating WhatsApp access.
 

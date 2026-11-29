@@ -1,5 +1,7 @@
 import { useMemo, useState } from 'react';
 import { useTranslation } from 'react-i18next';
+import { Link } from 'react-router-dom';
+import { ArrowUpRight } from 'lucide-react';
 import { projects, projectCategories } from '@/data/projects';
 import { ProjectCard } from './project-card';
 
@@ -7,12 +9,14 @@ const ALL = '__all__';
 // Keep filtering available for a larger portfolio; show every project while hidden.
 const SHOW_PROJECT_FILTERS = false;
 
-export function WorkSection() {
+export function WorkSection({ featuredOnly = false }: { featuredOnly?: boolean }) {
   const { t } = useTranslation();
+  const Heading = featuredOnly ? 'h2' : 'h1';
+  const collection = useMemo(() => featuredOnly ? projects.slice(0, 4) : projects, [featuredOnly]);
   const [active, setActive] = useState<string>(ALL);
   const visible = useMemo(
-    () => (!SHOW_PROJECT_FILTERS || active === ALL ? projects : projects.filter((p) => p.categories.includes(active))),
-    [active],
+    () => (!SHOW_PROJECT_FILTERS || active === ALL ? collection : collection.filter((p) => p.categories.includes(active))),
+    [active, collection],
   );
   const filters = [ALL, ...projectCategories];
 
@@ -22,7 +26,7 @@ export function WorkSection() {
         <div className="grid gap-8 md:grid-cols-12 md:items-end">
           <div className="md:col-span-7">
             <p className="kicker section-eyebrow">{t('work.kicker')}</p>
-            <h2 id="work-title" className="display mt-4 text-[clamp(2.5rem,5.6vw,3.75rem)]">{t('work.title')}</h2>
+            <Heading id="work-title" className="display mt-4 text-[clamp(2.5rem,5.6vw,3.75rem)]">{t(featuredOnly ? 'work.title' : 'work.allTitle')}</Heading>
           </div>
           <p className="text-[var(--muted-c)] md:col-span-5 md:text-end">{t('work.intro')}</p>
         </div>
@@ -47,6 +51,13 @@ export function WorkSection() {
             </li>
           ))}
         </ul>
+        {featuredOnly && projects.length > visible.length && (
+          <div className="mt-14 flex justify-center">
+            <Link to="/work" className="btn-primary" data-testid="link-all-projects">
+              {t('work.viewAll')} <ArrowUpRight size={20} aria-hidden />
+            </Link>
+          </div>
+        )}
       </div>
     </section>
   );

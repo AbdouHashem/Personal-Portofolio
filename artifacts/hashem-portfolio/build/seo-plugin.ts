@@ -45,7 +45,10 @@ export function portfolioSeo(root: string, base: string): Plugin {
         projects: { slug: string; title: string; summary: string }[];
       };
       const slugs = new Set<string>();
-      const routes = ['/'];
+      const routes = ['/', '/work'];
+      this.emitFile({ type: 'asset', fileName: 'work/index.html',
+        source: head(shell, 'All projects — Abdulrahman M. Hashem',
+          'Each project, told the way it happened: context, problem, process, solution, impact.', '/work') });
       for (const project of projects) {
         if (!/^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(project.slug) || slugs.has(project.slug)) throw new Error(`Invalid or duplicate project slug: ${project.slug}`);
         slugs.add(project.slug);
