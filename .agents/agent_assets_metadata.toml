@@ -1,0 +1,9 @@
+uploads = []
+generated = []
+
+[[outputs]]
+id = "2ATYFOLwq3FQCY8Zj00Lu"
+uri = "file://artifacts/portfolio-showcase/public/audio/bg_music.mp3"
+type = "audio"
+title = "background music"
+description = "Generated music: Minimal modern electronic instrumental with soft piano and pulsing synth bass scoring a designer portfolio showcase film. 100 BPM, warm, confident, clean. Short intro, steady build, …"

@@ -1,0 +1,29 @@
+kind = "video"
+videoAspectRatio = "16:9"
+previewPath = "/portfolio-showcase/"
+title = "Abdulrahman Hashem — Portfolio Showcase"
+description = "An animated showcase of Abdulrahman Hashem’s portfolio, featuring his existing identity, project visuals, and photographs."
+version = "1.0.0"
+id = "artifacts/portfolio-showcase"
+router = "path"
+
+[[services]]
+name = "web"
+paths = [ "/portfolio-showcase/" ]
+localPort = 19923
+
+[services.development]
+run = "pnpm --filter @workspace/portfolio-showcase run dev"
+
+[services.production]
+build = [ "pnpm", "--filter", "@workspace/portfolio-showcase", "run", "build" ]
+serve = "static"
+publicDir = "artifacts/portfolio-showcase/dist/public"
+
+[[services.production.rewrites]]
+from = "/*"
+to = "/index.html"
+
+[services.env]
+PORT = "19923"
+BASE_PATH = "/portfolio-showcase/"
