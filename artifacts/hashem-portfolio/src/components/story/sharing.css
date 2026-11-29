@@ -58,13 +58,12 @@
 }
 #teaching .sh-voices > li { flex: none; inline-size: min(86%, 24rem); scroll-snap-align: start; display: flex; }
 @media (min-width: 768px) {
-  #teaching .sh-voices { display: grid; grid-template-columns: 1.35fr 1fr; overflow: visible; padding: 0; }
-  #teaching .sh-voices > li { inline-size: auto; }
-  #teaching .sh-voices > li:first-child { grid-row: span 2; }
+  #teaching .sh-voices-featured { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); overflow: visible; padding: 0; }
+  #teaching .sh-voices-featured > li { inline-size: auto; }
 }
 #teaching .sh-voice {
   display: flex; flex-direction: column; inline-size: 100%; padding: 1.5rem; border-radius: 20px;
-  border: 1px dashed var(--line); background: color-mix(in srgb, var(--card-c) 55%, transparent);
+  border: 1px solid var(--line); background: color-mix(in srgb, var(--card-c) 55%, transparent);
 }
 #teaching .sh-voice.is-featured { padding: clamp(1.75rem, 3.5vw, 2.75rem); border-style: solid; background: var(--card-c); }
 #teaching .sh-marks { font-family: var(--font-display); font-weight: 800; line-height: .7; color: var(--accent-c); font-size: 2.5rem; }

@@ -120,6 +120,8 @@ export const sharingWall: { imageId: string; place: PlaceId; layout: TileLayout 
 
 export const sharingVoices = {
   title: 'Voices from the room',
+  featuredLabel: 'Featured training participant voices, swipe to see more',
+  logoQuoteId: 'st-1',
   railLabel: 'Training participant voices, swipe to see more',
   anonymousName: 'Training participant',
   anonymousInitials: 'TP',

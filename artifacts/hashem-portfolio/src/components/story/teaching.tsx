@@ -50,14 +50,15 @@ function PlaceCard({ place, onOpen }: { place: SharingPlace; onOpen: (p: Sharing
 
 function Voice({ item, featured }: { item: Testimonial; featured: boolean }) {
   const anon = !item.name.trim() || isPending(item.name) || item.name === sharingVoices.anonymousName;
-  const name = anon ? sharingVoices.anonymousName : item.name;
+  const name = anon ? sharingVoices.anonymousName
+    : item.nameConfirmed === false ? initials(item.name).split('').join('. ') + '.' : item.name;
   const meta = item.role && !isPending(item.role) ? item.role : '';
   const creativa = placeById('creativa').gallery.find((g) => g.id === 'creativa-logo')!;
   return (
     <figure className={'sh-voice' + (featured ? ' is-featured' : '')} data-testid={'card-voice-' + item.id}>
       <div className="flex items-start justify-between gap-4">
         <span className="sh-marks" aria-hidden>&ldquo;</span>
-        {featured && (
+        {item.id === sharingVoices.logoQuoteId && (
           <span className="sh-logo-tile" title={sharingVoices.featuredLogoCaption}>
             <img src={creativa.src} alt={sharingVoices.featuredLogoAlt} width={64} height={64} loading="lazy" />
           </span>
@@ -123,9 +124,14 @@ export function Teaching() {
 
         <div id="sharing-voices" data-reveal className="mt-20">
           <h3 className="font-[family-name:var(--font-display)] text-2xl font-extrabold tracking-[-.01em]">{sharingVoices.title}</h3>
+          <ul className="sh-voices sh-voices-featured mt-6" aria-label={sharingVoices.featuredLabel} tabIndex={0} data-testid="list-voices-featured">
+            {studentTestimonials.filter((item) => item.featured).map((item) => (
+              <li key={item.id}><Voice item={item} featured /></li>
+            ))}
+          </ul>
           <ul className="sh-voices mt-6" aria-label={sharingVoices.railLabel} tabIndex={0} data-testid="list-voices">
-            {studentTestimonials.map((t, i) => (
-              <li key={t.id}><Voice item={t} featured={i === 0} /></li>
+            {studentTestimonials.filter((item) => !item.featured).map((item) => (
+              <li key={item.id}><Voice item={item} featured={false} /></li>
             ))}
           </ul>
         </div>
