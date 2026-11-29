@@ -1,0 +1,113 @@
+import { useEffect, useRef, useState } from 'react';
+import { Link, useLocation } from 'react-router-dom';
+import { useTranslation } from 'react-i18next';
+import { AnimatePresence, motion, useReducedMotion } from 'framer-motion';
+import { ArrowUpRight, Menu, X } from 'lucide-react';
+import { Logo } from './logo';
+import { ThemeToggle } from './theme-toggle';
+import { SocialIcons } from './social-icons';
+import { navItems } from '@/data/navigation';
+import { contact } from '@/data/contact';
+import { useSectionNav } from '@/lib/use-section-nav';
+
+export function Navbar() {
+  const { t } = useTranslation();
+  const go = useSectionNav();
+  const { pathname } = useLocation();
+  const [open, setOpen] = useState(false);
+  const menuBtn = useRef<HTMLButtonElement>(null);
+  const panel = useRef<HTMLDivElement>(null);
+  const reduce = useReducedMotion();
+
+  useEffect(() => setOpen(false), [pathname]);
+
+  useEffect(() => {
+    if (!open) return;
+    const prev = document.body.style.overflow;
+    document.body.style.overflow = 'hidden';
+    const focusables = () => Array.from(panel.current?.querySelectorAll<HTMLElement>('a[href],button:not([disabled])') ?? []);
+    requestAnimationFrame(() => focusables()[0]?.focus());
+    const onKey = (e: KeyboardEvent) => {
+      if (e.key === 'Escape') { setOpen(false); return; }
+      if (e.key !== 'Tab') return;
+      const f = focusables(); if (!f.length) return;
+      const first = f[0], last = f[f.length - 1];
+      if (e.shiftKey && document.activeElement === first) { e.preventDefault(); last.focus(); }
+      else if (!e.shiftKey && document.activeElement === last) { e.preventDefault(); first.focus(); }
+    };
+    document.addEventListener('keydown', onKey);
+    return () => { document.body.style.overflow = prev; document.removeEventListener('keydown', onKey); menuBtn.current?.focus(); };
+  }, [open]);
+
+  const select = (id: string) => { setOpen(false); requestAnimationFrame(() => go(id)); };
+
+  return (
+    <>
+      <header className="fixed inset-x-0 top-4 z-50 flex justify-center px-4">
+        <nav aria-label={t('nav.primary')}
+          className="flex w-full max-w-[760px] items-center gap-2 rounded-full border border-[var(--line)] bg-[var(--nav-bg)] py-2 ps-5 pe-2 backdrop-blur-xl">
+          <Link to="/" aria-label={t('nav.home')} className="flex items-center gap-3 rounded-full py-1 text-[var(--text)]" data-testid="link-home">
+            <Logo className="h-[18px] w-auto" />
+          </Link>
+          <ul className="mx-auto hidden items-center gap-1 md:flex">
+            {navItems.map((n) => (
+              <li key={n.target}>
+                <a href={'/#' + n.target} onClick={(e) => { e.preventDefault(); go(n.target); }}
+                  className="rounded-full px-3.5 py-2 text-[0.9375rem] font-medium text-[var(--muted-c)] transition-colors hover:text-[var(--text)]"
+                  data-testid={'link-nav-' + n.target}>{t(n.key)}</a>
+              </li>
+            ))}
+          </ul>
+          <div className="ms-auto flex items-center gap-1 md:ms-0">
+            <ThemeToggle />
+            <a href="/#contact" onClick={(e) => { e.preventDefault(); go('contact'); }} className="btn-primary sm hidden md:inline-flex" data-testid="button-nav-contact">
+              {t('nav.contactCta')}
+            </a>
+            <button ref={menuBtn} type="button" onClick={() => setOpen(true)} aria-expanded={open} aria-controls="mobile-menu"
+              aria-label={t('nav.openMenu')} className="grid size-10 place-items-center rounded-full bg-[var(--text)] text-[var(--bg)] md:hidden" data-testid="button-menu-open">
+              <Menu size={18} aria-hidden />
+            </button>
+          </div>
+        </nav>
+      </header>
+
+      <AnimatePresence>
+        {open && (
+          <motion.div id="mobile-menu" ref={panel} role="dialog" aria-modal="true" aria-label={t('nav.menu')}
+            initial={{ opacity: 0 }} animate={{ opacity: 1 }} exit={{ opacity: 0 }} transition={{ duration: reduce ? 0 : 0.3 }}
+            className="fixed inset-0 z-[60] flex flex-col bg-[var(--bg)] md:hidden">
+            <div aria-hidden className="kufic-grid pointer-events-none absolute inset-0" />
+            <div className="relative flex items-center justify-between px-8 pt-8">
+              <Logo className="h-[22px] w-auto text-[var(--text)]" />
+              <div className="flex items-center gap-2">
+                <ThemeToggle />
+                <button type="button" onClick={() => setOpen(false)} aria-label={t('nav.closeMenu')}
+                  className="grid size-10 place-items-center rounded-full bg-[var(--text)] text-[var(--bg)]" data-testid="button-menu-close">
+                  <X size={18} aria-hidden />
+                </button>
+              </div>
+            </div>
+            <ol className="relative mt-auto px-8">
+              {navItems.map((n, i) => (
+                <motion.li key={n.target} initial={{ opacity: 0, y: reduce ? 0 : 24 }} animate={{ opacity: 1, y: 0 }}
+                  transition={{ delay: reduce ? 0 : 0.06 * i + 0.08, duration: 0.45, ease: [0.2, 0.8, 0.2, 1] }}
+                  className="border-b border-[var(--line)]">
+                  <a href={'/#' + n.target} onClick={(e) => { e.preventDefault(); select(n.target); }}
+                    className="group flex items-baseline gap-4 py-5" data-testid={'link-mobile-' + n.target}>
+                    <span className="kicker tabular-nums">0{i + 1}</span>
+                    <span className="display text-[clamp(2.25rem,10vw,3.5rem)] text-[var(--text)]">{t(n.key)}</span>
+                    <ArrowUpRight className="ms-auto self-center text-[var(--accent-c)]" aria-hidden />
+                  </a>
+                </motion.li>
+              ))}
+            </ol>
+            <div className="relative flex flex-wrap items-center justify-between gap-4 px-8 pb-10 pt-8">
+              <a href={'mailto:' + contact.email} className="link-u text-[var(--soft)]">{contact.email}</a>
+              <SocialIcons />
+            </div>
+          </motion.div>
+        )}
+      </AnimatePresence>
+    </>
+  );
+}

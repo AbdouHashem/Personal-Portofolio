@@ -1,0 +1,52 @@
+# Hashem Portfolio
+
+A static English-language Product / UX Designer portfolio with a square-Kufic visual identity.
+
+## Run & Operate
+
+- `pnpm --filter @workspace/api-server run dev` — run the API server (port 5000)
+- `pnpm run typecheck` — full typecheck across all packages
+- `pnpm run build` — typecheck + build all packages
+- `pnpm --filter @workspace/api-spec run codegen` — regenerate API hooks and Zod schemas from the OpenAPI spec
+- `pnpm --filter @workspace/db run push` — push DB schema changes (dev only)
+- Required env: `DATABASE_URL` — Postgres connection string
+
+## Stack
+
+- pnpm workspaces, Node.js 24, TypeScript 5.9
+- API: Express 5
+- DB: PostgreSQL + Drizzle ORM
+- Validation: Zod (`zod/v4`), `drizzle-zod`
+- API codegen: Orval (from OpenAPI spec)
+- Build: esbuild (CJS bundle)
+
+## Where things live
+
+_Populate as you build — short repo map plus pointers to the source-of-truth file for DB schema, API contracts, theme files, etc._
+
+## Architecture decisions
+
+_Populate as you build — non-obvious choices a reader couldn't infer from the code (3-5 bullets)._
+
+## Product
+
+_Describe the high-level user-facing capabilities of this app once they exist._
+
+## User preferences
+
+- Build one approved phase at a time and stop after each phase for review. Phase 1 was approved; later phases require approval.
+- Phase 1: tokens, fonts, theme toggle, SVG logo, floating navbar, hero, footer, routing.
+- Phase 2: brands marquee, work grid, project template with all block types, Insutech case study.
+- Phase 3: testimonials, about and identity bento, teaching, AI products, philosophy, contact.
+- Phase 4: motion, responsive/accessibility/SEO polish, performance check, deployment.
+- Static frontend only: no backend, database, authentication, CMS, or analytics.
+- Content belongs in typed data files; UI labels go through an English-only i18n layer. Use logical CSS properties to prepare for future Arabic without loading Arabic fonts.
+- Use supplied brand assets and facts. Missing content must be marked `[ADD]`; never invent testimonials, client names, social profiles, or impact results.
+
+## Gotchas
+
+_Populate as you build — sharp edges, "always run X before Y" rules._
+
+## Pointers
+
+- See the `pnpm-workspace` skill for workspace structure, TypeScript setup, and package details
