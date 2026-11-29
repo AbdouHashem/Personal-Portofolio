@@ -40,12 +40,12 @@ export function Hero() {
             </motion.span>
           </h1>
 
-          <motion.div {...up(0.26)} className="mt-8 grid gap-8 md:grid-cols-12 md:items-end">
+          <motion.div {...up(0.26)} className="mt-5 grid gap-8 md:grid-cols-12 md:items-end">
             <div className="md:col-span-7">
-              <p className="font-[family-name:var(--font-display)] text-[clamp(1.5rem,3vw,2.375rem)] font-light tracking-[-0.01em] text-[var(--soft)]" data-testid="text-hero-role">
+              <p className="font-[family-name:var(--font-display)] text-[clamp(1.5rem,3vw,2.375rem)] leading-tight font-light tracking-[-0.01em] text-[var(--soft)]" data-testid="text-hero-role">
                 {identity.role}
               </p>
-              <SocialIcons className="mt-5" />
+              <SocialIcons className="mt-3" />
             </div>
           </motion.div>
         </div>
