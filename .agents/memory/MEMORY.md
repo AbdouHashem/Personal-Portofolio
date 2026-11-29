@@ -1,0 +1,1 @@
+- [Package-manager compatibility](package-manager-compatibility.md) — avoid pnpm self-installation in Replit when pinning a version for external hosting.
