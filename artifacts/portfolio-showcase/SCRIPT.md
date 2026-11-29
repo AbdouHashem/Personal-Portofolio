@@ -13,7 +13,7 @@
 2. **About (4.5–9.5 s)**. Split: portrait cutout on a deep-teal square (right, 70% of the height), left kinetic line "4+ years turning complex problems into intuitive experiences." Chips appear in a stagger: Mathematics, Computer Science, Calligrapher, Teacher. Exit: the teal square scales up to fill the frame (carry element).
 3. **Insutech (9.5–16.5 s)**. Ink stage. Hero products image is revealed by mask (contain, 62% width). Title "Insutech Website Revamping". Counters 92 Products / 60 Solutions / 40 Projects count up on the beat. Line: "Five personas. One menu." Exit: the image zooms past the camera, and paper wipes up.
 4. **Process (16.5–22.5 s)**. Paper. Three real artifacts fan in as cards (repository, templates, mega menu), each tilted, with a stagger. Bottom: IA path pills Business line → Product line → Category* → Subcategory* → Product, filling teal one by one. Kicker: "40 reusable sections · 12 categories". Exit: cards slide down and photo strip pushes in.
-5. **Sharing (22.5–27 s)**. Headline "What I learn, I share." Three Creativa session photos and the GDSC poster in a memory wall, mask reveals, slow drift. Captions: GDSC Tanta · 8 weeks, Creativa · MCIT · 18 hours. Exit: tiles collapse into one square.
+5. **Sharing (22.5–27 s)**. Headline "Sharing What I Know" Three Creativa session photos and the GDSC poster in a memory wall, mask reveals, slow drift. Captions: GDSC Tanta · 8 weeks, Creativa · MCIT · 18 hours. Exit: tiles collapse into one square.
 6. **Lockup (27–30 s)**. Deep-teal block expands; "Abdulrahman M.Hashem" in paper colour, "Product / UX Designer"; modules settle. Final hold 1 s, then fade to paper for the loop.
 
 Placeholder project data ([ADD]) is intentionally excluded.

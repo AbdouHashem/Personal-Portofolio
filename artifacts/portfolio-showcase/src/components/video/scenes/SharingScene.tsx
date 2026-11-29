@@ -24,7 +24,7 @@ export function SharingScene() {
       ))}
       <div className="absolute" style={{ left: '7vw', top: '22vh', width: '31vw' }}>
         <motion.div className="kick" style={{ fontSize: '1.1vw', color: 'var(--teal)' }} initial={{ opacity: 0 }} animate={{ opacity: 1 }} transition={{ delay: 0.8 }}>Sharing knowledge</motion.div>
-        {['What I learn,', 'I share.'].map((w, i) => (
+        {['Sharing', 'What I Know'].map((w, i) => (
           <div key={w} style={{ overflow: 'hidden' }}>
             <motion.div className="disp" style={{ fontSize: '5vw', color: i ? 'var(--teal)' : 'var(--ink)', paddingBottom: '0.3vw' }}
               initial={{ y: '110%' }} animate={{ y: 0 }} exit={{ y: '-110%', transition: { duration: 0.4 } }}
