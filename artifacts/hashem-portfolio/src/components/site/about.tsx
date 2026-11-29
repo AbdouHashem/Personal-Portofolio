@@ -24,7 +24,7 @@ export function About({ after }: { after?: ReactNode }) {
             height={portrait.height}
             loading="lazy"
             decoding="async"
-            className="aspect-square w-full object-contain"
+            className="about-portrait aspect-square w-full object-contain"
           />
         </div>
       </div>

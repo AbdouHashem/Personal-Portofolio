@@ -532,6 +532,11 @@ a.social-circle:hover { transform: translateY(-2px); }
 }
 .bento-note { color: var(--muted-c); }
 
+.about-portrait {
+  -webkit-mask-image: linear-gradient(to bottom, #000 94%, transparent 100%);
+          mask-image: linear-gradient(to bottom, #000 94%, transparent 100%);
+}
+
 .teach-row { transition: background-color .3s var(--ease); }
 .teach-row:hover { background: color-mix(in srgb, var(--text) 3%, transparent); }
 
