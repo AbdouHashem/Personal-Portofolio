@@ -35,7 +35,7 @@ export const items: RecognitionItem[] = [
     id: 'al-ain-2019',
     title: 'Creative Student Forum · Al Ain University',
     result: '3rd place',
-    chips: ['Graduation project', '2019'],
+    chips: ['Graduation project'],
     folder: '/recognition/al-ain-2019',
     text: 'Won third place with Sada, my graduation project: an e-learning platform.',
     links: [
