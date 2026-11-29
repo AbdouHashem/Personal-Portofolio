@@ -39,7 +39,7 @@ export const items: RecognitionItem[] = [
     folder: '/recognition/al-ain-2019',
     text: 'Won third place with Sada, my graduation project: an e-learning platform.',
     links: [
-      { label: 'View project', href: 'https://app.notion.com/p/Sada-E-learning-Platform-ed77ab5047ab46e2a06d59692df2ced9' },
+      { label: 'Details', href: 'https://app.notion.com/p/Sada-E-learning-Platform-ed77ab5047ab46e2a06d59692df2ced9' },
     ],
   },
   {
@@ -49,7 +49,7 @@ export const items: RecognitionItem[] = [
     chips: ['Competition', '[ADD year]'],
     folder: '/recognition/ux-league',
     text: 'Third place in UX League, organized by UX Breakfast. [ADD one line: the challenge and what I designed.]',
-    links: [{ label: 'View project', href: null }],
+    links: [{ label: 'Details', href: null }],
   },
   {
     id: 'products-league',
@@ -59,7 +59,7 @@ export const items: RecognitionItem[] = [
     folder: '/recognition/products-league',
     logo: sortedFiles.find((file) => file.path.toLowerCase() === '/recognition/products-league/logo.png')?.url,
     text: 'Fourth place in Products League, organized by UX Breakfast. [ADD one line: the challenge and what I designed.]',
-    links: [{ label: 'View project', href: null }],
+    links: [{ label: 'Details', href: null }],
   },
 ];
 

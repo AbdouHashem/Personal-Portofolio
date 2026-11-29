@@ -61,14 +61,21 @@ export function Recognition() {
                     ))}
                   </ul>
                   {recognitionText(card.text) && <p className="mt-4 leading-relaxed text-[var(--soft)]">{recognitionText(card.text)}</p>}
-                  {visibleLinks(card).length > 0 && <div className="mt-auto flex flex-wrap gap-2 pt-6">
+                  <div className="mt-auto flex flex-wrap gap-2 pt-6">
                     {visibleLinks(card).map((link) => (
                       <a key={link.label} href={link.href!} target="_blank" rel="noopener noreferrer"
                         className="chip px-3 text-sm">
                         {link.label}<ArrowUpRight size={16} aria-hidden />
                       </a>
                     ))}
-                  </div>}
+                    {card.links.some((link) => link.label === 'Details' && !link.href?.trim()) && (
+                      <span role="link" aria-disabled="true" title="Project link not added yet"
+                        aria-label={`Details for ${card.title}, link not added yet`}
+                        className="chip cursor-not-allowed px-3 text-sm opacity-50">
+                        Details <ArrowUpRight size={16} aria-hidden />
+                      </span>
+                    )}
+                  </div>
                 </div>
               </article>
             </li>
