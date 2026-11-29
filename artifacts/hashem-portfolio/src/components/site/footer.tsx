@@ -8,9 +8,7 @@ export function Footer() {
   const { t } = useTranslation();
   const toTop = () => window.scrollTo({ top: 0, behavior: window.matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' });
   const rows = [
-    { label: t('footer.email'), value: contact.email, href: 'mailto:' + contact.email, id: 'email' },
-    { label: t('footer.phone'), value: contact.phoneDisplay, href: contact.phoneHref, id: 'phone' },
-    { label: t('footer.whatsapp'), value: contact.phoneDisplay, href: contact.whatsapp, id: 'whatsapp', ext: true },
+    { label: t('footer.whatsapp'), value: t('footer.whatsapp'), href: contact.whatsapp, id: 'whatsapp', ext: true },
   ];
   return (
     <footer id="contact" tabIndex={-1} aria-labelledby="contact-title" className="relative overflow-hidden border-t border-[var(--line)] bg-[var(--surface)] outline-none">
@@ -20,7 +18,7 @@ export function Footer() {
         <p className="kicker">{t('footer.kicker')}</p>
         <h2 id="contact-title" className="display mt-5 max-w-[14ch] text-[clamp(2.5rem,6.5vw,5.5rem)]">{t('footer.title')}</h2>
 
-        <ul className="mt-14 grid gap-px overflow-hidden rounded-[20px] border border-[var(--line)] bg-[var(--line)] sm:grid-cols-3">
+        <ul className="mt-14 grid gap-px overflow-hidden rounded-[20px] border border-[var(--line)] bg-[var(--line)]">
           {rows.map((r) => (
             <li key={r.id} className="bg-[var(--surface)]">
               <a href={r.href} target={r.ext ? '_blank' : undefined} rel={r.ext ? 'noreferrer' : undefined}

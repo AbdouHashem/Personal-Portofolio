@@ -1,10 +1,9 @@
 import { useTranslation } from 'react-i18next';
 import { motion, useReducedMotion } from 'framer-motion';
-import { ArrowDownRight, ArrowRight, Mail, Phone } from 'lucide-react';
+import { ArrowDownRight } from 'lucide-react';
 import { Logo } from './logo';
 import { SocialIcons } from './social-icons';
 import { identity } from '@/data/identity';
-import { contact } from '@/data/contact';
 import { useSectionNav } from '@/lib/use-section-nav';
 
 const ease = [0.2, 0.8, 0.2, 1] as const;
@@ -34,11 +33,6 @@ export function Hero() {
       </motion.div>
 
       <div className="container-wide relative flex min-h-[100dvh] flex-col pb-10 pt-28 md:pt-32">
-        <motion.div {...up(0)} className="flex items-center justify-between">
-          <span className="chip" data-testid="text-hero-kicker">{t('hero.kicker')}</span>
-          <span className="chip tabular-nums" data-testid="text-hero-year">{identity.year}</span>
-        </motion.div>
-
         <div className="my-auto py-14">
           <h1 id="hero-title" className="display text-[clamp(3rem,9.4vw,8.5rem)] leading-[0.98] text-[var(--text)]" data-testid="text-hero-name">
             <motion.span {...up(0.08)} className="block">{first}</motion.span>
@@ -67,9 +61,6 @@ export function Hero() {
                 </span>
               )}
               <div className="flex flex-wrap gap-3">
-                <button type="button" onClick={() => go('work')} className="btn-primary" data-testid="button-view-work">
-                  {t('hero.viewWork')} <ArrowRight size={18} className="arrow" aria-hidden />
-                </button>
                 <button type="button" onClick={() => go('contact')} className="chip min-h-[3.25rem] px-6" data-testid="button-say-hello">
                   {t('hero.sayHello')}
                 </button>
@@ -79,12 +70,6 @@ export function Hero() {
         </div>
 
         <motion.div {...up(0.36)} className="flex flex-wrap items-center gap-3 border-t border-[var(--line)] pt-6">
-          <a href={'mailto:' + contact.email} className="chip" aria-label={t('hero.emailLabel', { email: contact.email })} data-testid="link-hero-email">
-            <Mail size={16} aria-hidden /> {contact.email}
-          </a>
-          <a href={contact.phoneHref} className="chip" aria-label={t('hero.phoneLabel', { phone: contact.phoneDisplay })} data-testid="link-hero-phone">
-            <Phone size={16} aria-hidden /> <span dir="ltr">{contact.phoneDisplay}</span>
-          </a>
           <SocialIcons className="sm:ms-auto" />
         </motion.div>
       </div>

@@ -3,6 +3,8 @@ import { useLocation } from 'react-router-dom';
 import { useTranslation } from 'react-i18next';
 import { Navbar } from './navbar';
 import { Footer } from './footer';
+import { FaWhatsapp } from 'react-icons/fa';
+import { contact } from '@/data/contact';
 import { scrollToId } from '@/lib/use-section-nav';
 
 export function Layout({ children }: { children: ReactNode }) {
@@ -25,6 +27,16 @@ export function Layout({ children }: { children: ReactNode }) {
       <Navbar />
       <main id="main" tabIndex={-1} className="outline-none">{children}</main>
       <Footer />
+      <a
+        href={contact.whatsapp}
+        target="_blank"
+        rel="noopener noreferrer"
+        aria-label={t('footer.whatsapp')}
+        title={t('footer.whatsapp')}
+        className="fixed end-5 bottom-[max(1.25rem,env(safe-area-inset-bottom))] z-50 flex size-14 items-center justify-center rounded-full border border-[var(--accent-c)] bg-[var(--accent-surface)] text-[var(--on-accent-surface)] shadow-lg transition-transform hover:scale-105 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[var(--accent-c)] motion-reduce:transition-none"
+      >
+        <FaWhatsapp size={30} aria-hidden />
+      </a>
     </>
   );
 }
