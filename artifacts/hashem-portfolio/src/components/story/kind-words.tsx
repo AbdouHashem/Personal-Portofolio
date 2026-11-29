@@ -9,7 +9,7 @@ export function KindWords() {
   return (
     <section id="kind-words" aria-labelledby="kind-words-title" className="border-t border-[var(--line)] bg-[var(--surface)]">
       <div className="container-site py-[clamp(5rem,10vw,8rem)]">
-        <SectionHead kicker={t('story.kindKicker')} title={t('story.kindTitle')} id="kind-words-title" />
+        <SectionHead kicker={t('story.kindKicker')} title={t('story.kindTitle')} id="kind-words-title" showDivider={false} />
         <div className="mt-12">
           <SnapRail label={t('story.kindRail')} id="rail-kind-words">
             {testimonials.map((item, i) => (
