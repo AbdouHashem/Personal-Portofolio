@@ -62,7 +62,7 @@ const en = {
     beauty: 'Beauty',
   },
   contact: {
-    lead: 'A product, a problem, or a class to teach. Write to me and I will reply personally.',
+    lead: 'A product, a problem, a job opportunity, or a class to teach. Write to me and I will reply personally.',
     emailMe: 'Email me',
     copy: 'Copy email',
     copied: 'Copied',
