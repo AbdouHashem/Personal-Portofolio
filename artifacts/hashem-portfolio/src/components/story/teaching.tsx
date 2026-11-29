@@ -6,6 +6,9 @@ import { SharingLightbox } from './sharing-lightbox';
 import { SnapRail } from './snap-rail';
 import './sharing.css';
 
+// Preserve the memory wall for a future revisit without crowding the section now.
+const SHOW_SHARING_WALL = false;
+
 const placeById = (id: PlaceId) => sharingPlaces.find((p) => p.id === id)!;
 const isPending = (v: string) => v.includes('[ADD');
 const initials = (name: string) => name.split(/\s+/).map((p) => p[0]).slice(0, 2).join('').toUpperCase();
@@ -94,7 +97,7 @@ export function Teaching() {
           <p className="mt-8 max-w-[80ch] text-lg leading-relaxed text-[var(--soft)]">{sharingHeader.paragraph}</p>
         </header>
 
-        <ul data-reveal className="sh-wall mt-14" aria-label={sharingUi.wallLabel}>
+        {SHOW_SHARING_WALL && <ul data-reveal className="sh-wall mt-14" aria-label={sharingUi.wallLabel}>
           {sharingWall.map((tile) => {
             const place = placeById(tile.place);
             const idx = place.gallery.findIndex((g) => g.id === tile.imageId);
@@ -111,7 +114,7 @@ export function Teaching() {
               </li>
             );
           })}
-        </ul>
+        </ul>}
 
         <div id="sharing-places" className="mt-16 grid gap-6 md:grid-cols-3">
           {sharingPlaces.map((p) => <PlaceCard key={p.id} place={p} onOpen={openGallery} />)}

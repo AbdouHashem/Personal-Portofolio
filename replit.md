@@ -31,6 +31,8 @@ _Describe the high-level user-facing capabilities of this app once they exist._
 
 ## User preferences
 
+- Keep the Sharing knowledge photo collage (memory wall) hidden for now because it feels crowded. Preserve its code and assets for a future revisit; keep the place cards and participant slider visible.
+
 - Default to dark mode regardless of system preference. Keep the light-mode toggle and remember the visitor's explicit choice.
 
 - Build one approved phase at a time and stop after each phase for review. Phase 4 is authorized.
