@@ -27,10 +27,8 @@ export function BrandsMarquee() {
     <section aria-labelledby="brands-title" className="border-t border-[var(--line)] py-[clamp(4.5rem,9vw,7rem)]">
       <div className="container-site mb-10 flex flex-wrap items-end justify-between gap-6">
         <div>
-          <p className="kicker">{t('brands.kicker')}</p>
           <h2 id="brands-title" className="display mt-4 max-w-[18ch] text-[clamp(2rem,4.2vw,3rem)]">{t('brands.title')}</h2>
         </div>
-        <p className="max-w-[34ch] text-[var(--muted-c)]">{t('brands.note')}</p>
       </div>
       <div tabIndex={0} role="group" aria-label={t('brands.region')} className="marquee-region" data-testid="region-brands">
         <Row items={brands} label={t('brands.row', { n: 1 })} />
