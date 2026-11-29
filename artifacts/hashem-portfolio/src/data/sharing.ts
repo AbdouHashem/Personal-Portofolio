@@ -1,6 +1,13 @@
 /** All copy and media for the Home "Sharing knowledge" section. Components only render this. */
-const base = import.meta.env.BASE_URL.replace(/\/$/, '');
-const src = (path: string) => `${base}/sharing/${path}`;
+// Resolve through Vite so images use the app's base path and fingerprinted production URLs.
+const images = import.meta.glob<string>('../assets/sharing/**/*.webp', {
+  eager: true, query: '?url', import: 'default',
+});
+const src = (path: string) => {
+  const url = images[`../assets/sharing/${path}`];
+  if (!url) throw new Error(`Missing sharing image: ${path}`);
+  return url;
+};
 
 export type PlaceId = 'gdsc-tanta' | 'creativa' | 'community';
 export type TileLayout = 'hero' | 'tall' | 'logo' | 'side' | 'row';
