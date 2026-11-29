@@ -4,12 +4,14 @@ import { projects, projectCategories } from '@/data/projects';
 import { ProjectCard } from './project-card';
 
 const ALL = '__all__';
+// Keep filtering available for a larger portfolio; show every project while hidden.
+const SHOW_PROJECT_FILTERS = false;
 
 export function WorkSection() {
   const { t } = useTranslation();
   const [active, setActive] = useState<string>(ALL);
   const visible = useMemo(
-    () => (active === ALL ? projects : projects.filter((p) => p.categories.includes(active))),
+    () => (!SHOW_PROJECT_FILTERS || active === ALL ? projects : projects.filter((p) => p.categories.includes(active))),
     [active],
   );
   const filters = [ALL, ...projectCategories];
@@ -25,7 +27,7 @@ export function WorkSection() {
           <p className="text-[var(--muted-c)] md:col-span-5 md:text-end">{t('work.intro')}</p>
         </div>
 
-        <div className="mt-10 border-y border-[var(--line)] py-4">
+        {SHOW_PROJECT_FILTERS && <div className="mt-10 border-y border-[var(--line)] py-4">
           <div role="group" aria-label={t('work.filterLabel')} className="-mx-1 flex gap-2 overflow-x-auto px-1 py-1 [scrollbar-width:none]">
             {filters.map((f) => (
               <button key={f} type="button" className="chip" aria-pressed={active === f} onClick={() => setActive(f)}
@@ -35,7 +37,7 @@ export function WorkSection() {
               </button>
             ))}
           </div>
-        </div>
+        </div>}
         <p className="sr-only" aria-live="polite">{t('work.showing', { count: visible.length })}</p>
 
         <ul className="mt-12 grid gap-x-8 gap-y-16 md:grid-cols-2">
