@@ -6,7 +6,7 @@ import { ArrowUpRight, Menu, X } from 'lucide-react';
 import { Logo } from './logo';
 import { ThemeToggle } from './theme-toggle';
 import { SocialIcons } from './social-icons';
-import { navItems } from '@/data/navigation';
+import { navItems, resumeUrl } from '@/data/navigation';
 import { useSectionNav } from '@/lib/use-section-nav';
 
 export function Navbar() {
@@ -59,8 +59,8 @@ export function Navbar() {
           </ul>
           <div className="ms-auto flex items-center gap-1 md:ms-0">
             <ThemeToggle />
-            <a href="/#contact" onClick={(e) => { e.preventDefault(); go('contact'); }} className="btn-primary sm nav-contact" data-testid="button-nav-contact">
-              {t('nav.contactCta')}
+            <a href={resumeUrl} target="_blank" rel="noopener noreferrer" className="btn-primary sm nav-contact" data-testid="button-nav-resume">
+              {t('nav.resumeCta')}
             </a>
             <button ref={menuBtn} type="button" onClick={() => setOpen(true)} aria-expanded={open} aria-controls="mobile-menu"
               aria-label={t('nav.openMenu')} className="grid size-10 place-items-center rounded-full bg-[var(--text)] text-[var(--bg)] md:hidden" data-testid="button-menu-open">
@@ -102,6 +102,8 @@ export function Navbar() {
             </ol>
             <div className="relative flex flex-wrap items-center justify-between gap-4 px-8 pb-10 pt-8">
               <SocialIcons />
+              <a href={resumeUrl} target="_blank" rel="noopener noreferrer" onClick={() => setOpen(false)}
+                className="btn-primary sm" data-testid="button-mobile-resume">{t('nav.resumeCta')}</a>
             </div>
           </motion.div>
         )}

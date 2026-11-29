@@ -9,7 +9,7 @@ const en = {
     work: 'My work',
     about: 'About me',
     contact: 'How to contact',
-    contactCta: "Let's talk",
+    resumeCta: 'Resume',
     openMenu: 'Open menu',
     closeMenu: 'Close menu',
     menu: 'Menu',

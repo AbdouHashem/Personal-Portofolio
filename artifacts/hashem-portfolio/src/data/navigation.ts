@@ -10,3 +10,5 @@ export const navItems: NavItem[] = [
   { key: 'nav.about', target: 'about' },
   { key: 'nav.contact', target: 'contact' },
 ];
+
+export const resumeUrl = 'https://drive.google.com/drive/u/0/folders/1gv_0jUQpo-ge2661QWmWA-kvUVsSIknk';
