@@ -1,4 +1,6 @@
 import { useTranslation } from 'react-i18next';
+import { useState } from 'react';
+import { Pause, Play } from 'lucide-react';
 import { brands, type Brand } from '@/data/brands';
 
 function Tile({ brand }: { brand: Brand }) {
@@ -23,11 +25,17 @@ function Row({ items, reverse, label }: { items: Brand[]; reverse?: boolean; lab
 
 export function BrandsMarquee() {
   const { t } = useTranslation();
+  const [paused, setPaused] = useState(false);
   return (
-    <section aria-labelledby="brands-title" className="border-t border-[var(--line)] py-[clamp(4.5rem,9vw,7rem)]">
+    <section aria-labelledby="brands-title" data-marquee-paused={paused} className="border-t border-[var(--line)] py-[clamp(4.5rem,9vw,7rem)]">
       <div className="container-site mb-10 flex flex-wrap items-end justify-between gap-6">
         <div>
           <h2 id="brands-title" className="display mt-4 max-w-[18ch] text-balance text-[clamp(2rem,4.2vw,3rem)]">{t('brands.title')}</h2>
+        </div>
+        <div className="motion-reduce:hidden">
+          <button type="button" className="lb-btn" onClick={() => setPaused(!paused)} aria-label={t(paused ? 'brands.resume' : 'brands.pause')} aria-pressed={paused}>
+            {paused ? <Play size={18} aria-hidden /> : <Pause size={18} aria-hidden />}
+          </button>
         </div>
       </div>
       <div tabIndex={0} role="group" aria-label={t('brands.region')} className="marquee-region" data-testid="region-brands">

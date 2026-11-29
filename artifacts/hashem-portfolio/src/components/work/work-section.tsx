@@ -15,7 +15,7 @@ export function WorkSection() {
   const filters = [ALL, ...projectCategories];
 
   return (
-    <section id="work" tabIndex={-1} aria-labelledby="work-title" className="border-t border-[var(--line)] bg-[var(--surface)] outline-none">
+    <section id="work" tabIndex={-1} aria-labelledby="work-title" className="work-grid border-t border-[var(--line)] bg-[var(--surface)] outline-none">
       <div className="container-site py-[clamp(5rem,10vw,8.5rem)]">
         <div className="grid gap-8 md:grid-cols-12 md:items-end">
           <div className="md:col-span-7">
@@ -31,7 +31,7 @@ export function WorkSection() {
               <button key={f} type="button" className="chip" aria-pressed={active === f} onClick={() => setActive(f)}
                 data-testid={'button-filter-' + (f === ALL ? 'all' : f.toLowerCase().replace(/\s+/g, '-'))}>
                 {f === ALL ? t('work.all') : f}
-                <span className="text-xs opacity-60">{f === ALL ? projects.length : projects.filter((p) => p.categories.includes(f)).length}</span>
+                <span className="text-xs">{f === ALL ? projects.length : projects.filter((p) => p.categories.includes(f)).length}</span>
               </button>
             ))}
           </div>

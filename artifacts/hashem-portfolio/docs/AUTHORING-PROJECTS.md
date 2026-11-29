@@ -51,7 +51,9 @@ Order in the array = order on the home page and the case-study number. `sections
 | `path` | `{ items: { label, optional? }[], caption? }` — stepped hierarchy |
 | `video` | `{ title, embedUrl: string \| null, caption? }` — `null` shows an [ADD video] frame |
 
-An image is `{ src, alt, caption? }`. `tone` (`ink` · `paper` · `surface` · `accent`) is the backdrop
+An image is `{ src, alt, caption?, width?, height? }`. Add intrinsic dimensions for the intended
+aspect ratio; otherwise a stable 16:9 frame is reserved so lazy image loading cannot shift the page.
+`tone` (`ink` · `paper` · `surface` · `accent`) is the backdrop
 behind contained artwork. Every image, including the cover, opens in the lightbox.
 
 A new block *type* (not a new project) is the only change that touches code: add it to the `Block`
@@ -62,3 +64,14 @@ union, and TypeScript will then refuse to build until `BlockView` in
 `src/data/brands.ts` contains only the eight supplied client logos. Its helper derives light/dark
 artwork from each supplied SVG, preserving colour accents while making white lettering legible
 on light cards. Do not add text-only brands or unprovided logos. The marquee stays in one row.
+
+## Search and sharing metadata
+
+The production build derives per-project HTML heads from `projects.ts`, including title, description,
+Open Graph, and Twitter tags. No separate route list needs editing. Project titles containing
+`[ADD]` are marked `noindex` and excluded from the sitemap.
+
+After the first publish, set `siteOrigin` in `src/data/seo.ts` to the verified production origin
+and rebuild. This enables canonical URLs and absolute sitemap entries without inventing a domain.
+Before then, `sitemap.xml` intentionally has no URL entries and the build warns about the missing origin.
+Never use the temporary development URL as the canonical origin.

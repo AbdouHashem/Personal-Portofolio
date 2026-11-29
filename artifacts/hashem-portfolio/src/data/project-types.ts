@@ -6,6 +6,9 @@
 
 export interface ProjectImage {
   src: string;
+  /** Optional intrinsic dimensions; a stable 16:9 frame is used when omitted. */
+  width?: number;
+  height?: number;
   /** Describe what the image shows, not what it is ("Mega menu grouped by business line"). */
   alt: string;
   caption?: string;

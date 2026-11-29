@@ -20,16 +20,16 @@ export function Hero() {
   const [first, ...rest] = identity.heroName.split(' ');
 
   return (
-    <section aria-labelledby="hero-title" className="relative overflow-hidden">
-      <div aria-hidden className="kufic-grid pointer-events-none absolute inset-0" />
+    <section aria-labelledby="hero-title" className="hero-section relative overflow-hidden">
+      <div aria-hidden className="hero-grid pointer-events-none absolute inset-0" />
       <motion.div aria-hidden initial={{ opacity: 0 }} animate={{ opacity: 0.07 }} transition={{ duration: reduce ? 0 : 1.2, delay: reduce ? 0 : 0.2 }}
-        className="pointer-events-none absolute end-[-8vw] top-[14vh] w-[min(78vw,980px)] text-[var(--text)] opacity-[0.07] md:top-[10vh]">
-        <Logo className="h-auto w-full" />
+        className="hero-mark pointer-events-none text-[var(--text)] opacity-[0.07]">
+        <Logo className="h-full w-full" />
       </motion.div>
 
       <div className="container-wide relative flex min-h-[100dvh] flex-col pb-10 pt-28 md:pt-32">
         <div className="my-auto py-14">
-          <h1 id="hero-title" className="display text-[clamp(3rem,9.4vw,8.5rem)] leading-[0.98] text-[var(--text)]" data-testid="text-hero-name">
+          <h1 id="hero-title" className="display text-[clamp(2.25rem,9.4vw,8.5rem)] leading-[0.98] text-[var(--text)]" data-testid="text-hero-name">
             <motion.span {...up(0.08)} className="block">{first}</motion.span>
             <motion.span {...up(0.16)} className="flex flex-wrap items-center gap-x-[0.25em]">
               <span>{rest.join(' ')}</span>
@@ -49,7 +49,7 @@ export function Hero() {
           </motion.div>
         </div>
 
-        <motion.div {...up(0.36)} className="flex flex-wrap items-center gap-3 border-t border-[var(--line)] pt-6">
+        <motion.div {...up(0.36)} className="flex flex-wrap items-center gap-3 border-t border-[var(--line)] pt-6 sm:pe-20">
           <SocialIcons className="sm:ms-auto" />
         </motion.div>
       </div>

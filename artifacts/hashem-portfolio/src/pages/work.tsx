@@ -30,7 +30,7 @@ export default function WorkPage() {
 
 function CaseStudy({ project }: { project: Project }) {
   const { t } = useTranslation();
-  useMeta(t('meta.project', { title: project.title }), project.summary);
+  useMeta(t('meta.project', { title: project.title }), project.summary, project.title.includes('[ADD'));
   const images = useMemo(() => collectImages(project), [project]);
   const [active, setActive] = useState<number | null>(null);
   // Index by object identity so a file reused in two blocks still opens the right slot.

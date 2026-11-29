@@ -9,10 +9,12 @@ import { Teaching } from '@/components/story/teaching';
 import { BuildingWithAi } from '@/components/story/building-with-ai';
 import { Philosophy } from '@/components/story/philosophy';
 import { useMeta } from '@/components/site/use-meta';
+import { useReveal } from '@/lib/use-reveal';
 
 export default function Home() {
   const { t } = useTranslation();
   useMeta(t('meta.home'));
+  useReveal();
   return (
     <>
       <Hero />

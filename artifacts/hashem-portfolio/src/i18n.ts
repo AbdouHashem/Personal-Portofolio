@@ -77,6 +77,8 @@ const en = {
     top: 'Back to top',
   },
   brands: {
+    pause: 'Pause brand animation',
+    resume: 'Resume brand animation',
     kicker: 'Brands I have worked with',
     title: 'Teams that trusted the work.',
     note: 'Hover or focus a row to pause it.',

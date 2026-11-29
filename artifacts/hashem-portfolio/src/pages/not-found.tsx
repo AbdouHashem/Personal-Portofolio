@@ -6,7 +6,7 @@ import { useMeta } from '@/components/site/use-meta';
 
 export default function NotFound() {
   const { t } = useTranslation();
-  useMeta(t('meta.notFound'));
+  useMeta(t('meta.notFound'), t('notFound.body'), true);
   return (
     <section className="relative overflow-hidden">
       <div aria-hidden className="kufic-grid pointer-events-none absolute inset-0" />

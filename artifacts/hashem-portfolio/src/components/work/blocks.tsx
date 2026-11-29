@@ -15,7 +15,10 @@ function Figure({ image, open, tone = 'paper', className = '', ratio }: { image:
     <figure className={className}>
       <button type="button" onClick={() => open(image)} className={'figure-btn tone-' + tone} aria-label={t('lightbox.open', { alt: image.alt })}
         data-testid={'button-image-' + image.src.split('/').pop()}>
-        <img src={image.src} alt={image.alt} loading="lazy" decoding="async" className={'block w-full object-contain ' + (ratio ?? '')} />
+        <img src={image.src} alt={image.alt} width={image.width ?? 1600} height={image.height ?? 900}
+          loading="lazy" decoding="async"
+          style={ratio ? undefined : { aspectRatio: `${image.width ?? 1600} / ${image.height ?? 900}` }}
+          className={'block w-full object-contain ' + (ratio ?? '')} />
         <span className="figure-zoom" aria-hidden><Maximize2 size={16} /></span>
       </button>
       {image.caption && <figcaption className="mt-3 text-sm text-[var(--muted-c)]"><AddText text={image.caption} /></figcaption>}

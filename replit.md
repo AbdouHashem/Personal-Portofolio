@@ -31,7 +31,7 @@ _Describe the high-level user-facing capabilities of this app once they exist._
 
 ## User preferences
 
-- Build one approved phase at a time and stop after each phase for review. Phase 3 is authorized; Phase 4 requires approval.
+- Build one approved phase at a time and stop after each phase for review. Phase 4 is authorized.
 - Phase 1: tokens, fonts, theme toggle, SVG logo, floating navbar, hero, footer, routing.
 - Phase 2: brands marquee, work grid, project template with all block types, Insutech case study.
 - Phase 3: testimonials, about and identity bento, teaching, AI products, philosophy, contact.
@@ -46,6 +46,10 @@ _Describe the high-level user-facing capabilities of this app once they exist._
 - Do not restore removed hero chips, intro, availability status, or CTA buttons. Keep email addresses and phone numbers out of visible copy; retain floating WhatsApp access.
 
 ## Gotchas
+
+- Phase 4 is authorized. Do not publish automatically; the user controls publishing.
+- Canonicals and sitemap entries require the verified published origin in `src/data/seo.ts`. Never substitute the temporary preview domain.
+- Fonts use preload plus `font-display: optional` intentionally: a slow font download must not cause a late text reflow.
 
 _Populate as you build — sharp edges, "always run X before Y" rules._
 
