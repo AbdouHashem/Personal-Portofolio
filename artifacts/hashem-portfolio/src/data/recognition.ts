@@ -40,7 +40,6 @@ export const items: RecognitionItem[] = [
     text: 'Won third place with Sada, my graduation project: an e-learning platform.',
     links: [
       { label: 'View project', href: 'https://app.notion.com/p/Sada-E-learning-Platform-ed77ab5047ab46e2a06d59692df2ced9' },
-      { label: 'Event photos', href: 'https://aau.ac.ae/ar/photos/view/1380' },
     ],
   },
   {
