@@ -39,6 +39,7 @@ const en = {
     kindRail: 'Testimonials, scroll horizontally',
     quoteMissing: '[ADD] Real quote.',
     quoteMissingBody: 'Add an approved quote in the person’s own words.',
+    readFullQuote: 'Read full recommendation',
     identityKicker: 'Crafting UX with\nDiverse Experiences',
     identityPause: 'Pause identity cards',
     identityResume: 'Resume identity cards',
