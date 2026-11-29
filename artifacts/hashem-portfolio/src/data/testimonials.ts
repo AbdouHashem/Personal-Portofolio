@@ -38,4 +38,6 @@ He is a proactive and fast learner who is always willing to explore new skills, 
 
 I'm glad to be working alongside him and I'm looking forward to seeing how much further he continues to grow as a designer.`,
   },
+  { id: 'placeholder-3', quote: null, name: '[ADD] Name', role: '[ADD] Role', company: '[ADD] Company' },
+  { id: 'placeholder-4', quote: null, name: '[ADD] Name', role: '[ADD] Role', company: '[ADD] Company' },
 ];
