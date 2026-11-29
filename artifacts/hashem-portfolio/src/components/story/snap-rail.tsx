@@ -3,7 +3,9 @@ import { useTranslation } from 'react-i18next';
 import { ArrowLeft, ArrowRight } from 'lucide-react';
 
 /** Scroll-snap rail with keyboard-friendly previous/next controls. */
-export function SnapRail({ label, children, id }: { label: string; children: ReactNode; id: string }) {
+export function SnapRail({ label, children, id, heading, stackHeadingOnMobile = false }: {
+  label: string; children: ReactNode; id: string; heading?: ReactNode; stackHeadingOnMobile?: boolean;
+}) {
   const { t } = useTranslation();
   const ref = useRef<HTMLDivElement>(null);
   const [edges, setEdges] = useState({ start: true, end: false });
@@ -37,13 +39,18 @@ export function SnapRail({ label, children, id }: { label: string; children: Rea
 
   return (
     <div>
-      <div className="flex justify-end gap-2">
+      <div className={heading && stackHeadingOnMobile
+        ? 'grid items-center gap-4 md:grid-cols-[minmax(0,1fr)_auto] md:gap-6'
+        : 'flex items-center justify-between gap-4'}>
+        {heading && <div className="min-w-0 flex-1">{heading}</div>}
+      <div className="ms-auto flex shrink-0 justify-end gap-2">
         <button type="button" className="lb-btn disabled:opacity-35" onClick={() => go(-1)} disabled={edges.start} aria-controls={id} aria-label={t('story.prev')} data-testid={'button-prev-' + id}>
           <ArrowLeft size={18} aria-hidden className="arrow" />
         </button>
         <button type="button" className="lb-btn disabled:opacity-35" onClick={() => go(1)} disabled={edges.end} aria-controls={id} aria-label={t('story.next')} data-testid={'button-next-' + id}>
           <ArrowRight size={18} aria-hidden className="arrow" />
         </button>
+      </div>
       </div>
       <div ref={ref} id={id} role="region" aria-roledescription="carousel" aria-label={label} tabIndex={0} className="snap-rail mt-6">
         {children}

@@ -121,14 +121,12 @@ export function Teaching() {
         </div>
 
         <div id="sharing-voices" data-reveal className="mt-20">
-          <h3 className="font-[family-name:var(--font-display)] text-2xl font-extrabold tracking-[-.01em]">{sharingVoices.title}</h3>
-          <div className="mt-6">
-            <SnapRail label={sharingVoices.railLabel} id="rail-students">
+            <SnapRail label={sharingVoices.railLabel} id="rail-students"
+              heading={<h3 className="font-[family-name:var(--font-display)] text-2xl font-extrabold tracking-[-.01em]">{sharingVoices.title}</h3>}>
               {studentTestimonials.filter((item) => !item.hidden && item.name.trim() && !isPending(item.name) && item.name !== sharingVoices.anonymousName).map((item) => (
                 <div key={item.id} data-rail-item className="snap-item"><Voice item={item} /></div>
               ))}
             </SnapRail>
-          </div>
         </div>
       </div>
       {open && <SharingLightbox place={open.place} startIndex={open.index} onClose={() => setOpen(null)} />}
