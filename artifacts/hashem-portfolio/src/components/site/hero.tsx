@@ -2,7 +2,6 @@ import { useTranslation } from 'react-i18next';
 import { motion, useReducedMotion } from 'framer-motion';
 import { ArrowDownRight } from 'lucide-react';
 import { Logo } from './logo';
-import { SocialIcons } from './social-icons';
 import { identity } from '@/data/identity';
 import { useSectionNav } from '@/lib/use-section-nav';
 
@@ -48,10 +47,6 @@ export function Hero() {
             </div>
           </motion.div>
         </div>
-
-        <motion.div {...up(0.36)} className="flex flex-wrap items-center gap-3 pt-6 sm:pe-20">
-          <SocialIcons className="sm:ms-auto" />
-        </motion.div>
       </div>
     </section>
   );
