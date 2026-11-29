@@ -1,7 +1,7 @@
 import { useMemo, useState } from 'react';
 import { useTranslation } from 'react-i18next';
 import { Link } from 'react-router-dom';
-import { ArrowUpRight } from 'lucide-react';
+import { ArrowRight } from 'lucide-react';
 import { projects, projectCategories } from '@/data/projects';
 import { ProjectCard } from './project-card';
 
@@ -23,12 +23,23 @@ export function WorkSection({ featuredOnly = false }: { featuredOnly?: boolean }
   return (
     <section id="work" tabIndex={-1} aria-labelledby="work-title" className="work-grid border-t border-[var(--line)] bg-[var(--surface)] outline-none">
       <div className="container-site py-[clamp(5rem,10vw,8.5rem)]">
-        <div className="grid gap-8 md:grid-cols-12 md:items-end">
+        <div className="grid gap-4 md:grid-cols-12 md:items-center md:gap-8">
           <div className="md:col-span-7">
             <p className="kicker section-eyebrow">{t('work.kicker')}</p>
             <Heading id="work-title" className="display mt-4 text-[clamp(2.5rem,5.6vw,3.75rem)]">{t(featuredOnly ? 'work.title' : 'work.allTitle')}</Heading>
           </div>
-          <p className="text-[var(--muted-c)] md:col-span-5 md:text-end">{t('work.intro')}</p>
+          {featuredOnly ? (
+            projects.length > visible.length && (
+              <div className="md:col-span-5 md:justify-self-end">
+                <Link to="/work" className="inline-flex min-h-11 items-center gap-2 rounded-sm font-medium text-[var(--accent-c)] underline-offset-4 hover:underline"
+                  data-testid="link-all-projects">
+                  {t('work.viewAll')} <ArrowRight size={20} aria-hidden />
+                </Link>
+              </div>
+            )
+          ) : (
+            <p className="text-[var(--muted-c)] md:col-span-5 md:text-end">{t('work.intro')}</p>
+          )}
         </div>
 
         {SHOW_PROJECT_FILTERS && <div className="mt-10 border-y border-[var(--line)] py-4">
@@ -51,13 +62,6 @@ export function WorkSection({ featuredOnly = false }: { featuredOnly?: boolean }
             </li>
           ))}
         </ul>
-        {featuredOnly && projects.length > visible.length && (
-          <div className="mt-14 flex justify-center">
-            <Link to="/work" className="btn-primary" data-testid="link-all-projects">
-              {t('work.viewAll')} <ArrowUpRight size={20} aria-hidden />
-            </Link>
-          </div>
-        )}
       </div>
     </section>
   );
