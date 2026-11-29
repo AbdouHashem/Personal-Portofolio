@@ -14,6 +14,8 @@ import { useReveal } from '@/lib/use-reveal';
 
 // Keep the identity slider available for a future revisit without rendering it.
 const SHOW_IDENTITY_SLIDER = false;
+// Keep the original AI section and its data for a future revisit.
+const SHOW_AI_SECTION = false;
 
 export default function Home() {
   const { t } = useTranslation();
@@ -27,7 +29,7 @@ export default function Home() {
       <About after={SHOW_IDENTITY_SLIDER ? <IdentityBento /> : undefined} />
       <KindWords />
       <Teaching />
-      <BuildingWithAi />
+      {SHOW_AI_SECTION && <BuildingWithAi />}
       <Recognition />
       <Philosophy />
     </>
