@@ -7,6 +7,7 @@ import { KindWords } from '@/components/story/kind-words';
 import { IdentityBento } from '@/components/story/identity-bento';
 import { Teaching } from '@/components/story/teaching';
 import { BuildingWithAi } from '@/components/story/building-with-ai';
+import { AiShowcase } from '@/components/story/ai-showcase';
 import { Philosophy } from '@/components/story/philosophy';
 import { useMeta } from '@/components/site/use-meta';
 import { useReveal } from '@/lib/use-reveal';
@@ -27,6 +28,7 @@ export default function Home() {
       <KindWords />
       <Teaching />
       <BuildingWithAi />
+      <AiShowcase />
       <Philosophy />
     </>
   );
