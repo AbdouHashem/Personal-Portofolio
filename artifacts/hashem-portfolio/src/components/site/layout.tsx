@@ -39,7 +39,8 @@ export function Layout({ children }: { children: ReactNode }) {
 
   return (
     <>
-      <a href="#main" className="skip-link fixed start-4 top-4 z-[70] -translate-y-24 rounded-full px-4 py-2 font-semibold focus:translate-y-0">{t('skip')}</a>
+      <a href="#main" aria-label={t('skip')} aria-controls="main" onClick={() => document.getElementById('main')?.focus({ preventScroll: true })}
+        className="skip-link fixed start-4 top-4 z-[70] -translate-y-24 rounded-full px-4 py-2 font-semibold focus:translate-y-0">{t('skip')}</a>
       <Navbar />
       <main id="main" tabIndex={-1} className="outline-none">{children}</main>
       <Footer />

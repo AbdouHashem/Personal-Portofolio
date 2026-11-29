@@ -8,6 +8,7 @@ import { ThemeToggle } from './theme-toggle';
 import { SocialIcons } from './social-icons';
 import { navItems, resumeUrl } from '@/data/navigation';
 import { useSectionNav } from '@/lib/use-section-nav';
+import { activeNavSection } from './navbar-active-section';
 
 export function Navbar() {
   const { t } = useTranslation();
@@ -16,9 +17,48 @@ export function Navbar() {
   const [open, setOpen] = useState(false);
   const menuBtn = useRef<HTMLButtonElement>(null);
   const panel = useRef<HTMLDivElement>(null);
+  const nav = useRef<HTMLElement>(null);
+  const [active, setActive] = useState<ReturnType<typeof activeNavSection>>(null);
   const reduce = useReducedMotion();
 
   useEffect(() => setOpen(false), [pathname]);
+
+  useEffect(() => {
+    let frame = 0;
+    let disposed = false;
+    const update = () => {
+      frame = 0;
+      const sections = navItems.flatMap(({ target }) => {
+        const element = document.getElementById(target);
+        if (!element) return [];
+        const { top, bottom } = element.getBoundingClientRect();
+        return [{ target, top, bottom }];
+      });
+      setActive(activeNavSection(pathname, sections, window.innerHeight, (nav.current?.getBoundingClientRect().bottom ?? 80) + 8));
+    };
+    const schedule = () => {
+      if (!disposed && !frame) frame = requestAnimationFrame(update);
+    };
+    update();
+    if (pathname !== '/') return;
+
+    window.addEventListener('scroll', schedule, { passive: true });
+    window.addEventListener('resize', schedule);
+    const observer = typeof ResizeObserver === 'undefined' ? null : new ResizeObserver(schedule);
+    observer?.observe(document.body);
+    navItems.forEach(({ target }) => {
+      const element = document.getElementById(target);
+      if (element) observer?.observe(element);
+    });
+    void document.fonts?.ready.then(schedule);
+    return () => {
+      disposed = true;
+      cancelAnimationFrame(frame);
+      observer?.disconnect();
+      window.removeEventListener('scroll', schedule);
+      window.removeEventListener('resize', schedule);
+    };
+  }, [pathname]);
 
   useEffect(() => {
     if (!open) return;
@@ -43,7 +83,7 @@ export function Navbar() {
   return (
     <>
       <header className="fixed inset-x-0 top-4 z-50 flex justify-center px-4">
-        <nav aria-label={t('nav.primary')}
+        <nav ref={nav} aria-label={t('nav.primary')}
           className="flex w-full max-w-[760px] items-center gap-2 rounded-full border border-[var(--line)] bg-[var(--nav-bg)] py-2 ps-5 pe-2 backdrop-blur-xl">
           <Link to="/" aria-label={t('nav.home')} className="flex items-center gap-3 rounded-full py-1 text-[var(--text)]" data-testid="link-home">
             <Logo className="logo-intro h-[18px] w-auto" />
@@ -52,6 +92,8 @@ export function Navbar() {
             {navItems.map((n) => (
               <li key={n.target}>
                 <a href={'/#' + n.target} onClick={(e) => { e.preventDefault(); go(n.target); }}
+                  aria-label={t('nav.sectionLabel', { name: t(n.key) })}
+                  aria-current={active === n.target ? (pathname === '/' ? 'location' : 'page') : undefined}
                   className="rounded-full px-3.5 py-2 text-[0.9375rem] font-medium text-[var(--muted-c)] transition-colors hover:text-[var(--text)]"
                   data-testid={'link-nav-' + n.target}>{t(n.key)}</a>
               </li>
@@ -92,6 +134,8 @@ export function Navbar() {
                   transition={{ delay: reduce ? 0 : 0.06 * i + 0.08, duration: 0.45, ease: [0.2, 0.8, 0.2, 1] }}
                   className="border-b border-[var(--line)]">
                   <a href={'/#' + n.target} onClick={(e) => { e.preventDefault(); select(n.target); }}
+                    aria-label={t('nav.sectionLabel', { name: t(n.key) })}
+                    aria-current={active === n.target ? (pathname === '/' ? 'location' : 'page') : undefined}
                     className="group flex items-baseline gap-4 py-5" data-testid={'link-mobile-' + n.target}>
                     <span className="kicker tabular-nums">0{i + 1}</span>
                     <span className="display text-[clamp(2.25rem,10vw,3.5rem)] text-[var(--text)]">{t(n.key)}</span>
