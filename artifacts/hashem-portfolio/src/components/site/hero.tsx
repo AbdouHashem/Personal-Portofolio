@@ -27,8 +27,8 @@ export function Hero() {
         <Logo className="h-full w-full" />
       </motion.div>
 
-      <div className="container-wide relative flex min-h-[100dvh] flex-col pb-10 pt-28 md:pt-32">
-        <div className="my-auto py-14">
+      <div className="container-wide relative flex flex-col pb-10 pt-28 md:min-h-[100dvh] md:pt-32">
+        <div className="md:my-auto md:py-14">
           <h1 id="hero-title" className="display text-[clamp(2.25rem,9.4vw,8.5rem)] leading-[0.98] text-[var(--text)]" data-testid="text-hero-name">
             <motion.span {...up(0.08)} className="block">{first}</motion.span>
             <motion.span {...up(0.16)} className="flex flex-wrap items-center gap-x-[0.25em]">

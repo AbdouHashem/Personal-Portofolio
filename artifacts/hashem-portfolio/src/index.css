@@ -337,6 +337,28 @@ a.social-circle:hover { transform: translateY(-2px); }
   inline-size: calc(var(--hero-unit) * 40); block-size: calc(var(--hero-unit) * 27);
   transform: translateY(-50%);
 }
+@media (max-width: 767px) {
+  .hero-section {
+    display: flex;
+    flex-direction: column;
+    min-block-size: 100svh;
+  }
+  .hero-mark {
+    /* Keep the decorative logo below the content, including on short screens. */
+    position: relative;
+    order: 2;
+    align-self: flex-end;
+    flex-shrink: 0;
+    inset: auto;
+    inline-size: min(24rem, calc(100% - var(--hero-gutter) * 2));
+    block-size: auto;
+    aspect-ratio: 706 / 476;
+    margin-block-start: auto;
+    margin-block-end: 6rem;
+    margin-inline-end: var(--hero-gutter);
+    transform: none;
+  }
+}
 .work-grid {
   border-radius: 0;
   background-image: linear-gradient(to right, color-mix(in srgb, var(--text) 3%, transparent) 1px, transparent 1px),
