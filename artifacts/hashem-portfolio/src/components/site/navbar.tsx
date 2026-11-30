@@ -116,9 +116,9 @@ export function Navbar() {
         {open && (
           <motion.div id="mobile-menu" ref={panel} role="dialog" aria-modal="true" aria-label={t('nav.menu')}
             initial={{ opacity: 0 }} animate={{ opacity: 1 }} exit={{ opacity: 0 }} transition={{ duration: reduce ? 0 : 0.3 }}
-            className="fixed inset-0 z-[60] flex flex-col bg-[var(--bg)] md:hidden">
+            className="fixed inset-0 z-[60] flex flex-col overflow-y-auto overscroll-contain bg-[var(--bg)] md:hidden">
             <div aria-hidden className="kufic-grid pointer-events-none absolute inset-0" />
-            <div className="relative flex items-center justify-between px-8 pt-8">
+            <div className="relative flex shrink-0 items-center justify-between px-8 pt-8">
               <Logo className="h-[22px] w-auto text-[var(--text)]" />
               <div className="flex items-center gap-2">
                 <ThemeToggle />
@@ -128,7 +128,7 @@ export function Navbar() {
                 </button>
               </div>
             </div>
-            <ol className="relative mt-auto px-8">
+            <ol className="relative mt-8 shrink-0 px-8">
               {navItems.map((n, i) => (
                 <motion.li key={n.target} initial={{ opacity: 0, y: reduce ? 0 : 24 }} animate={{ opacity: 1, y: 0 }}
                   transition={{ delay: reduce ? 0 : 0.06 * i + 0.08, duration: 0.45, ease: [0.2, 0.8, 0.2, 1] }}
@@ -144,7 +144,7 @@ export function Navbar() {
                 </motion.li>
               ))}
             </ol>
-            <div className="relative flex flex-wrap items-center justify-between gap-4 px-8 pb-10 pt-8">
+            <div className="relative flex shrink-0 flex-wrap items-center justify-between gap-4 px-8 pb-10 pt-8">
               <SocialIcons />
               <a href={resumeUrl} target="_blank" rel="noopener noreferrer" onClick={() => setOpen(false)}
                 className="btn-primary sm" data-testid="button-mobile-resume">{t('nav.resumeCta')}</a>
