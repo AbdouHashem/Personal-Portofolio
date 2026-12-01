@@ -11,12 +11,13 @@ import { ProjectCard } from '@/components/work/project-card';
 import { AddText } from '@/lib/add-text';
 import NotFound from '@/pages/not-found';
 
-/** Cover first, then every image in reading order — the lightbox sequence. */
+/** Visible cover first, then every image in reading order — the lightbox sequence. */
 function collectImages(p: Project): ProjectImage[] {
-  const out: ProjectImage[] = [p.cover];
+  const out: ProjectImage[] = p.caseStudy?.hideCover ? [] : [p.cover];
   for (const s of p.sections) for (const b of s.blocks) {
     if (b.type === 'image' || b.type === 'fullBleed') out.push(b.image);
     else if (b.type === 'twoUp' || b.type === 'gallery') out.push(...b.images);
+    else if (b.type === 'cards') for (const item of b.items) if (item.image) out.push(item.image);
   }
   return out;
 }
@@ -30,7 +31,9 @@ export default function WorkPage() {
 
 function CaseStudy({ project }: { project: Project }) {
   const { t } = useTranslation();
-  useMeta(t('meta.project', { title: project.title }), project.summary, project.title.includes('[ADD'));
+  const title = project.caseStudy?.title ?? project.title;
+  const subtitle = project.caseStudy?.subtitle ?? project.summary;
+  useMeta(t('meta.project', { title }), subtitle, project.title.includes('[ADD'));
   const images = useMemo(() => collectImages(project), [project]);
   const [active, setActive] = useState<number | null>(null);
   // Index by object identity so a file reused in two blocks still opens the right slot.
@@ -41,9 +44,9 @@ function CaseStudy({ project }: { project: Project }) {
   const meta: [string, string][] = [
     [t('case.role'), project.meta.role],
     [t('case.timeline'), project.meta.timeline],
-    [t('case.team'), project.meta.team],
+    [t('case.team'), project.meta.team ?? ''],
     [t('case.domain'), project.meta.domain],
-    [t('case.tools'), project.meta.tools.join(' · ')],
+    [t('case.tools'), project.caseStudy?.hideTools ? '' : project.meta.tools.join(' · ')],
   ];
 
   return (
@@ -59,15 +62,15 @@ function CaseStudy({ project }: { project: Project }) {
             <ArrowLeft size={16} className="arrow" aria-hidden /> {t('case.back')}
           </Link>
           <p className="kicker mt-12 flex items-center gap-3">
-            <span>{t('case.kicker')} {number}</span>
+            <span>{project.caseStudy?.kicker ?? `${t('case.kicker')} ${number}`}</span>
             {project.placeholder && <span className="todo normal-case tracking-normal">{t('case.placeholder')}</span>}
           </p>
           <h1 className="display mt-5 max-w-[15ch] text-[clamp(2.75rem,8vw,6.25rem)] leading-[1.02]" data-testid="text-project-title">
-            <AddText text={project.title} />
+            <AddText text={title} />
           </h1>
-          <p className="mt-6 max-w-[48ch] text-[clamp(1.125rem,1.8vw,1.375rem)] text-[var(--soft)]"><AddText text={project.summary} /></p>
+          <p className="mt-6 max-w-[48ch] text-[clamp(1.125rem,1.8vw,1.375rem)] text-[var(--soft)]"><AddText text={subtitle} /></p>
           <dl className="mt-10 flex flex-wrap gap-2">
-            {meta.map(([k, v]) => (
+            {meta.filter(([, value]) => value.trim()).map(([k, v]) => (
               <div key={k} className="chip chip-meta" data-testid={'meta-' + k.toLowerCase()}>
                 <dt className="text-[var(--muted-c)]">{k}</dt><dd className="font-semibold"><AddText text={v} /></dd>
               </div>
@@ -76,13 +79,13 @@ function CaseStudy({ project }: { project: Project }) {
         </div>
       </header>
 
-      <div className="container-wide">
+      {!project.caseStudy?.hideCover && <div className="container-wide">
         <button type="button" onClick={() => setActive(0)} className={'case-cover tone-' + project.cover.tone} aria-label={t('lightbox.open', { alt: project.cover.alt })} data-testid="button-cover">
           <img src={project.cover.src} alt={project.cover.alt} fetchPriority="high"
             className={'size-full ' + (project.cover.fit === 'contain' ? 'object-contain p-[5%]' : 'object-cover')} />
           <span className="figure-zoom" aria-hidden><Maximize2 size={16} /></span>
         </button>
-      </div>
+      </div>}
 
       {project.sections.length === 0 ? (
         <section className="container-site py-24">
@@ -109,7 +112,7 @@ function CaseStudy({ project }: { project: Project }) {
               <section key={s.id} id={s.id} aria-labelledby={s.id + '-q'} className="case-section">
                 <p className="kicker flex items-center gap-3">
                   <span className="tabular-nums">{String(i + 1).padStart(2, '0')}</span>
-                  <span className="h-px w-8 bg-[var(--accent-c)]" aria-hidden />
+                  {!project.caseStudy?.hideSectionLines && <span className="h-px w-8 bg-[var(--accent-c)]" aria-hidden />}
                   <span>{s.label}</span>
                 </p>
                 <h2 id={s.id + '-q'} className="display mt-4 text-[clamp(2.25rem,5vw,3.5rem)]"><AddText text={s.question} /></h2>

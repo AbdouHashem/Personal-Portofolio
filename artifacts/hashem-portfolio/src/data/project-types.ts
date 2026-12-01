@@ -23,6 +23,17 @@ export interface CoverImage extends ProjectImage {
   tone: Tone;
 }
 
+export interface ProjectTreeNode {
+  label: string;
+  children?: ProjectTreeNode[];
+}
+
+export interface ProjectTree {
+  label: string;
+  root: ProjectTreeNode;
+  caption?: string;
+}
+
 export type Block =
   | { type: 'heading'; text: string }
   | { type: 'paragraph'; text: string }
@@ -35,6 +46,9 @@ export type Block =
   | { type: 'quote'; text: string; attribution: string }
   | { type: 'callout'; label?: string; text: string }
   | { type: 'numbers'; items: { value: string; label: string }[] }
+  | { type: 'cards'; ordered?: boolean; columns?: 2; items: { title: string; text: string; image?: ProjectImage; tree?: ProjectTree; stats?: { value: string; label: string }[] }[] }
+  | ({ type: 'tree' } & ProjectTree)
+  | { type: 'table'; caption: string; columns: string[]; rows: string[][] }
   /** A stepped hierarchy, e.g. an information-architecture path. */
   | { type: 'path'; items: { label: string; optional?: boolean }[]; caption?: string }
   /** embedUrl must be a real embeddable URL. Use null until one exists — never a made-up link. */
@@ -57,7 +71,7 @@ export interface ProjectSection {
 export interface ProjectMeta {
   role: string;
   timeline: string;
-  team: string;
+  team?: string;
   domain: string;
   tools: string[];
 }
@@ -66,6 +80,15 @@ export interface Project {
   /** URL segment: /work/:slug. Lowercase, hyphenated, unique. */
   slug: string;
   title: string;
+  /** Optional editorial header; card title and summary remain unchanged. */
+  caseStudy?: {
+    kicker: string;
+    title: string;
+    subtitle: string;
+    hideCover?: boolean;
+    hideTools?: boolean;
+    hideSectionLines?: boolean;
+  };
   /** One line under the page title and in the meta description. */
   summary: string;
   /** Two short lines for the home-page card. */

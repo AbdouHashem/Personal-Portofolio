@@ -2,6 +2,7 @@ import { useTranslation } from 'react-i18next';
 import { Maximize2, PlayCircle } from 'lucide-react';
 import type { Block, ProjectImage, Tone } from '@/data/project-types';
 import { AddText } from '@/lib/add-text';
+import { TreeDiagram } from './tree-diagram';
 
 export type OpenImage = (img: ProjectImage) => void;
 
@@ -100,6 +101,59 @@ export function BlockView({ block, open }: { block: Block; open: OpenImage }) {
             </div>
           ))}
         </dl>
+      );
+    case 'cards': {
+      const Tag = block.ordered ? 'ol' : 'ul';
+      return (
+        <Tag className={'grid min-w-0 gap-5 ' + (block.columns === 2 ? 'md:grid-cols-2' : '')}>
+          {block.items.map((item, i) => (
+            <li key={item.title} className={'grid min-w-0 gap-6 rounded-[var(--radius)] border border-[var(--line)] bg-[var(--card-c)] p-6 md:p-8 ' +
+              (item.image || item.tree ? 'md:grid-cols-2 md:items-start' : '')}>
+              <div className="flex gap-5">
+                {block.ordered && <span className="pt-1 text-sm font-semibold tabular-nums text-[var(--accent-c)]" aria-hidden>{String(i + 1).padStart(2, '0')}</span>}
+                <div className="min-w-0">
+                  <h3 className="display text-[clamp(1.35rem,2.2vw,1.75rem)]"><AddText text={item.title} /></h3>
+                  <p className="mt-3 max-w-[62ch] leading-relaxed text-[var(--soft)]"><AddText text={item.text} /></p>
+                  {item.stats && (
+                    <dl className="mt-5 grid grid-cols-2 gap-4 border-t border-[var(--line)] pt-4">
+                      {item.stats.map((stat) => (
+                        <div key={stat.label} className="flex min-w-0 flex-col-reverse">
+                          <dt className="mt-1 text-sm text-[var(--muted-c)]"><AddText text={stat.label} /></dt>
+                          <dd className="display text-[clamp(2rem,3.5vw,3rem)] leading-none tabular-nums"><AddText text={stat.value} /></dd>
+                        </div>
+                      ))}
+                    </dl>
+                  )}
+                </div>
+              </div>
+              {item.image && <Figure image={item.image} open={open} tone="paper" />}
+              {item.tree && <TreeDiagram tree={item.tree} />}
+            </li>
+          ))}
+        </Tag>
+      );
+    }
+    case 'tree':
+      return <TreeDiagram tree={block} />;
+    case 'table':
+      return (
+        <div role="region" aria-label={block.caption} tabIndex={0} className="min-w-0 overflow-x-auto rounded-[var(--radius)] border border-[var(--line)]">
+          <table className="w-full min-w-[54rem] table-fixed text-start text-sm leading-relaxed">
+            <caption className="sr-only">{block.caption}</caption>
+            <thead className="bg-[var(--surface)]">
+              <tr>{block.columns.map((column) => <th key={column} scope="col" className="p-5 text-start font-semibold">{column}</th>)}</tr>
+            </thead>
+            <tbody>
+              {block.rows.map((row, i) => (
+                <tr key={i} className="border-t border-[var(--line)]">
+                  {row.map((cell, j) => j === 0
+                    ? <th key={j} scope="row" className="p-5 text-start align-top font-medium"><AddText text={cell} /></th>
+                    : <td key={j} className="p-5 align-top text-[var(--soft)]"><AddText text={cell} /></td>)}
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
       );
     case 'path':
       return (

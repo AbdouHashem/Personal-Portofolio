@@ -3,7 +3,7 @@ import insutechHero from '@/assets/insutech/hero-products.webp';
 import insutechTemplates from '@/assets/insutech/page-templates.webp';
 import insutechRepository from '@/assets/insutech/content-repository.webp';
 import insutechMegaMenu from '@/assets/insutech/mega-menu.webp';
-import insutechLogo from '@/assets/brands/insutech.svg';
+import insutechCurrentWebsite from '@/assets/insutech/current-website.webp';
 import placeholderCover from '@/assets/covers/placeholder.svg';
 
 /**
@@ -15,8 +15,16 @@ export const projects: Project[] = [
   {
     slug: 'insutech-website-revamping',
     title: 'Insutech Website Revamping',
+    caseStudy: {
+      kicker: 'Insutech · Webkeyz',
+      title: 'How I made a 92-product catalogue easy to navigate',
+      subtitle: "I rebuilt Insutech’s information architecture around business lines, products and solutions, working with stakeholders and the client’s team.",
+      hideCover: true,
+      hideTools: true,
+      hideSectionLines: true,
+    },
     summary: 'Rebuilding a manufacturer’s website around how its buyers actually look for products.',
-    description: '92 products, 60 solutions, 40 projects and five personas sharing one menu. An information architecture rebuilt around business lines.',
+    description: 'How I made a 92-product catalogue easy to navigate',
     categories: ['Website', 'Information architecture', 'B2B'],
     cover: {
       src: insutechHero,
@@ -25,18 +33,17 @@ export const projects: Project[] = [
       tone: 'ink',
     },
     meta: {
-      role: '[ADD]',
-      timeline: '[ADD]',
-      team: '[ADD]',
-      domain: 'Construction materials manufacturing',
-      tools: ['Google Sheets', '[ADD]'],
+      role: 'UX Designer',
+      timeline: '2026',
+      domain: 'Manufacturing',
+      tools: ['Google Sheets', 'Figma'],
     },
     sections: [
       {
         id: 'context',
-        label: 'Context',
-        question: 'Who is Insutech?',
-        intro: 'Insutech manufactures and exports insulation and construction materials and foam packaging. The website had to carry the whole catalogue to buyers at home and abroad.',
+        label: 'The context',
+        question: 'Insutech: a growing range, an outgrown website',
+        intro: 'Insutech manufactures and exports insulation and construction materials and foam packaging. Its range grew into several business lines, each with its own audience.',
         blocks: [
           {
             type: 'numbers',
@@ -46,87 +53,141 @@ export const projects: Project[] = [
               { value: '40', label: 'Projects' },
             ],
           },
-          { type: 'heading', text: 'Three business lines' },
-          { type: 'chips', label: 'Business lines', items: ['Construction Materials', 'Foam Packaging', 'Decorations'] },
-          { type: 'image', image: { src: insutechLogo, alt: 'Insutech wordmark', caption: 'The client' }, tone: 'paper' },
+          { type: 'heading', text: 'Two main business lines' },
+          {
+            type: 'cards',
+            columns: 2,
+            items: [
+              { title: 'Construction Materials', text: 'Thermal insulation, waterproofing, Cladeco, Backer Boards and EPS Blocks.' },
+              { title: 'Foam Packaging', text: 'Boxes and packaging.' },
+            ],
+          },
+          {
+            type: 'image',
+            tone: 'ink',
+            image: {
+              src: insutechCurrentWebsite,
+              width: 1511,
+              height: 881,
+              alt: 'Insutech website displayed on a laptop, with the Products menu open to Foam Packaging and highlighted in orange',
+              caption: 'Insutech’s website and product navigation',
+            },
+          },
         ],
       },
       {
         id: 'problem',
-        label: 'Problem',
-        question: 'What was the problem?',
-        intro: 'The site was outdated and there was too much to show. Products were hard to discover, because navigation was grouped by product: users had to learn the structure before they could find anything.',
+        label: 'The problem',
+        question: 'An outdated site that made a large catalogue hard to explore',
+        intro: '92 products, 60 solutions and 40 projects competed for attention, while five different audiences had to use the same navigation.',
         blocks: [
           {
-            type: 'list',
-            items: [
-              'Outdated site that no longer matched the business.',
-              'Too much to show: 92 products, 60 solutions and 40 projects.',
-              'Hard to discover: navigation grouped by product, so users had to learn the structure first.',
-              'Five different personas sharing one menu.',
-            ],
-          },
-          {
-            type: 'callout',
-            label: 'The core issue',
-            text: 'The menu reflected how the company organised its catalogue, not how each visitor came looking for it.',
-          },
-          { type: 'heading', text: 'Five personas, one menu' },
-          {
-            type: 'list',
+            type: 'cards',
             ordered: true,
             items: [
-              'International Procurement Officer',
-              'Consultant / Specifier Engineer',
-              'Site Engineer / Applicator',
-              'Distributor / Partnership Seeker',
-              'OEM Foam Packaging Buyer',
+              { title: 'Outdated', text: 'The look and structure no longer matched the size of Insutech.' },
+              { title: 'Too much to show', text: '92 products, 60 solutions and 40 projects competing on the same pages, across different business lines.' },
+              { title: 'Too many audiences', text: 'Five very different personas, from procurement officers to site engineers, all had to share one menu.' },
+              { title: 'Hard to discover', text: 'Information architecture and navigation grouped things by product, so users had to learn the structure before they could find anything.' },
             ],
           },
-          { type: 'quote', text: '[ADD a real stakeholder or user quote]', attribution: '[ADD name, role]' },
+        ],
+      },
+      {
+        id: 'old-ia',
+        label: 'The old IA',
+        question: 'Products were mixed together and Foam Packaging was buried',
+        intro: 'The old site grouped Construction Materials, Foam Packaging and Decorations beneath Products. Applications formed a separate branch, leaving visitors to work out which route matched their needs.',
+        blocks: [
+          {
+            type: 'tree',
+            label: 'Old Insutech site map',
+            root: {
+              label: 'Old website',
+              children: [
+                {
+                  label: 'Products',
+                  children: [
+                    { label: 'Construction Materials' },
+                    { label: 'Foam Packaging' },
+                    { label: 'Decorations' },
+                  ],
+                },
+                {
+                  label: 'Applications',
+                  children: [
+                    { label: 'Waterproofing Systems' },
+                    { label: 'Construction Applications' },
+                    { label: 'Thermal Insulation' },
+                  ],
+                },
+              ],
+            },
+            caption: 'The previous structure: three groups under Products, with a separate Applications branch.',
+          },
         ],
       },
       {
         id: 'process',
-        label: 'Process',
-        question: 'How did we get there?',
-        intro: 'Start with the people who know the business, then with every piece of content it owns. Only then design the pages that hold it.',
+        label: 'The process',
+        question: 'From interviews to IA to a complete system',
+        intro: 'The client reviewed the work throughout, and the feedback was very positive.',
         blocks: [
           {
-            type: 'list',
+            type: 'cards',
             ordered: true,
             items: [
-              'Stakeholder interviews.',
-              'Content audit of the existing site and catalogue.',
-              'Content repository in a Google Sheet.',
-              'Page-template building blocks: 40 reusable page sections that fit 12 categories.',
-              'Dynamic filtering.',
+              {
+                title: 'Stakeholder interviews',
+                text: 'Business lines, customer types, content and the site’s role in enquiries.',
+              },
+              {
+                title: 'Content audit',
+                text: 'Reviewed the existing site, its content and its structure.',
+              },
+              {
+                title: 'Content repository',
+                text: 'One shared Google Sheet mapped the sitemap and content. The client reviewed and tracked progress in it.',
+                image: {
+                  src: insutechRepository,
+                  alt: 'Google Sheet content repository listing business line, product line, category, subcategory, product and the status of each page’s content',
+                  caption: 'The shared content repository',
+                },
+              },
+              {
+                title: 'Building new IA around business lines',
+                text: 'The site now starts from two business lines. Each persona finds what it needs faster, and Foam Packaging, with its own persona, finally has a clear path.',
+                tree: {
+                  label: 'New business-line entry points',
+                  root: {
+                    label: 'Insutech',
+                    children: [{ label: 'Construction Materials' }, { label: 'Foam Packaging' }],
+                  },
+                  caption: 'Two clear starting points for different audiences.',
+                },
+              },
+              {
+                title: 'Page template building blocks',
+                text: '40 page sections that templates share, so one system fits 12 categories.',
+                stats: [
+                  { value: '40', label: 'Reusable page sections' },
+                  { value: '12', label: 'Categories they fit' },
+                ],
+                image: {
+                  src: insutechTemplates,
+                  alt: 'Blueprint showing reusable page sections assembled into templates under the Insutech, Construction Materials and Foam Packaging hierarchy',
+                  caption: 'Reusable sections assembled into page templates',
+                },
+              },
             ],
           },
-          { type: 'chips', label: 'Methods', items: ['Stakeholder interviews', 'Content audit', 'Content repository', 'Page templates', 'Dynamic filtering'] },
-          {
-            type: 'twoUp',
-            tone: 'paper',
-            images: [
-              { src: insutechRepository, alt: 'Google Sheet content repository listing business line, product line, category, subcategory, product and the status of each page’s content', caption: 'The content repository, one row per product' },
-              { src: insutechTemplates, alt: 'Diagram of reusable page sections assembled into a page template, under the Insutech, Construction Materials and Foam Packaging hierarchy', caption: 'Reusable sections assembled into page templates' },
-            ],
-          },
-          {
-            type: 'numbers',
-            items: [
-              { value: '40', label: 'Reusable page sections' },
-              { value: '12', label: 'Categories they fit' },
-            ],
-          },
-          { type: 'video', title: 'Walkthrough of the page-template system', embedUrl: null, caption: '[ADD video]' },
         ],
       },
       {
         id: 'solution',
-        label: 'Solution',
-        question: 'What did we build?',
-        intro: 'An information architecture rebuilt around business lines. Every product sits on one clear path, and the two middle levels appear only when a product line needs them.',
+        label: 'The solution explained',
+        question: 'One tree, with only the levels each product needs',
+        intro: 'Every product follows a clear path from its business line. Category and subcategory appear only when a product line needs them.',
         blocks: [
           {
             type: 'path',
@@ -135,38 +196,82 @@ export const projects: Project[] = [
               { label: 'Product line' },
               { label: 'Category', optional: true },
               { label: 'Subcategory', optional: true },
-              { label: 'Product' },
+              { label: 'Products' },
             ],
-            caption: 'Category and Subcategory are optional.',
+            caption: 'Every product line has a business line, a product line and products. Category and subcategory appear only when a product line needs them.',
           },
-          { type: 'fullBleed', tone: 'paper', image: { src: insutechMegaMenu, alt: 'Products mega menu organised by business line, product line and category', caption: 'Products mega menu, organised by business line' } },
-          { type: 'paragraph', text: 'Pages are assembled from the shared section library, and dynamic filtering lets each persona narrow the catalogue in their own terms.' },
           {
-            type: 'gallery',
-            tone: 'paper',
-            images: [
-              { src: insutechMegaMenu, alt: 'Products mega menu, detail', caption: 'Mega menu' },
-              { src: insutechTemplates, alt: 'Page template built from reusable sections', caption: 'Template sections' },
-              { src: insutechRepository, alt: 'Content repository spreadsheet', caption: 'Content repository' },
+            type: 'tree',
+            label: 'New product hierarchy with optional category levels',
+            root: {
+              label: 'Insutech',
+              children: [
+                {
+                  label: 'Construction Materials',
+                  children: [
+                    {
+                      label: 'Waterproofing',
+                      children: [{
+                        label: 'Bitumen membranes · Category',
+                        children: [{
+                          label: 'Modified bitumen · Subcategory',
+                          children: [{ label: 'APP Bitumen Membrane' }, { label: 'SBS Bitumen Membranes' }],
+                        }],
+                      }],
+                    },
+                    {
+                      label: 'Thermal Insulation',
+                      children: [{ label: 'Expanded Polystyrene EPS' }, { label: 'Extruded Polystyrene XPS' }],
+                    },
+                  ],
+                },
+                {
+                  label: 'Foam Packaging',
+                  children: [{
+                    label: 'EPS Packaging',
+                    children: [
+                      { label: 'EPS Packaging Sheets' },
+                      { label: 'EPS Packaging Chips' },
+                      { label: 'EPS Seeding Trays' },
+                    ],
+                  }],
+                },
+              ],
+            },
+            caption: 'Waterproofing uses all five levels. Thermal Insulation and EPS Packaging lead directly to products.',
+          },
+          {
+            type: 'table',
+            caption: 'Worked examples: three routes from business line to products',
+            columns: ['Business line', 'Product line', 'Category (optional)', 'Subcategory (optional)', 'Products'],
+            rows: [
+              ['Construction Materials', 'Waterproofing', 'Bitumen membranes', 'Modified bitumen', 'APP Bitumen Membrane · SBS Bitumen Membranes'],
+              ['Construction Materials', 'Thermal Insulation', 'Not needed', 'Not needed', 'Expanded Polystyrene EPS · Extruded Polystyrene XPS'],
+              ['Foam Packaging', 'EPS Packaging', 'Not needed', 'Not needed', 'EPS Packaging Sheets · EPS Packaging Chips · EPS Seeding Trays'],
             ],
           },
+          { type: 'fullBleed', tone: 'paper', image: { src: insutechMegaMenu, alt: 'Insutech products mega menu organised by business line, product line and category', caption: 'The products mega menu' } },
         ],
       },
       {
         id: 'impact',
-        label: 'Impact',
-        question: 'What changed?',
-        intro: '[ADD the measured or observed impact]',
+        label: 'The impact',
+        question: 'The structure went live',
+        intro: 'It was carried into the live website. The client later changed the visual design and animations.',
         blocks: [
           {
-            type: 'numbers',
+            type: 'cards',
             items: [
-              { value: '[ADD]', label: '[ADD metric]' },
-              { value: '[ADD]', label: '[ADD metric]' },
-              { value: '[ADD]', label: '[ADD metric]' },
+              { title: 'Went live', text: 'Business lines, IA, sitemap, discovery, templates, filters and navigation.' },
+              { title: 'Visuals evolved', text: 'The live look differs from the original designs.' },
+              { title: 'Expected impact', text: 'Clearer entry points and a structure that grows with the catalogue.' },
             ],
           },
-          { type: 'paragraph', text: '[ADD what you learned]' },
+          {
+            type: 'paragraph',
+            text: 'No post-launch metrics are reported in this case study. The next measures to track are enquiries, filter use and time to find a product.',
+          },
+          { type: 'paragraph', text: 'Insutech · Website Revamping · 2026' },
         ],
       },
     ],
