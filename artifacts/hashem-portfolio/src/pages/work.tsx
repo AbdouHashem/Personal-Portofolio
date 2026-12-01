@@ -96,12 +96,18 @@ function CaseStudy({ project }: { project: Project }) {
         </section>
       ) : (
         <div className="container-site grid gap-12 py-[clamp(4rem,8vw,7rem)]">
-          <nav aria-label={t('case.contents')} className="hidden lg:block">
-            <ol className="flex flex-wrap gap-3 text-sm">
+          <nav aria-label={t('case.contents')} className="toc-steps">
+            <ol className="toc-steps-list">
               {project.sections.map((s, i) => (
-                <li key={s.id}>
-                  <a href={'#' + s.id} className="toc-link" data-testid={'link-toc-' + s.id}>
-                    <span className="tabular-nums text-[var(--accent-c)]">{String(i + 1).padStart(2, '0')}</span> {s.label}
+                <li key={s.id} className="toc-step">
+                  {i > 0 && (
+                    <svg className="toc-arrow" width="20" height="12" viewBox="0 0 20 12" fill="none" aria-hidden="true">
+                      <path d="M1 6h17M13 1l5 5-5 5" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" />
+                    </svg>
+                  )}
+                  <a href={'#' + s.id} className="chip toc-chip" data-testid={'link-toc-' + s.id}>
+                    <span className="tabular-nums text-[var(--accent-c)] toc-num">{String(i + 1).padStart(2, '0')}</span>
+                    <span>{s.label}</span>
                   </a>
                 </li>
               ))}
