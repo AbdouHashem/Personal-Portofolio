@@ -619,21 +619,33 @@ a.social-circle:hover { transform: translateY(-2px); }
   .balance:hover .balance-sq { transform: none; }
 }
 
-/* Quick look slider: tall full-page UI shots cropped to their top, swipe or use the arrows */
+/* Quick look slider: one framed screen at a time, swipe, arrows or dots */
 .ql-track {
-  display: flex; gap: 1rem; margin: 0; padding: .25rem 0 .5rem; list-style: none;
+  display: flex; margin: 0; padding: 0; list-style: none;
   overflow-x: auto; scroll-snap-type: x mandatory; scrollbar-width: none; -webkit-overflow-scrolling: touch;
 }
 .ql-track::-webkit-scrollbar { display: none; }
 .ql-track:focus-visible { outline: 2px solid var(--accent-c); outline-offset: 4px; border-radius: 1rem; }
-.ql-slide { flex: none; inline-size: min(86vw, 34rem); scroll-snap-align: start; }
+.ql-slide { flex: none; inline-size: 100%; scroll-snap-align: start; }
 .ql-card {
-  position: relative; display: block; inline-size: 100%; aspect-ratio: 4 / 3; overflow: hidden;
-  border-radius: clamp(1rem, 2vw, 1.5rem); border: 1px solid var(--line); background: var(--surface); cursor: zoom-in;
+  position: relative; display: block; inline-size: 100%; aspect-ratio: 16 / 9; overflow: hidden;
+  border-radius: clamp(1.25rem, 2.5vw, 2rem); border: 1px solid var(--line); cursor: zoom-in;
 }
+@media (max-width: 767px) { .ql-card { aspect-ratio: 4 / 3; } }
 .ql-card img { inline-size: 100%; block-size: 100%; object-fit: cover; object-position: top; transition: transform .6s var(--ease); }
-.ql-card:hover img { transform: scale(1.03); }
+.ql-card:hover img { transform: scale(1.02); }
 .ql-card:focus-visible { outline: 2px solid var(--accent-c); outline-offset: 3px; }
 .ql-btn { inline-size: 2.75rem; block-size: 2.75rem; }
 .ql-btn:hover { transform: none; }
-@media (min-width: 1024px) { .ql-slide { inline-size: min(40vw, 38rem); } }
+.ql-dots { display: flex; justify-content: center; align-items: center; gap: .5rem; margin-top: 1.25rem; }
+.ql-dot {
+  inline-size: .625rem; block-size: .625rem; border-radius: 999px; padding: 0;
+  border: 1px solid var(--muted-c); background: transparent;
+  transition: inline-size .3s var(--ease), background-color .3s var(--ease), border-color .3s var(--ease);
+}
+.ql-dot::after { content: ''; position: absolute; inset: -.75rem -.25rem; } /* bigger touch target */
+.ql-dot { position: relative; }
+.ql-dot:hover { border-color: var(--accent-c); }
+.ql-dot[aria-current='true'] { inline-size: 1.75rem; background: var(--accent-c); border-color: var(--accent-c); }
+.ql-dot:focus-visible { outline: 2px solid var(--accent-c); outline-offset: 3px; }
+.ql-btn:disabled { opacity: .35; cursor: default; }
