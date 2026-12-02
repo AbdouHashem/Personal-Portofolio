@@ -34,28 +34,13 @@ export function QuickLook({ label, images, open }: Props) {
     const dir = document.documentElement.dir === 'rtl' ? -1 : 1;
     el.scrollTo({ left: i * el.clientWidth * dir, behavior: 'smooth' });
   };
-  const go = (d: 1 | -1) => goTo(Math.min(images.length - 1, Math.max(0, current + d)));
+  const go = (d: 1 | -1) => goTo((current + d + images.length) % images.length);
   const caption = images[current]?.caption;
 
   return (
     <section aria-label={title} className="quick-look" data-testid="section-quick-look">
       <div className="container-wide">
-        <div className="mb-5 flex items-end justify-between gap-4">
-          <p className="kicker flex items-center gap-3">
-            <span>{title}</span>
-            <span className="tabular-nums text-[var(--muted-c)] normal-case tracking-normal" aria-live="polite" data-testid="text-quicklook-count">
-              {current + 1} / {images.length}
-            </span>
-          </p>
-          <div className="flex gap-2">
-            <button type="button" className="circle-btn ql-btn" onClick={() => go(-1)} disabled={current === 0} aria-label={t('lightbox.prev')} data-testid="button-quicklook-prev">
-              <ChevronLeft size={20} className="arrow" aria-hidden />
-            </button>
-            <button type="button" className="circle-btn ql-btn" onClick={() => go(1)} disabled={current === images.length - 1} aria-label={t('lightbox.next')} data-testid="button-quicklook-next">
-              <ChevronRight size={20} className="arrow" aria-hidden />
-            </button>
-          </div>
-        </div>
+        <div className="ql-frame">
         <ul ref={track} className="ql-track" tabIndex={0} aria-label={title}>
           {images.map((im, i) => (
             <li key={i} className="ql-slide" aria-roledescription="slide" aria-label={t('lightbox.count', { current: i + 1, total: images.length })}>
@@ -66,6 +51,18 @@ export function QuickLook({ label, images, open }: Props) {
             </li>
           ))}
         </ul>
+        {images.length > 1 && (
+          <div className="ql-controls" role="group" aria-label={title}>
+            <button type="button" className="ql-arrow" onClick={() => go(-1)} aria-label={t('lightbox.prev')} data-testid="button-quicklook-prev">
+              <ChevronLeft size={15} strokeWidth={1.75} aria-hidden className="rtl:rotate-180" />
+            </button>
+            <span className="ql-count" aria-live="polite" aria-atomic="true" data-testid="text-quicklook-count">{current + 1} / {images.length}</span>
+            <button type="button" className="ql-arrow" onClick={() => go(1)} aria-label={t('lightbox.next')} data-testid="button-quicklook-next">
+              <ChevronRight size={15} strokeWidth={1.75} aria-hidden className="rtl:rotate-180" />
+            </button>
+          </div>
+        )}
+        </div>
         {caption && <p className="mt-3 text-sm text-[var(--muted-c)]" data-testid="text-quicklook-caption"><AddText text={caption} /></p>}
         <div className="ql-dots" role="group" aria-label={title}>
           {images.map((_, i) => (
