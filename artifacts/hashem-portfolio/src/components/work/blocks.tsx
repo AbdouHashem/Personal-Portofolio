@@ -32,7 +32,7 @@ export function BlockView({ block, open }: { block: Block; open: OpenImage }) {
   const { t } = useTranslation();
   switch (block.type) {
     case 'heading':
-      return <h3 className="display mt-4 text-[clamp(1.5rem,2.6vw,2rem)]"><AddText text={block.text} /></h3>;
+      return <h3 className="display fs-block mt-4"><AddText text={block.text} /></h3>;
     case 'paragraph':
       return <p className="max-w-[62ch] text-lg text-[var(--soft)]"><AddText text={block.text} /></p>;
     case 'list': {

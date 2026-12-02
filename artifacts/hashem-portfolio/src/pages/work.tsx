@@ -71,10 +71,10 @@ function CaseStudy({ project }: { project: Project }) {
               {project.placeholder && <span className="todo normal-case tracking-normal">{t('case.placeholder')}</span>}
             </p>
           )}
-          <h2 className="display mt-12 max-w-[24ch] text-[clamp(2rem,4.5vw,3.5rem)] leading-[1.08]" data-testid="text-project-title">
+          <h2 className="display mt-12 max-w-[24ch] fs-section leading-[1.08]" data-testid="text-project-title">
             <AddText text={title} />
           </h2>
-          <h3 className="mt-5 max-w-[56ch] text-[clamp(1rem,1.4vw,1.125rem)] font-normal text-[var(--soft)]" data-testid="text-project-subtitle"><AddText text={subtitle} /></h3>
+          <h3 className="mt-5 max-w-[56ch] text-lg font-normal text-[var(--soft)]" data-testid="text-project-subtitle"><AddText text={subtitle} /></h3>
           <dl className="mt-10 flex flex-wrap gap-2">
             {meta.filter(([, value]) => value.trim()).map(([k, v]) => (
               <div key={k} className="chip chip-meta" data-testid={'meta-' + k.toLowerCase()}>
@@ -130,7 +130,7 @@ function CaseStudy({ project }: { project: Project }) {
                   {!project.caseStudy?.hideSectionLines && <span className="h-px w-8 bg-[var(--accent-c)]" aria-hidden />}
                   <span>{s.label}</span>
                 </p>
-                <h2 id={s.id + '-q'} className="display mt-4 text-[clamp(1.75rem,3.6vw,3rem)]"><AddText text={s.question} /></h2>
+                <h2 id={s.id + '-q'} className="display fs-subsection mt-4"><AddText text={s.question} /></h2>
                 <p className="mt-5 max-w-[58ch] text-lg text-[var(--soft)]"><AddText text={s.intro} /></p>
                 <div className="mt-10 grid gap-10">
                   {s.blocks.map((b, j) => <BlockView key={j} block={b} open={open} />)}
@@ -144,7 +144,7 @@ function CaseStudy({ project }: { project: Project }) {
       <section aria-labelledby="others-title" className="border-t border-[var(--line)] bg-[var(--surface)]">
         <div className="container-site py-[clamp(4.5rem,9vw,7rem)]">
           <div className="flex flex-wrap items-end justify-between gap-6">
-            <h2 id="others-title" className="display text-[clamp(2rem,4.4vw,3rem)]">{t('case.others')}</h2>
+            <h2 id="others-title" className="display fs-subsection">{t('case.others')}</h2>
             <Link to="/#work" className="chip" data-testid="link-all-work">{t('case.allWork')}</Link>
           </div>
           <ul className="mt-12 grid gap-10 md:grid-cols-2">

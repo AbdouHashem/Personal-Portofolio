@@ -272,6 +272,12 @@
 
 /* ---------- Site primitives ---------- */
 .display { font-family: var(--font-display); font-weight: 800; letter-spacing: -0.02em; line-height: 1.04; }
+/* Heading scale: reuse these instead of one-off clamp() values.
+   section = site section titles (Work, About, Brands…) and the case study title,
+   subsection = secondary section titles (case study sections, Other projects), block = headings inside a section. */
+.fs-section { font-size: clamp(2.5rem, 5vw, 3.5rem); }
+.fs-subsection { font-size: clamp(2rem, 4.4vw, 3rem); }
+.fs-block { font-size: clamp(1.5rem, 2.6vw, 2rem); }
 .kicker { font-size: .8125rem; text-transform: uppercase; letter-spacing: .12em; color: var(--accent-c); font-weight: 600; }
 /* Temporarily hide section eyebrows; retain their content and original spacing for restoration. */
 .section-eyebrow { display: none; }
