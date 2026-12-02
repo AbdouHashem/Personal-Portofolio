@@ -112,6 +112,7 @@ const en = {
     company: 'Company', role: 'Role', timeline: 'Timeline', team: 'Team', domain: 'Domain', tools: 'Tools',
     contents: 'Case study sections',
     quickLook: 'Quick look at the result',
+    competitors: 'Competitors reviewed',
     optional: 'optional',
     videoMissing: 'Video not added yet: {{title}}',
     videoAdd: '[ADD video]',

@@ -655,3 +655,11 @@ a.social-circle:hover { transform: translateY(-2px); }
 .ql-count { min-inline-size: 2.5rem; text-align: center; font-size: .75rem; font-weight: 500; font-variant-numeric: tabular-nums; white-space: nowrap; }
 .case-divider { margin: 0; border: 0; block-size: 1px; background: linear-gradient(to right, var(--line), color-mix(in srgb, var(--line) 30%, transparent)); }
 [dir='rtl'] .case-divider { background: linear-gradient(to left, var(--line), color-mix(in srgb, var(--line) 30%, transparent)); }
+
+/* Brand marks on light tiles so full-colour logos stay legible in dark and light mode */
+.logo-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: .5rem; margin: 0; padding: 0; list-style: none; }
+.logo-tile {
+  display: grid; place-items: center; block-size: 3.5rem; padding: .5rem .75rem;
+  border-radius: .75rem; background: #FFFFFF; border: 1px solid var(--line);
+}
+.logo-tile img { max-inline-size: 100%; max-block-size: 100%; object-fit: contain; }

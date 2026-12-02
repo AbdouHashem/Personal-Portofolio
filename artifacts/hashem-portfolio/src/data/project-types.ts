@@ -46,7 +46,7 @@ export type Block =
   | { type: 'quote'; text: string; attribution: string }
   | { type: 'callout'; label?: string; text: string }
   | { type: 'numbers'; items: { value: string; label: string }[] }
-  | { type: 'cards'; ordered?: boolean; columns?: 2; items: { title: string; text: string; image?: ProjectImage; tree?: ProjectTree; stats?: { value: string; label: string }[] }[] }
+  | { type: 'cards'; ordered?: boolean; columns?: 2; items: { title: string; text: string; image?: ProjectImage; tree?: ProjectTree; stats?: { value: string; label: string }[]; /** Small brand marks, shown on light tiles under the text. */ logos?: { name: string; src: string }[] }[] }
   | ({ type: 'tree' } & ProjectTree)
   | { type: 'table'; caption: string; columns: string[]; rows: string[][] }
   /** A stepped hierarchy, e.g. an information-architecture path. */

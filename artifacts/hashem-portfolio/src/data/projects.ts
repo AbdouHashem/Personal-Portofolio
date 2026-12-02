@@ -8,6 +8,13 @@ import uiHomepage from '@/assets/insutech/ui-homepage.webp';
 import uiAbout from '@/assets/insutech/ui-about.webp';
 import uiProducts from '@/assets/insutech/ui-products.webp';
 import uiDownloads from '@/assets/insutech/ui-downloads.webp';
+import competitorIsomatIa from '@/assets/insutech/competitor-isomat-ia.webp';
+import logoIsomat from '@/assets/insutech/competitors/isomat.webp';
+import logoTechnobit from '@/assets/insutech/competitors/technobit.webp';
+import logoMapei from '@/assets/insutech/competitors/mapei.webp';
+import logoAfico from '@/assets/insutech/competitors/afico.webp';
+import logoRockal from '@/assets/insutech/competitors/rockal.webp';
+import logoChemaFoam from '@/assets/insutech/competitors/chema-foam.webp';
 import placeholderCover from '@/assets/covers/placeholder.svg';
 
 /**
@@ -158,6 +165,25 @@ export const projects: Project[] = [
               {
                 title: 'Content audit',
                 text: 'Reviewed the existing site, its content and its structure.',
+              },
+              {
+                title: 'Competitor analysis',
+                text: 'Compared how six competitors name and structure their products and organise their information architecture.',
+                logos: [
+                  { name: 'Isomat', src: logoIsomat },
+                  { name: 'Techno bit', src: logoTechnobit },
+                  { name: 'Mapei', src: logoMapei },
+                  { name: 'Afico', src: logoAfico },
+                  { name: 'Rockal', src: logoRockal },
+                  { name: 'Chema Foam', src: logoChemaFoam },
+                ],
+                image: {
+                  src: competitorIsomatIa,
+                  width: 892,
+                  height: 472,
+                  alt: 'Isomat IA analysis: its main navigation split into Products, Solutions, Projects and For Professionals, next to a sequential page flow diagram',
+                  caption: 'Isomat, one of the six: navigation split into Products, Solutions, Projects and For Professionals',
+                },
               },
               {
                 title: 'Content repository',

@@ -114,6 +114,15 @@ export function BlockView({ block, open }: { block: Block; open: OpenImage }) {
                 <div className="min-w-0">
                   <h3 className="display text-[clamp(1.35rem,2.2vw,1.75rem)]"><AddText text={item.title} /></h3>
                   <p className="mt-3 max-w-[62ch] leading-relaxed text-[var(--soft)]"><AddText text={item.text} /></p>
+                  {item.logos && (
+                    <ul className="logo-grid mt-6" aria-label={t('case.competitors')}>
+                      {item.logos.map((logo) => (
+                        <li key={logo.name} className="logo-tile">
+                          <img src={logo.src} alt={logo.name} loading="lazy" decoding="async" />
+                        </li>
+                      ))}
+                    </ul>
+                  )}
                   {item.stats && (
                     <dl className="mt-5 grid grid-cols-2 gap-4 border-t border-[var(--line)] pt-4">
                       {item.stats.map((stat) => (
