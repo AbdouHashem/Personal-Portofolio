@@ -656,10 +656,8 @@ a.social-circle:hover { transform: translateY(-2px); }
 .case-divider { margin: 0; border: 0; block-size: 1px; background: linear-gradient(to right, var(--line), color-mix(in srgb, var(--line) 30%, transparent)); }
 [dir='rtl'] .case-divider { background: linear-gradient(to left, var(--line), color-mix(in srgb, var(--line) 30%, transparent)); }
 
-/* Brand marks on light tiles so full-colour logos stay legible in dark and light mode */
-.logo-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: .5rem; margin: 0; padding: 0; list-style: none; }
-.logo-tile {
-  display: grid; place-items: center; block-size: 3.5rem; padding: .5rem .75rem;
-  border-radius: .75rem; background: #FFFFFF; border: 1px solid var(--line);
-}
-.logo-tile img { max-inline-size: 100%; max-block-size: 100%; object-fit: contain; }
+/* Brand marks on light tiles so full-colour logos stay legible in dark and light mode.
+   Every tile has the same size and every logo file is pre-trimmed to the same 5:2 canvas. */
+.logo-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: .75rem; max-inline-size: 36rem; margin: 0; padding: 0; list-style: none; }
+.logo-tile { aspect-ratio: 5 / 2; overflow: hidden; border-radius: .75rem; background: #FFFFFF; border: 1px solid var(--line); }
+.logo-tile img { display: block; inline-size: 100%; block-size: 100%; object-fit: contain; }

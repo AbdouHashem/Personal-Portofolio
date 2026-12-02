@@ -8,7 +8,6 @@ import uiHomepage from '@/assets/insutech/ui-homepage.webp';
 import uiAbout from '@/assets/insutech/ui-about.webp';
 import uiProducts from '@/assets/insutech/ui-products.webp';
 import uiDownloads from '@/assets/insutech/ui-downloads.webp';
-import competitorIsomatIa from '@/assets/insutech/competitor-isomat-ia.webp';
 import logoIsomat from '@/assets/insutech/competitors/isomat.webp';
 import logoTechnobit from '@/assets/insutech/competitors/technobit.webp';
 import logoMapei from '@/assets/insutech/competitors/mapei.webp';
@@ -177,13 +176,6 @@ export const projects: Project[] = [
                   { name: 'Rockal', src: logoRockal },
                   { name: 'Chema Foam', src: logoChemaFoam },
                 ],
-                image: {
-                  src: competitorIsomatIa,
-                  width: 892,
-                  height: 472,
-                  alt: 'Isomat IA analysis: its main navigation split into Products, Solutions, Projects and For Professionals, next to a sequential page flow diagram',
-                  caption: 'Isomat, one of the six: navigation split into Products, Solutions, Projects and For Professionals',
-                },
               },
               {
                 title: 'Content repository',
