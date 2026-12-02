@@ -93,7 +93,7 @@ function CaseStudy({ project }: { project: Project }) {
         </button>
       </div>}
 
-      {project.quickLook && <div className="pb-[clamp(2rem,5vw,4rem)]"><QuickLook label={project.quickLook.label} images={project.quickLook.images} open={open} /></div>}
+      {project.quickLook && <div><QuickLook label={project.quickLook.label} images={project.quickLook.images} open={open} /></div>}
 
       {project.sections.length === 0 ? (
         <section className="container-site py-24">
@@ -103,7 +103,8 @@ function CaseStudy({ project }: { project: Project }) {
           </div>
         </section>
       ) : (
-        <div className="container-site grid gap-12 py-[clamp(4rem,8vw,7rem)]">
+        <div className="container-site grid gap-12 pb-[clamp(4rem,8vw,7rem)] pt-[clamp(2.5rem,5vw,4rem)]">
+          <hr className="case-divider" />
           <nav aria-label={t('case.contents')} className="toc-steps">
             <ol className="toc-steps-list">
               {project.sections.map((s, i) => (

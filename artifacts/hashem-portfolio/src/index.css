@@ -635,17 +635,6 @@ a.social-circle:hover { transform: translateY(-2px); }
 .ql-card img { inline-size: 100%; block-size: 100%; object-fit: cover; object-position: top; transition: transform .6s var(--ease); }
 .ql-card:hover img { transform: scale(1.02); }
 .ql-card:focus-visible { outline: 2px solid var(--accent-c); outline-offset: 3px; }
-.ql-dots { display: flex; justify-content: center; align-items: center; gap: .5rem; margin-top: 1.25rem; }
-.ql-dot {
-  inline-size: .625rem; block-size: .625rem; border-radius: 999px; padding: 0;
-  border: 1px solid var(--muted-c); background: transparent;
-  transition: inline-size .3s var(--ease), background-color .3s var(--ease), border-color .3s var(--ease);
-}
-.ql-dot::after { content: ''; position: absolute; inset: -.75rem -.25rem; } /* bigger touch target */
-.ql-dot { position: relative; }
-.ql-dot:hover { border-color: var(--accent-c); }
-.ql-dot[aria-current='true'] { inline-size: 1.75rem; background: var(--accent-c); border-color: var(--accent-c); }
-.ql-dot:focus-visible { outline: 2px solid var(--accent-c); outline-offset: 3px; }
 .ql-frame { position: relative; }
 /* Same compact pill as the Sharing photo carousel: arrows around a counter, over the image */
 .ql-controls {
@@ -658,3 +647,5 @@ a.social-circle:hover { transform: translateY(-2px); }
 .ql-arrow:hover { background: color-mix(in srgb, var(--on-accent-surface) 12%, transparent); }
 .ql-arrow:focus-visible { outline: 2px solid var(--accent-c); outline-offset: -2px; }
 .ql-count { min-inline-size: 2.5rem; text-align: center; font-size: .75rem; font-weight: 500; font-variant-numeric: tabular-nums; white-space: nowrap; }
+.case-divider { margin: 0; border: 0; block-size: 1px; background: linear-gradient(to right, var(--line), color-mix(in srgb, var(--line) 30%, transparent)); }
+[dir='rtl'] .case-divider { background: linear-gradient(to left, var(--line), color-mix(in srgb, var(--line) 30%, transparent)); }

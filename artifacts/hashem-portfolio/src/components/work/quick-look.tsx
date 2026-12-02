@@ -39,7 +39,7 @@ export function QuickLook({ label, images, open }: Props) {
 
   return (
     <section aria-label={title} className="quick-look" data-testid="section-quick-look">
-      <div className="container-wide">
+      <div className="container-site">
         <div className="ql-frame">
         <ul ref={track} className="ql-track" tabIndex={0} aria-label={title}>
           {images.map((im, i) => (
@@ -64,12 +64,6 @@ export function QuickLook({ label, images, open }: Props) {
         )}
         </div>
         {caption && <p className="mt-3 text-sm text-[var(--muted-c)]" data-testid="text-quicklook-caption"><AddText text={caption} /></p>}
-        <div className="ql-dots" role="group" aria-label={title}>
-          {images.map((_, i) => (
-            <button key={i} type="button" className="ql-dot" aria-current={i === current ? 'true' : undefined}
-              onClick={() => goTo(i)} aria-label={t('lightbox.count', { current: i + 1, total: images.length })} data-testid={'button-quicklook-dot-' + i} />
-          ))}
-        </div>
       </div>
     </section>
   );
