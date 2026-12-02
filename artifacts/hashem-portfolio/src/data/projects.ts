@@ -75,17 +75,6 @@ export const projects: Project[] = [
               { title: 'Foam Packaging', text: 'Boxes and packaging.' },
             ],
           },
-          {
-            type: 'image',
-            tone: 'ink',
-            image: {
-              src: insutechCurrentWebsite,
-              width: 1511,
-              height: 881,
-              alt: 'Insutech website displayed on a laptop, with the Products menu open to Foam Packaging and highlighted in orange',
-              caption: 'Insutech’s website and product navigation',
-            },
-          },
         ],
       },
       {
@@ -138,6 +127,17 @@ export const projects: Project[] = [
               ],
             },
             caption: 'The previous structure: three groups under Products, with a separate Applications branch.',
+          },
+          {
+            type: 'image',
+            tone: 'ink',
+            image: {
+              src: insutechCurrentWebsite,
+              width: 1511,
+              height: 881,
+              alt: 'Insutech website displayed on a laptop, with the Products menu open to Foam Packaging and highlighted in orange',
+              caption: 'Insutech’s website and product navigation',
+            },
           },
         ],
       },
