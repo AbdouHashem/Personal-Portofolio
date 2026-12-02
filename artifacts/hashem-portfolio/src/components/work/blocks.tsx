@@ -22,7 +22,7 @@ function Figure({ image, open, tone = 'paper', className = '', ratio }: { image:
           className={'block w-full object-contain ' + (ratio ?? '')} />
         <span className="figure-zoom" aria-hidden><Maximize2 size={16} /></span>
       </button>
-      {image.caption && <figcaption className="mt-3 text-sm text-[var(--muted-c)]"><AddText text={image.caption} /></figcaption>}
+      {image.caption && <figcaption className="mt-3 text-center text-sm text-[var(--muted-c)]"><AddText text={image.caption} /></figcaption>}
     </figure>
   );
 }
@@ -170,7 +170,7 @@ export function BlockView({ block, open }: { block: Block; open: OpenImage }) {
               </li>
             ))}
           </ol>
-          {block.caption && <figcaption className="mt-4 text-sm text-[var(--muted-c)]"><AddText text={block.caption} /></figcaption>}
+          {block.caption && <figcaption className="mt-4 text-center text-sm text-[var(--muted-c)]"><AddText text={block.caption} /></figcaption>}
         </figure>
       );
     case 'video':
@@ -187,7 +187,7 @@ export function BlockView({ block, open }: { block: Block; open: OpenImage }) {
               <p className="todo text-sm">{t('case.videoAdd')}</p>
             </div>
           )}
-          {block.caption && <figcaption className="mt-3 text-sm text-[var(--muted-c)]"><AddText text={block.caption} /></figcaption>}
+          {block.caption && <figcaption className="mt-3 text-center text-sm text-[var(--muted-c)]"><AddText text={block.caption} /></figcaption>}
         </figure>
       );
     default:

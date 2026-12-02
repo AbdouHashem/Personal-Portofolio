@@ -23,7 +23,7 @@ export function TreeDiagram({ tree }: { tree: ProjectTree }) {
   return (
     <figure aria-label={tree.label} className="min-w-0">
       <ul><Branch node={tree.root} /></ul>
-      {tree.caption && <figcaption className="mt-4 text-sm text-[var(--muted-c)]"><AddText text={tree.caption} /></figcaption>}
+      {tree.caption && <figcaption className="mt-4 text-center text-sm text-[var(--muted-c)]"><AddText text={tree.caption} /></figcaption>}
     </figure>
   );
 }

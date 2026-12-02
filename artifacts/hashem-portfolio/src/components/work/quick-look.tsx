@@ -63,7 +63,7 @@ export function QuickLook({ label, images, open }: Props) {
           </div>
         )}
         </div>
-        {caption && <p className="mt-3 text-sm text-[var(--muted-c)]" data-testid="text-quicklook-caption"><AddText text={caption} /></p>}
+        {caption && <p className="mt-3 text-center text-sm text-[var(--muted-c)]" data-testid="text-quicklook-caption"><AddText text={caption} /></p>}
       </div>
     </section>
   );
