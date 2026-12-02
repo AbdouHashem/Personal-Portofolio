@@ -97,6 +97,7 @@ export const projects: Project[] = [
           {
             type: 'cards',
             ordered: true,
+            columns: 2,
             items: [
               { title: 'Outdated', text: 'The look and structure no longer matched the size of Insutech.' },
               { title: 'Too much to show', text: '92 products, 60 solutions and 40 projects competing on the same pages, across different business lines.' },
