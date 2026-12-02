@@ -69,6 +69,8 @@ export interface ProjectSection {
 }
 
 export interface ProjectMeta {
+  /** Shown as the first chip, e.g. the agency or employer the work was done for. */
+  company?: string;
   role: string;
   timeline: string;
   team?: string;
@@ -82,6 +84,7 @@ export interface Project {
   title: string;
   /** Optional editorial header; card title and summary remain unchanged. */
   caseStudy?: {
+    /** Eyebrow above the title. Leave empty to hide it. */
     kicker: string;
     title: string;
     subtitle: string;
@@ -89,6 +92,8 @@ export interface Project {
     hideTools?: boolean;
     hideSectionLines?: boolean;
   };
+  /** Swipeable strip of UI shots shown under the header, for a quick look at the result. */
+  quickLook?: { label?: string; images: ProjectImage[] };
   /** One line under the page title and in the meta description. */
   summary: string;
   /** Two short lines for the home-page card. */

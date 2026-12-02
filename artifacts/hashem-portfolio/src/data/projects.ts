@@ -4,6 +4,10 @@ import insutechTemplates from '@/assets/insutech/page-templates.webp';
 import insutechRepository from '@/assets/insutech/content-repository.webp';
 import insutechMegaMenu from '@/assets/insutech/mega-menu.webp';
 import insutechCurrentWebsite from '@/assets/insutech/current-website.webp';
+import uiHomepage from '@/assets/insutech/ui-homepage.webp';
+import uiAbout from '@/assets/insutech/ui-about.webp';
+import uiProducts from '@/assets/insutech/ui-products.webp';
+import uiDownloads from '@/assets/insutech/ui-downloads.webp';
 import placeholderCover from '@/assets/covers/placeholder.svg';
 
 /**
@@ -16,7 +20,7 @@ export const projects: Project[] = [
     slug: 'insutech-website-revamping',
     title: 'Insutech Website Revamping',
     caseStudy: {
-      kicker: 'Insutech · Webkeyz',
+      kicker: '',
       title: 'How I made a 92-product catalogue easy to navigate',
       subtitle: "I rebuilt Insutech’s information architecture around business lines, products and solutions, working with stakeholders and the client’s team.",
       hideCover: true,
@@ -32,7 +36,16 @@ export const projects: Project[] = [
       fit: 'contain',
       tone: 'ink',
     },
+    quickLook: {
+      images: [
+        { src: uiHomepage, alt: 'Insutech homepage: export-ready hero, certifications, numbers on a world map', caption: 'Homepage' },
+        { src: uiProducts, alt: 'Waterproofing products page with product line tabs, filter chips and product cards', caption: 'Products, filtered by product line' },
+        { src: uiDownloads, alt: 'Download Center with document type tabs, business line filters and brochures, data sheets and tutorials', caption: 'Download Center' },
+        { src: uiAbout, alt: 'About Insutech page with company story and a team photo', caption: 'About Insutech' },
+      ],
+    },
     meta: {
+      company: 'Webkeyz',
       role: 'UX Designer',
       timeline: '2026',
       domain: 'Manufacturing',

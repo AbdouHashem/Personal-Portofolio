@@ -6,6 +6,7 @@ import { useMeta } from '@/components/site/use-meta';
 import { getOtherProjects, getProject, projects } from '@/data/projects';
 import type { Project, ProjectImage } from '@/data/project-types';
 import { BlockView } from '@/components/work/blocks';
+import { QuickLook } from '@/components/work/quick-look';
 import { Lightbox } from '@/components/work/lightbox';
 import { ProjectCard } from '@/components/work/project-card';
 import { AddText } from '@/lib/add-text';
@@ -14,6 +15,7 @@ import NotFound from '@/pages/not-found';
 /** Visible cover first, then every image in reading order — the lightbox sequence. */
 function collectImages(p: Project): ProjectImage[] {
   const out: ProjectImage[] = p.caseStudy?.hideCover ? [] : [p.cover];
+  if (p.quickLook) out.push(...p.quickLook.images);
   for (const s of p.sections) for (const b of s.blocks) {
     if (b.type === 'image' || b.type === 'fullBleed') out.push(b.image);
     else if (b.type === 'twoUp' || b.type === 'gallery') out.push(...b.images);
@@ -39,9 +41,11 @@ function CaseStudy({ project }: { project: Project }) {
   // Index by object identity so a file reused in two blocks still opens the right slot.
   const open = (img: ProjectImage) => setActive(images.indexOf(img));
   const others = getOtherProjects(project.slug);
+  const kicker = project.caseStudy ? project.caseStudy.kicker : `${t('case.kicker')} ${String(projects.indexOf(project) + 1).padStart(2, '0')}`;
   const number = String(projects.indexOf(project) + 1).padStart(2, '0');
 
   const meta: [string, string][] = [
+    [t('case.company'), project.meta.company ?? ''],
     [t('case.role'), project.meta.role],
     [t('case.timeline'), project.meta.timeline],
     [t('case.team'), project.meta.team ?? ''],
@@ -61,14 +65,16 @@ function CaseStudy({ project }: { project: Project }) {
           <Link to="/#work" className="link-u inline-flex items-center gap-2 text-[var(--muted-c)] hover:text-[var(--text)]" data-testid="link-back-home">
             <ArrowLeft size={16} className="arrow" aria-hidden /> {t('case.back')}
           </Link>
-          <p className="kicker mt-12 flex items-center gap-3">
-            <span>{project.caseStudy?.kicker ?? `${t('case.kicker')} ${number}`}</span>
-            {project.placeholder && <span className="todo normal-case tracking-normal">{t('case.placeholder')}</span>}
-          </p>
-          <h1 className="display mt-5 max-w-[15ch] text-[clamp(2.75rem,8vw,6.25rem)] leading-[1.02]" data-testid="text-project-title">
+          {kicker && (
+            <p className="kicker mt-12 flex items-center gap-3">
+              <span>{kicker}</span>
+              {project.placeholder && <span className="todo normal-case tracking-normal">{t('case.placeholder')}</span>}
+            </p>
+          )}
+          <h2 className="display mt-12 max-w-[15ch] text-[clamp(2.75rem,8vw,6.25rem)] leading-[1.02]" data-testid="text-project-title">
             <AddText text={title} />
-          </h1>
-          <p className="mt-6 max-w-[48ch] text-[clamp(1.125rem,1.8vw,1.375rem)] text-[var(--soft)]"><AddText text={subtitle} /></p>
+          </h2>
+          <h3 className="mt-6 max-w-[48ch] text-[clamp(1.125rem,1.8vw,1.375rem)] font-normal text-[var(--soft)]" data-testid="text-project-subtitle"><AddText text={subtitle} /></h3>
           <dl className="mt-10 flex flex-wrap gap-2">
             {meta.filter(([, value]) => value.trim()).map(([k, v]) => (
               <div key={k} className="chip chip-meta" data-testid={'meta-' + k.toLowerCase()}>
@@ -86,6 +92,8 @@ function CaseStudy({ project }: { project: Project }) {
           <span className="figure-zoom" aria-hidden><Maximize2 size={16} /></span>
         </button>
       </div>}
+
+      {project.quickLook && <div className="pb-[clamp(2rem,5vw,4rem)]"><QuickLook label={project.quickLook.label} images={project.quickLook.images} open={open} /></div>}
 
       {project.sections.length === 0 ? (
         <section className="container-site py-24">
