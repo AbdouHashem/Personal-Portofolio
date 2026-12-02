@@ -658,6 +658,6 @@ a.social-circle:hover { transform: translateY(-2px); }
 
 /* Brand marks on light tiles so full-colour logos stay legible in dark and light mode.
    Every tile has the same size and every logo file is pre-trimmed to the same 5:2 canvas. */
-.logo-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: .75rem; max-inline-size: 36rem; margin: 0; padding: 0; list-style: none; }
+.logo-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: .5rem; inline-size: 100%; max-inline-size: 24rem; margin: 0; padding: 0; list-style: none; }
 .logo-tile { aspect-ratio: 5 / 2; overflow: hidden; border-radius: .75rem; background: #FFFFFF; border: 1px solid var(--line); }
 .logo-tile img { display: block; inline-size: 100%; block-size: 100%; object-fit: contain; }

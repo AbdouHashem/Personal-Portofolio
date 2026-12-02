@@ -108,21 +108,12 @@ export function BlockView({ block, open }: { block: Block; open: OpenImage }) {
         <Tag className={'grid min-w-0 gap-5 ' + (block.columns === 2 ? 'md:grid-cols-2' : '')}>
           {block.items.map((item, i) => (
             <li key={item.title} className={'grid min-w-0 gap-6 rounded-[var(--radius)] border border-[var(--line)] bg-[var(--card-c)] p-6 md:p-8 ' +
-              (item.image || item.tree ? 'md:grid-cols-2 md:items-start' : '')}>
+              (item.image || item.tree || item.logos ? 'md:grid-cols-2 md:items-start' : '')}>
               <div className="flex gap-5">
                 {block.ordered && <span className="pt-1 text-sm font-semibold tabular-nums text-[var(--accent-c)]" aria-hidden>{String(i + 1).padStart(2, '0')}</span>}
                 <div className="min-w-0">
                   <h3 className="display text-[clamp(1.35rem,2.2vw,1.75rem)]"><AddText text={item.title} /></h3>
                   <p className="mt-3 max-w-[62ch] leading-relaxed text-[var(--soft)]"><AddText text={item.text} /></p>
-                  {item.logos && (
-                    <ul className="logo-grid mt-6" aria-label={t('case.competitors')}>
-                      {item.logos.map((logo) => (
-                        <li key={logo.name} className="logo-tile">
-                          <img src={logo.src} alt={logo.name} loading="lazy" decoding="async" />
-                        </li>
-                      ))}
-                    </ul>
-                  )}
                   {item.stats && (
                     <dl className="mt-5 grid grid-cols-2 gap-4 border-t border-[var(--line)] pt-4">
                       {item.stats.map((stat) => (
@@ -135,6 +126,15 @@ export function BlockView({ block, open }: { block: Block; open: OpenImage }) {
                   )}
                 </div>
               </div>
+              {item.logos && (
+                <ul className="logo-grid md:justify-self-end" aria-label={t('case.competitors')}>
+                  {item.logos.map((logo) => (
+                    <li key={logo.name} className="logo-tile">
+                      <img src={logo.src} alt={logo.name} loading="lazy" decoding="async" />
+                    </li>
+                  ))}
+                </ul>
+              )}
               {item.image && <Figure image={item.image} open={open} tone="paper" />}
               {item.tree && <TreeDiagram tree={item.tree} />}
             </li>
