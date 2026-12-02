@@ -71,10 +71,10 @@ function CaseStudy({ project }: { project: Project }) {
               {project.placeholder && <span className="todo normal-case tracking-normal">{t('case.placeholder')}</span>}
             </p>
           )}
-          <h2 className="display mt-12 max-w-[15ch] text-[clamp(2.75rem,8vw,6.25rem)] leading-[1.02]" data-testid="text-project-title">
+          <h2 className="display mt-12 max-w-[24ch] text-[clamp(2rem,4.5vw,3.5rem)] leading-[1.08]" data-testid="text-project-title">
             <AddText text={title} />
           </h2>
-          <h3 className="mt-6 max-w-[48ch] text-[clamp(1.125rem,1.8vw,1.375rem)] font-normal text-[var(--soft)]" data-testid="text-project-subtitle"><AddText text={subtitle} /></h3>
+          <h3 className="mt-5 max-w-[56ch] text-[clamp(1rem,1.4vw,1.125rem)] font-normal text-[var(--soft)]" data-testid="text-project-subtitle"><AddText text={subtitle} /></h3>
           <dl className="mt-10 flex flex-wrap gap-2">
             {meta.filter(([, value]) => value.trim()).map(([k, v]) => (
               <div key={k} className="chip chip-meta" data-testid={'meta-' + k.toLowerCase()}>
