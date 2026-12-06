@@ -445,10 +445,13 @@ a.social-circle:hover { transform: translateY(-2px); }
 .project-card a:hover .circle-btn, .project-card a:focus-visible .circle-btn { transform: rotate(-45deg); }
 [dir='rtl'] .project-card a:hover .circle-btn { transform: rotate(45deg); }
 .card-title {
-  display: flex; align-items: baseline; gap: .75rem; min-inline-size: 0; overflow-wrap: anywhere; line-height: 1.3;
+  min-inline-size: 0; overflow-wrap: anywhere; line-height: 1.3;
   font-family: var(--font-display); font-weight: 700; font-size: clamp(1.25rem, 1rem + 1vw, 1.75rem); transition: color .3s var(--ease);
 }
-.card-index { flex: none; font-size: .8125rem; font-weight: 800; letter-spacing: .12em; color: var(--muted-c); }
+.cover-index {
+  position: absolute; inset-block-start: 1rem; inset-inline-start: 1.25rem; font-family: var(--font-display); font-weight: 800;
+  font-size: .8125rem; letter-spacing: .12em; color: rgb(242 238 230 / .7);
+}
 .project-card a:hover .card-title { color: var(--accent-c); }
 .card-chip { border: 1px solid var(--line); border-radius: 999px; padding: .2rem .7rem; font-size: .8125rem; color: var(--muted-c); max-inline-size: 100%; overflow-wrap: anywhere; }
 .work-item { animation: fade-up .5s var(--ease) both; }

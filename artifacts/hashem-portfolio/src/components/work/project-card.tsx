@@ -16,11 +16,11 @@ export function ProjectCard({ project, index }: Props) {
         <div className={'project-cover tone-' + project.cover.tone + ' aspect-[4/3]'}>
           <img src={project.cover.src} alt="" loading="lazy" decoding="async"
             className={'cover-img ' + (project.cover.fit === 'contain' ? 'object-contain p-[8%]' : 'object-cover')} />
+          <span className="cover-index" aria-hidden>{n}</span>
         </div>
         <div className="mt-5 flex items-start justify-between gap-5">
           <div className="min-w-0 flex-1">
             <p className="card-title" title={project.title}>
-              <span className="card-index" aria-hidden>{n}</span>
               <AddText text={project.title} />
             </p>
             <ul className="mt-3 flex flex-wrap gap-1.5" aria-label={t('work.categories')}>
