@@ -453,7 +453,7 @@ a.social-circle:hover { transform: translateY(-2px); }
   font-size: .8125rem; letter-spacing: .12em; color: rgb(242 238 230 / .7);
 }
 .project-card a:hover .card-title { color: var(--accent-c); }
-.card-chip { border: 1px solid var(--line); border-radius: 999px; padding: .2rem .7rem; font-size: .8125rem; color: var(--muted-c); max-inline-size: 100%; overflow-wrap: anywhere; }
+.card-chip { font-size: 1rem; font-weight: 400; max-inline-size: 100%; overflow-wrap: anywhere; }
 .work-item { animation: fade-up .5s var(--ease) both; }
 @keyframes fade-up { from { opacity: 0; transform: translateY(14px); } to { opacity: 1; transform: none; } }
 
