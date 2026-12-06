@@ -6,29 +6,28 @@ import { AddText } from '@/lib/add-text';
 
 interface Props { project: Project; index: number; size?: 'lg' | 'sm' }
 
-export function ProjectCard({ project, index, size = 'lg' }: Props) {
+export function ProjectCard({ project, index }: Props) {
   const { t } = useTranslation();
   const n = String(index + 1).padStart(2, '0');
   return (
     <article className="project-card group" data-testid={'card-project-' + project.slug}>
       <Link to={'/work/' + project.slug} className="block rounded-[var(--radius)] focus-visible:rounded-[var(--radius)]" data-testid={'link-project-' + project.slug}
         aria-label={t('work.open', { title: project.title })}>
-        <div className={'project-cover tone-' + project.cover.tone + (size === 'sm' ? ' aspect-[4/3]' : ' aspect-[5/4]')}>
+        <div className={'project-cover tone-' + project.cover.tone + ' aspect-[4/3]'}>
           <img src={project.cover.src} alt="" loading="lazy" decoding="async"
             className={'cover-img ' + (project.cover.fit === 'contain' ? 'object-contain p-[8%]' : 'object-cover')} />
-          <span className="cover-index" aria-hidden>{n}</span>
-          <div className="cover-bar">
-            <p className="cover-title font-semibold" title={project.title}><AddText text={project.title} /></p>
-            <ul className="flex flex-wrap gap-1.5" aria-label={t('work.categories')}>
-              {project.categories.map((c) => <li key={c} className="bar-chip">{c}</li>)}
+        </div>
+        <div className="mt-5 flex items-start justify-between gap-5">
+          <div className="min-w-0 flex-1">
+            <p className="card-title" title={project.title}>
+              <span className="card-index" aria-hidden>{n}</span>
+              <AddText text={project.title} />
+            </p>
+            <ul className="mt-3 flex flex-wrap gap-1.5" aria-label={t('work.categories')}>
+              {project.categories.map((c) => <li key={c} className="card-chip">{c}</li>)}
             </ul>
           </div>
-        </div>
-        <div className="mt-5 flex items-start gap-5">
-          <div className="min-w-0 flex-1">
-            <p className="max-w-[52ch] text-[var(--muted-c)]"><AddText text={project.description} /></p>
-          </div>
-          <span className="circle-btn size-12 sm:size-14" aria-hidden><ArrowUpRight className="arrow size-[45%]" strokeWidth={2.25} /></span>
+          <span className="circle-btn size-12 shrink-0 sm:size-14" aria-hidden><ArrowUpRight className="arrow size-[45%]" strokeWidth={2.25} /></span>
         </div>
       </Link>
     </article>

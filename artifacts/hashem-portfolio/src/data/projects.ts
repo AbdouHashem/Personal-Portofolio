@@ -1,5 +1,5 @@
 import type { Project } from './project-types';
-import insutechHero from '@/assets/insutech/hero-products.webp';
+import insutechHero from '@/assets/insutech/cover-laptop.webp';
 import insutechTemplates from '@/assets/insutech/page-templates.webp';
 import insutechRepository from '@/assets/insutech/content-repository.webp';
 import insutechMegaMenu from '@/assets/insutech/mega-menu.webp';
@@ -38,8 +38,8 @@ export const projects: Project[] = [
     categories: ['Website', 'Information architecture', 'B2B'],
     cover: {
       src: insutechHero,
-      alt: 'Insutech products arranged together: bitumen rolls, blue insulation boards, decorative mouldings and foam packaging, with a globe of export routes behind them',
-      fit: 'contain',
+      alt: 'The redesigned Insutech homepage on a laptop: export-ready hero, main navigation and certification badges',
+      fit: 'cover',
       tone: 'ink',
     },
     quickLook: {
