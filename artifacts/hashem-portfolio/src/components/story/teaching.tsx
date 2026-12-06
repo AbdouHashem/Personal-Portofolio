@@ -82,7 +82,7 @@ export function Teaching() {
       <div className="container-site py-[clamp(5rem,10vw,8rem)]">
         <header data-reveal>
           <div>
-            <h2 id="teaching-title" className="display max-w-[11ch] text-[clamp(2.75rem,7vw,5.5rem)]">{sharingHeader.headline}</h2>
+            <h2 id="teaching-title" className="display max-w-[11ch] fs-statement">{sharingHeader.headline}</h2>
           </div>
           <p className="mt-8 max-w-[80ch] text-lg leading-relaxed text-[var(--soft)]">{sharingHeader.paragraph}</p>
         </header>

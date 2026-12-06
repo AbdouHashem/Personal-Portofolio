@@ -15,7 +15,7 @@ export function Footer() {
       </div>
       <div className="container-site relative pb-10 pt-[clamp(5rem,12vw,9rem)]">
         <p className="kicker section-eyebrow">{t('footer.kicker')}</p>
-        <h2 id="contact-title" className="display mt-5 max-w-[14ch] text-[clamp(2.5rem,6.5vw,5.5rem)]">{t('footer.title')}</h2>
+        <h2 id="contact-title" className="display mt-5 max-w-[14ch] fs-statement">{t('footer.title')}</h2>
 
         <p className="mt-6 max-w-[52ch] text-lg leading-relaxed text-[var(--soft)]">{t('contact.lead')}</p>
         <div className="mt-10"><ContactActions /></div>

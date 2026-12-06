@@ -16,12 +16,12 @@ export function BuildingWithAi() {
           {aiProducts.map((p, i) => (
             <li key={p.id} className="ai-card" data-testid={'card-ai-' + p.id}>
               <div className="flex items-start justify-between gap-4">
-                <span className="font-[family-name:var(--font-display)] text-[.8125rem] font-extrabold tracking-[.12em] text-[var(--muted-c)]">{String(i + 1).padStart(2, '0')}</span>
+                <span className="font-[family-name:var(--font-display)] text-sm font-extrabold tracking-[.12em] text-[var(--muted-c)]">{String(i + 1).padStart(2, '0')}</span>
                 <span className="chip chip-quiet chip-meta !min-h-8" data-testid={'status-ai-' + p.id}>
                   <span className={'ai-dot is-' + p.status} aria-hidden />{t('story.status.' + p.status)}
                 </span>
               </div>
-              <h3 className={'display mt-10 text-[clamp(1.6rem,3vw,2.1rem)] ' + (isAdd(p.name) ? 'todo' : '')}>{p.name}</h3>
+              <h3 className={'display mt-10 fs-block ' + (isAdd(p.name) ? 'todo' : '')}>{p.name}</h3>
               <p className={'mt-3 max-w-[40ch] ' + (isAdd(p.value) ? 'todo font-medium' : 'text-[var(--soft)]')}>{p.value}</p>
               <div className="mt-auto flex flex-wrap items-end justify-between gap-4 pt-10">
                 <ul className="flex flex-wrap gap-2" aria-label={t('story.tools')}>

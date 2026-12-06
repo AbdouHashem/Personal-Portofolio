@@ -14,7 +14,7 @@ export function QuoteCard({ item, index }: { item: Testimonial; index: number })
     <figure className={'quote-card' + (empty ? ' is-empty' : '')} data-testid={'card-quote-' + item.id}>
       <div className="flex items-center justify-between">
         <span className="quote-glyph" aria-hidden />
-        <span className="font-[family-name:var(--font-display)] text-[.8125rem] font-extrabold tracking-[.12em] text-[var(--muted-c)]">{String(index + 1).padStart(2, '0')}</span>
+        <span className="font-[family-name:var(--font-display)] text-sm font-extrabold tracking-[.12em] text-[var(--muted-c)]">{String(index + 1).padStart(2, '0')}</span>
       </div>
       <blockquote className="mt-8 flex-1" cite={item.profileUrl}>
         {empty ? (

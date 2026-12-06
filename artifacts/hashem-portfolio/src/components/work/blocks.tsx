@@ -80,7 +80,7 @@ export function BlockView({ block, open }: { block: Block; open: OpenImage }) {
     case 'quote':
       return (
         <figure className="border-s-2 border-[var(--accent-c)] ps-6 md:ps-10">
-          <blockquote className="display text-[clamp(1.5rem,3vw,2.25rem)] font-semibold leading-tight">“<AddText text={block.text} />”</blockquote>
+          <blockquote className="display fs-block font-semibold leading-tight">“<AddText text={block.text} />”</blockquote>
           <figcaption className="mt-4 text-[var(--muted-c)]">— <AddText text={block.attribution} /></figcaption>
         </figure>
       );
@@ -88,7 +88,7 @@ export function BlockView({ block, open }: { block: Block; open: OpenImage }) {
       return (
         <aside className="callout">
           {block.label && <p className="kicker"><AddText text={block.label} /></p>}
-          <p className="display mt-3 text-[clamp(1.35rem,2.6vw,2rem)] font-bold leading-snug"><AddText text={block.text} /></p>
+          <p className="display mt-3 fs-block font-bold leading-snug"><AddText text={block.text} /></p>
         </aside>
       );
     case 'numbers':
@@ -97,7 +97,7 @@ export function BlockView({ block, open }: { block: Block; open: OpenImage }) {
           {block.items.map((n, i) => (
             <div key={i} className="flex flex-col-reverse bg-[var(--bg)] p-6 md:p-8">
               <dt className="mt-2 text-[var(--muted-c)]"><AddText text={n.label} /></dt>
-              <dd className="display text-[clamp(2.5rem,6vw,4.5rem)] tabular-nums" data-testid={'text-number-' + i}><AddText text={n.value} /></dd>
+              <dd className="display fs-number tabular-nums" data-testid={'text-number-' + i}><AddText text={n.value} /></dd>
             </div>
           ))}
         </dl>
@@ -112,14 +112,14 @@ export function BlockView({ block, open }: { block: Block; open: OpenImage }) {
               <div className="flex gap-5">
                 {block.ordered && <span className="pt-1 text-sm font-semibold tabular-nums text-[var(--accent-c)]" aria-hidden>{String(i + 1).padStart(2, '0')}</span>}
                 <div className="min-w-0">
-                  <h3 className="display text-[clamp(1.35rem,2.2vw,1.75rem)]"><AddText text={item.title} /></h3>
+                  <h3 className="display fs-title"><AddText text={item.title} /></h3>
                   <p className="mt-3 max-w-[62ch] leading-relaxed text-[var(--soft)]"><AddText text={item.text} /></p>
                   {item.stats && (
                     <dl className="mt-5 grid grid-cols-2 gap-4 border-t border-[var(--line)] pt-4">
                       {item.stats.map((stat) => (
                         <div key={stat.label} className="flex min-w-0 flex-col-reverse">
                           <dt className="mt-1 text-sm text-[var(--muted-c)]"><AddText text={stat.label} /></dt>
-                          <dd className="display text-[clamp(2rem,3.5vw,3rem)] leading-none tabular-nums"><AddText text={stat.value} /></dd>
+                          <dd className="display fs-subsection leading-none tabular-nums"><AddText text={stat.value} /></dd>
                         </div>
                       ))}
                     </dl>

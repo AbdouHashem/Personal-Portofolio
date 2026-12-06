@@ -94,7 +94,7 @@ export function Navbar() {
                 <a href={'/#' + n.target} onClick={(e) => { e.preventDefault(); go(n.target); }}
                   aria-label={t('nav.sectionLabel', { name: t(n.key) })}
                   aria-current={active === n.target ? (pathname === '/' ? 'location' : 'page') : undefined}
-                  className="rounded-full px-3.5 py-2 text-[0.9375rem] font-medium text-[var(--muted-c)] transition-colors hover:text-[var(--text)]"
+                  className="rounded-full px-3.5 py-2 text-base font-medium text-[var(--muted-c)] transition-colors hover:text-[var(--text)]"
                   data-testid={'link-nav-' + n.target}>{t(n.key)}</a>
               </li>
             ))}

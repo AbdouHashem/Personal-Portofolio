@@ -26,7 +26,7 @@ export function WorkSection({ featuredOnly = false }: { featuredOnly?: boolean }
         <div className="grid gap-4 md:grid-cols-12 md:items-center md:gap-8">
           <div className="md:col-span-7">
             <p className="kicker section-eyebrow">{t('work.kicker')}</p>
-            <Heading id="work-title" className="display mt-4 text-[clamp(2.5rem,5.6vw,3.75rem)]">{t(featuredOnly ? 'work.title' : 'work.allTitle')}</Heading>
+            <Heading id="work-title" className="display mt-4 fs-section">{t(featuredOnly ? 'work.title' : 'work.allTitle')}</Heading>
           </div>
           {featuredOnly ? (
             projects.length > visible.length && (

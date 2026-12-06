@@ -13,7 +13,7 @@ export default function NotFound() {
       <div className="container-site relative grid min-h-[90dvh] items-center gap-12 pb-20 pt-36 md:grid-cols-12">
         <div className="md:col-span-7">
           <p className="kicker">{t('notFound.code')}</p>
-          <h1 className="display mt-5 text-[clamp(2.75rem,7vw,5.5rem)]">{t('notFound.title')}</h1>
+          <h1 className="display mt-5 fs-statement">{t('notFound.title')}</h1>
           <p className="mt-6 max-w-[46ch] text-lg text-[var(--muted-c)]">{t('notFound.body')}</p>
           <Link to="/" className="btn-primary mt-10" data-testid="link-404-home"><ArrowLeft size={18} aria-hidden /> {t('notFound.home')}</Link>
         </div>
