@@ -29,7 +29,7 @@ function PlaceCard({ place, onOpen }: { place: SharingPlace; onOpen: (p: Sharing
       <div className="flex flex-1 flex-col p-6">
         <h3 className="font-[family-name:var(--font-display)] text-xl font-extrabold leading-tight tracking-[-.01em]">{place.name}</h3>
         <ul className="mt-4 flex flex-wrap gap-2">
-          {place.chips.map((c) => <li key={c} className="chip chip-quiet min-h-8 px-3 text-[.8125rem]">{c}</li>)}
+          {place.chips.map((c) => <li key={c} className="chip chip-quiet min-h-8 px-3">{c}</li>)}
         </ul>
         <p className="mt-4 flex-1 leading-relaxed text-[var(--soft)]">{place.text}</p>
         {link && <div className="mt-6 flex items-center justify-between gap-4 border-t border-[var(--line)] pt-5">

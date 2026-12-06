@@ -57,21 +57,21 @@ export function Recognition() {
                   <ul className="mt-4 flex flex-wrap gap-2">
                     <li className="recognition-result">{card.result}</li>
                     {card.chips.filter((chip) => chip.trim() && !chip.includes('[ADD')).map((chip) => (
-                      <li key={chip} className="chip chip-quiet min-h-8 px-3 text-[.8125rem]">{chip}</li>
+                      <li key={chip} className="chip chip-quiet min-h-8 px-3">{chip}</li>
                     ))}
                   </ul>
                   {recognitionText(card.text) && <p className="mt-4 leading-relaxed text-[var(--soft)]">{recognitionText(card.text)}</p>}
                   <div className="mt-auto flex flex-wrap gap-2 pt-6">
                     {visibleLinks(card).map((link) => (
                       <a key={link.label} href={link.href!} target="_blank" rel="noopener noreferrer"
-                        className="chip px-3 text-sm">
+                        className="chip px-3">
                         {link.label}<ArrowUpRight size={16} aria-hidden />
                       </a>
                     ))}
                     {card.links.some((link) => link.label === 'Details' && !link.href?.trim()) && (
                       <span role="link" aria-disabled="true" title="Project link not added yet"
                         aria-label={`Details for ${card.title}, link not added yet`}
-                        className="chip cursor-not-allowed px-3 text-sm opacity-50">
+                        className="chip cursor-not-allowed px-3 opacity-50">
                         Details <ArrowUpRight size={16} aria-hidden />
                       </span>
                     )}
