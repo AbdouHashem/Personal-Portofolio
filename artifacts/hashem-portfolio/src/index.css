@@ -636,10 +636,9 @@ a.social-circle:hover { transform: translateY(-2px); }
 .ql-track:focus-visible { outline: 2px solid var(--accent-c); outline-offset: 4px; border-radius: 1rem; }
 .ql-slide { flex: none; inline-size: 100%; scroll-snap-align: start; }
 .ql-card {
-  position: relative; display: block; inline-size: 100%; aspect-ratio: 16 / 9; overflow: hidden;
+  position: relative; display: block; inline-size: 100%; aspect-ratio: 16 / 10; overflow: hidden;
   border-radius: clamp(1.25rem, 2.5vw, 2rem); border: 1px solid var(--line); cursor: zoom-in;
 }
-@media (max-width: 767px) { .ql-card { aspect-ratio: 4 / 3; } }
 .ql-card img { inline-size: 100%; block-size: 100%; object-fit: cover; object-position: top; transition: transform .6s var(--ease); }
 .ql-card:hover img { transform: scale(1.02); }
 .ql-card:focus-visible { outline: 2px solid var(--accent-c); outline-offset: 3px; }
@@ -651,6 +650,8 @@ a.social-circle:hover { transform: translateY(-2px); }
   background: color-mix(in srgb, var(--ink) 65%, transparent);
   -webkit-backdrop-filter: blur(6px); backdrop-filter: blur(6px);
 }
+/* On phones the image is small, so the pill sits under it instead of covering the laptop */
+@media (max-width: 767px) { .ql-controls { position: static; margin: .75rem auto 0; inline-size: fit-content; } }
 .ql-arrow { display: grid; place-items: center; inline-size: 2rem; block-size: 2rem; border-radius: 999px; }
 .ql-arrow:hover { background: color-mix(in srgb, var(--on-accent-surface) 12%, transparent); }
 .ql-arrow:focus-visible { outline: 2px solid var(--accent-c); outline-offset: -2px; }
