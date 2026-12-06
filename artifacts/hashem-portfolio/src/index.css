@@ -490,14 +490,14 @@ a.social-circle:hover { transform: translateY(-2px); }
   -webkit-overflow-scrolling: touch;
 }
 .toc-steps-list::-webkit-scrollbar { display: none; }
-.toc-step { display: inline-flex; align-items: center; gap: .5rem; flex: none; scroll-snap-align: start; }
-.toc-chip { color: var(--muted-c); gap: .6rem; }
+.toc-step { display: inline-flex; align-items: center; gap: .35rem; flex: none; scroll-snap-align: start; }
+.toc-chip { color: var(--muted-c); gap: .5rem; padding-inline: .85rem; }
 .toc-chip:hover { color: var(--on-accent-surface); }
 .toc-chip:hover .toc-num { color: inherit; }
 .toc-chip:focus-visible { outline: 2px solid var(--accent-c); outline-offset: 3px; }
 .toc-arrow { flex: none; color: var(--accent-c); opacity: .85; }
 [dir='rtl'] .toc-arrow { transform: scaleX(-1); }
-@media (min-width: 1280px) { .toc-steps-list { flex-wrap: wrap; row-gap: .75rem; overflow: visible; } }
+@media (min-width: 1280px) { .toc-steps-list { flex-wrap: nowrap; justify-content: space-between; overflow: visible; } }
 @media (max-width: 639px) {
   .toc-chip { min-block-size: 2.25rem; padding-inline: .9rem; }
   .toc-arrow { inline-size: 16px; }
