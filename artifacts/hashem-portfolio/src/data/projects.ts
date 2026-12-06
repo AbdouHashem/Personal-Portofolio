@@ -4,10 +4,11 @@ import insutechTemplates from '@/assets/insutech/page-templates.webp';
 import insutechRepository from '@/assets/insutech/content-repository.webp';
 import insutechMegaMenu from '@/assets/insutech/mega-menu.webp';
 import insutechCurrentWebsite from '@/assets/insutech/current-website.webp';
-import uiHomepage from '@/assets/insutech/ui-homepage.webp';
-import uiAbout from '@/assets/insutech/ui-about.webp';
+import uiNavigation from '@/assets/insutech/ui-navigation.webp';
 import uiProducts from '@/assets/insutech/ui-products.webp';
+import uiProductPage from '@/assets/insutech/ui-product-page.webp';
 import uiDownloads from '@/assets/insutech/ui-downloads.webp';
+import uiProjects from '@/assets/insutech/ui-projects.webp';
 import logoIsomat from '@/assets/insutech/competitors/isomat.webp';
 import logoTechnobit from '@/assets/insutech/competitors/technobit.webp';
 import logoMapei from '@/assets/insutech/competitors/mapei.webp';
@@ -44,10 +45,11 @@ export const projects: Project[] = [
     },
     quickLook: {
       images: [
-        { src: uiHomepage, alt: 'Insutech homepage: export-ready hero, certifications, numbers on a world map', caption: 'Homepage' },
+        { src: uiNavigation, alt: 'Insutech homepage with the product navigation open: business lines and products grouped in a mega menu', caption: 'Navigation, products grouped by business line' },
         { src: uiProducts, alt: 'Waterproofing products page with product line tabs, filter chips and product cards', caption: 'Products, filtered by product line' },
+        { src: uiProductPage, alt: 'Product page for InsuSoul with tags, enquiry and data sheet actions, an exploded layer diagram and product overview', caption: 'Product page' },
         { src: uiDownloads, alt: 'Download Center with document type tabs, business line filters and brochures, data sheets and tutorials', caption: 'Download Center' },
-        { src: uiAbout, alt: 'About Insutech page with company story and a team photo', caption: 'About Insutech' },
+        { src: uiProjects, alt: 'Latest Projects page with sector and solution filters and project cards', caption: 'Projects, filtered by sector and solution' },
       ],
     },
     meta: {
