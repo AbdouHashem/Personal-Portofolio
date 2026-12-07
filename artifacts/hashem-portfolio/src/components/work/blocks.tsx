@@ -130,7 +130,13 @@ export function BlockView({ block, open }: { block: Block; open: OpenImage }) {
       if (block.plain) {
         return (
           <Tag className={'grid min-w-0 gap-x-10 gap-y-6 ' + (block.columns === 4 ? 'md:grid-cols-2 lg:grid-cols-4' : block.columns === 2 ? 'md:grid-cols-2' : '')}>
-            {block.items.map((item, i) => (
+            {block.items.map((item, i) => block.columns === 4 ? (
+              <li key={item.title} className="min-w-0">
+                {block.ordered && <span className="kicker tabular-nums block">{String(i + 1).padStart(2, '0')}</span>}
+                <h3 className="mt-3 font-semibold"><AddText text={item.title} /></h3>
+                <p className="mt-2 text-[var(--muted-c)]"><AddText text={item.text} /></p>
+              </li>
+            ) : (
               <li key={item.title} className="min-w-0 border-t border-[var(--line)] pt-4">
                 <h3 className="flex items-baseline gap-3 font-semibold">
                   {block.ordered && <span className="kicker tabular-nums">{String(i + 1).padStart(2, '0')}</span>}
