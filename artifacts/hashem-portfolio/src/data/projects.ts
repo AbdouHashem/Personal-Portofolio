@@ -206,9 +206,9 @@ export const projects: Project[] = [
       },
       {
         id: 'old-ia',
-        label: 'The old IA',
+        label: 'The audit',
         question: 'Products were mixed together and Foam Packaging was buried',
-        intro: 'The old site grouped Construction Materials, Foam Packaging and Decorations beneath Products. Applications formed a separate branch, leaving visitors to work out which route matched their needs.',
+        intro: 'I audited the existing site’s content and structure. It grouped Construction Materials, Foam Packaging and Decorations beneath Products. Applications formed a separate branch, leaving visitors to work out which route matched their needs.',
         blocks: [
           {
             type: 'tree',
@@ -254,18 +254,14 @@ export const projects: Project[] = [
       },
       {
         id: 'process',
-        label: 'The process',
-        question: 'From research to a complete system',
-        intro: 'With the research in hand, I turned what we learned into a structure the client could review at every step. Their feedback was very positive.',
+        label: 'Building the system',
+        question: 'From findings to a working system',
+        intro: 'The research set the direction. I then built the system in three steps, and the client reviewed each one. Their feedback was very positive.',
         blocks: [
           {
             type: 'cards',
             ordered: true,
             items: [
-              {
-                title: 'Content audit',
-                text: 'Reviewed the existing site, its content and its structure.',
-              },
               {
                 title: 'Content repository',
                 text: 'One shared Google Sheet mapped the sitemap and content. The client reviewed and tracked progress in it.',
