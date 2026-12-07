@@ -87,7 +87,6 @@ export const projects: Project[] = [
           { type: 'heading', text: 'Two main business lines' },
           {
             type: 'cards',
-            plain: true,
             columns: 2,
             items: [
               { title: 'Construction Materials', text: 'Thermal insulation, waterproofing, Cladeco, Backer Boards and EPS Blocks.' },
