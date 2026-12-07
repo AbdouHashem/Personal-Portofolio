@@ -15,7 +15,7 @@ export interface ProjectImage {
 }
 
 /** Backdrop used behind contained (non-photographic) imagery. */
-export type Tone = 'ink' | 'paper' | 'surface' | 'accent';
+export type Tone = 'ink' | 'paper' | 'surface' | 'accent' | 'charcoal';
 
 export interface CoverImage extends ProjectImage {
   /** 'cover' crops to fill; 'contain' floats the artwork on the tone backdrop. */
@@ -34,6 +34,8 @@ export interface ProjectTree {
   caption?: string;
   /** Nodes with children become buttons that open the level below. Off by default. */
   interactive?: boolean;
+  /** With `interactive`, start with the first level (under the root) already open. */
+  openFirstLevel?: boolean;
 }
 
 export type Block =

@@ -68,7 +68,7 @@ export function TreeDiagram({ tree }: { tree: ProjectTree }) {
       </figure>
     );
   }
-  const [openSet, setOpenSet] = useState<Set<string>>(new Set());
+  const [openSet, setOpenSet] = useState<Set<string>>(() => new Set(tree.openFirstLevel ? (tree.root.children ?? []).map((k) => k.label) : []));
   const toggle = (label: string) => setOpenSet((prev) => { const next = new Set(prev); if (next.has(label)) next.delete(label); else next.add(label); return next; });
   const kids = tree.root.children ?? [];
   return (

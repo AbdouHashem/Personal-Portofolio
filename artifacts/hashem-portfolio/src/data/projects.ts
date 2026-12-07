@@ -2,7 +2,6 @@ import type { Project } from './project-types';
 import insutechHero from '@/assets/insutech/cover-laptop.webp';
 import insutechTemplates from '@/assets/insutech/page-templates.webp';
 import insutechRepository from '@/assets/insutech/content-repository.webp';
-import insutechMegaMenu from '@/assets/insutech/mega-menu.webp';
 import insutechCurrentWebsite from '@/assets/insutech/current-website.webp';
 import uiNavigation from '@/assets/insutech/ui-navigation.webp';
 import uiProducts from '@/assets/insutech/ui-products.webp';
@@ -240,6 +239,7 @@ export const projects: Project[] = [
             type: 'tree',
             label: 'New product hierarchy with optional category levels',
             interactive: true,
+            openFirstLevel: true,
             root: {
               label: 'Insutech',
               children: [
@@ -265,17 +265,7 @@ export const projects: Project[] = [
             },
             caption: 'Select a business line to open its product lines, then a product line to see its products. Waterproofing is the only branch that needs category and subcategory levels.',
           },
-          {
-            type: 'table',
-            caption: 'Worked examples: three routes from business line to products',
-            columns: ['Business line', 'Product line', 'Category (optional)', 'Subcategory (optional)', 'Products'],
-            rows: [
-              ['Construction Materials', 'Waterproofing', 'Bitumen membranes', 'Modified bitumen', 'APP Bitumen Membrane · SBS Bitumen Membranes'],
-              ['Construction Materials', 'Thermal Insulation', 'Not needed', 'Not needed', 'Expanded Polystyrene EPS · Extruded Polystyrene XPS'],
-              ['Foam Packaging', 'EPS Packaging', 'Not needed', 'Not needed', 'EPS Packaging Sheets · EPS Packaging Chips · EPS Seeding Trays'],
-            ],
-          },
-          { type: 'fullBleed', tone: 'paper', image: { src: insutechMegaMenu, alt: 'Insutech products mega menu organised by business line, product line and category', caption: 'The products mega menu' } },
+          { type: 'fullBleed', tone: 'charcoal', image: { src: uiNavigation, width: 1600, height: 1000, alt: 'The new Insutech products mega menu on a laptop: business lines open into product lines and their products', caption: 'The new products mega menu' } },
         ],
       },
       {

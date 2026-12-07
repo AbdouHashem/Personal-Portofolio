@@ -439,6 +439,7 @@ a.social-circle:hover { transform: translateY(-2px); }
 .tone-ink { background: var(--ink); }
 .tone-paper { background: var(--paper); }
 .tone-surface { background: var(--surface); }
+.tone-charcoal { background: #272B2E; } /* matches the laptop mockup backdrop */
 .tone-accent { background: var(--accent-surface); }
 
 /* Project cards */
