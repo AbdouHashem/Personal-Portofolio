@@ -522,7 +522,7 @@ a.social-circle:hover { transform: translateY(-2px); }
 .callout { border-radius: var(--radius); border: 1px solid var(--line); background: var(--card-c); color: var(--text); padding: clamp(1.5rem, 4vw, 2.75rem); }
 .persona-card { display: grid; grid-template-rows: subgrid; grid-row: span 3; row-gap: 0; min-width: 0; padding: clamp(1.25rem, 3vw, 2rem); border-radius: var(--radius); border: 1px solid var(--line); background: var(--card-c); }
 @media (max-width: 767px) { .persona-card { display: flex; flex-direction: column; } }
-.persona-avatar { inline-size: 5rem; block-size: 5rem; flex: none; border-radius: 9999px; object-fit: cover; }
+.persona-avatar { inline-size: 3.4rem; block-size: 3.4rem; flex: none; border-radius: 9999px; object-fit: cover; }
 .persona-quote { margin-block: 1rem 1.25rem; color: var(--text); font-style: italic; }
 .callout-note { padding: 1rem 1.25rem; }
 .path-step {

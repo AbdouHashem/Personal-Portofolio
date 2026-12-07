@@ -101,7 +101,7 @@ export function BlockView({ block, open }: { block: Block; open: OpenImage }) {
               <div className="flex items-center gap-4">
                 <img src={p.image.src} alt={p.image.alt} width={p.image.width ?? 360} height={p.image.height ?? 360} loading="lazy" decoding="async" className="persona-avatar" />
                 <div className="min-w-0">
-                  <h4 className="display fs-title font-bold">{p.name}</h4>
+                  <h4 className="display fs-title cs-card-title">{p.name}</h4>
                   <p className="text-[var(--muted-c)]">{p.role}</p>
                 </div>
               </div>
