@@ -151,12 +151,13 @@ export const projects: Project[] = [
           {
             type: 'cards',
             ordered: true,
+            columns: 2,
             items: [
               { title: 'Prove scale early', text: 'Lead with the founding year, export reach and capacity on every key page, so international buyers get their credibility check in seconds.' },
               { title: 'One clear action per persona', text: 'Give each persona a short path to the action they came for: download, enquire, or become a distributor.' },
               { title: 'Specs within reach', text: 'Keep spec sheets and technical documents one step away from any product.' },
               { title: 'Design for two contexts', text: 'Support mobile for local users and desktop for international buyers.' },
-              { title: 'Foam Packaging on its own path', text: 'Give it its own entry point and its own RFQ form, so packaging buyers never have to wade through construction products.' },
+              { title: 'A path for Foam Packaging', text: 'Give it its own entry point and its own RFQ form, so packaging buyers never have to wade through construction products.' },
             ],
           },
         ],
