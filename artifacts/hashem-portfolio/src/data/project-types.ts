@@ -32,6 +32,8 @@ export interface ProjectTree {
   label: string;
   root: ProjectTreeNode;
   caption?: string;
+  /** Nodes with children become buttons that open the level below. Off by default. */
+  interactive?: boolean;
 }
 
 export type Block =

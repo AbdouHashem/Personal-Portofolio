@@ -237,42 +237,31 @@ export const projects: Project[] = [
           {
             type: 'tree',
             label: 'New product hierarchy with optional category levels',
+            interactive: true,
             root: {
               label: 'Insutech',
               children: [
-                {
-                  label: 'Construction Materials',
-                  children: [
-                    {
-                      label: 'Waterproofing',
-                      children: [{
-                        label: 'Bitumen membranes · Category',
-                        children: [{
-                          label: 'Modified bitumen · Subcategory',
-                          children: [{ label: 'APP Bitumen Membrane' }, { label: 'SBS Bitumen Membranes' }],
-                        }],
-                      }],
-                    },
-                    {
-                      label: 'Thermal Insulation',
-                      children: [{ label: 'Expanded Polystyrene EPS' }, { label: 'Extruded Polystyrene XPS' }],
-                    },
-                  ],
-                },
-                {
-                  label: 'Foam Packaging',
-                  children: [{
-                    label: 'EPS Packaging',
-                    children: [
-                      { label: 'EPS Packaging Sheets' },
-                      { label: 'EPS Packaging Chips' },
-                      { label: 'EPS Seeding Trays' },
-                    ],
-                  }],
-                },
+                { label: 'Building Materials', children: [
+                  { label: 'Thermal Insulation', children: [{ label: 'Eco Foam' }, { label: 'Insu Foam' }, { label: 'Iso Foam' }, { label: 'Blue Foam' }, { label: 'EPS 14 kg/m³' }] },
+                  { label: 'Waterproofing', children: [{ label: 'Bitumen membranes · Category', children: [{ label: 'Modified bitumen · Subcategory', children: [{ label: 'APP Bitumen Membrane', children: [{ label: 'Lux' }, { label: 'Bitumax' }, { label: 'InsuSol' }] }, { label: 'SBS Bitumen Membranes', children: [{ label: 'InsuGrand [ADD: confirm APP or SBS]' }, { label: 'BAT for basements [ADD: confirm APP or SBS]' }] }] }] }] },
+                  { label: 'Cladeco', children: [{ label: 'Cladeco Facades' }, { label: 'Cladeco Elements' }] },
+                  { label: 'Backer Boards', children: [{ label: 'Insutile® Build Board' }, { label: 'Ultraboard (Superboard)' }, { label: 'Soundboard' }, { label: 'Slopeboard' }, { label: 'Bathtub Board' }] },
+                  { label: 'EPS Blocks', children: [{ label: 'InsuBlock (14 kg/m³)' }, { label: 'InsuBlock (17 kg/m³)' }, { label: 'InsuBlock (20 kg/m³)' }, { label: 'InsuBlock (25 kg/m³)' }, { label: 'Hourdi Block' }] },
+                  { label: 'Interior Finishing', children: [{ label: 'Solid Surface Materials' }, { label: 'Compact HPL' }] },
+                ] },
+                { label: 'Foam Packaging', children: [
+                  { label: 'Home Appliances', children: [{ label: 'Home Appliance Packaging' }, { label: 'Interior Insulation for Home Appliances' }, { label: 'Electronics Packaging' }] },
+                  { label: 'Medical/Health', children: [{ label: 'Pharmaceutical Packaging' }, { label: 'Medical Equipment Packaging' }, { label: 'Medical Coolers and Ice Boxes' }] },
+                  { label: 'F and B Solutions', children: [{ label: 'Ice Cream' }, { label: 'Fish Boxes' }, { label: 'Cold Chain Shipping Boxes' }] },
+                  { label: 'Agriculture', children: [{ label: 'Seedling Trays' }, { label: 'Fruit/Vegetable Packaging' }, { label: 'Beads for Soil Lightening' }, { label: 'EPS Floatation Devices (Aquaculture & Irrigation)' }] },
+                  { label: 'Automotive', children: [{ label: 'EPS Automotive Molds' }, { label: 'EPP Automotive Molds' }, { label: 'EPS Sheets for Automotive Components' }] },
+                  { label: 'Furniture', children: [{ label: 'Beads for Furniture Filling' }, { label: 'Packaging for Lighting Systems' }, { label: 'Silverware/Glassware packaging' }, { label: 'Fragile Packaging' }, { label: 'Toilet Box' }] },
+                  { label: 'Manufacturing', children: [{ label: 'Cold Storage Equipment' }, { label: 'Insulated Metal Panels' }, { label: 'Sectional Garage Doors' }] },
+                  { label: 'Custom Packaging', children: [{ label: 'Custom EPS Packaging for All Needs' }] },
+                ] },
               ],
             },
-            caption: 'Waterproofing uses all five levels. Thermal Insulation and EPS Packaging lead directly to products.',
+            caption: 'Select a business line to open its product lines, then a product line to see its products. Waterproofing is the only branch that needs category and subcategory levels.',
           },
           {
             type: 'table',
