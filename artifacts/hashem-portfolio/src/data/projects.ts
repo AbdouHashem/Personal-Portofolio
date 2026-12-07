@@ -120,10 +120,12 @@ export const projects: Project[] = [
         id: 'problem',
         label: 'Problem',
         question: 'An outdated site that made a large catalogue hard to explore',
+        compact: true,
         intro: '92 products, 60 solutions and 40 projects competed for attention, while four different audiences had to use the same navigation.',
         blocks: [
           {
             type: 'cards',
+            plain: true,
             ordered: true,
             columns: 2,
             items: [
