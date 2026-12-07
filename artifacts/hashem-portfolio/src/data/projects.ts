@@ -113,6 +113,7 @@ export const projects: Project[] = [
             type: 'tree',
             label: 'Old Insutech site map',
             interactive: true,
+            openFirstLevel: true,
             root: {
               label: 'Old website',
               children: [
