@@ -328,7 +328,7 @@ export const projects: Project[] = [
                 ],
                 image: {
                   src: insutechTemplates,
-                  alt: 'Blueprint showing reusable page sections assembled into templates under the Insutech, Construction Materials and Foam Packaging hierarchy',
+                  alt: 'Reusable page sections such as hero, feature cards, specification table, gallery and video, assembled into one page template',
                   caption: 'Reusable sections assembled into page templates',
                 },
               },
