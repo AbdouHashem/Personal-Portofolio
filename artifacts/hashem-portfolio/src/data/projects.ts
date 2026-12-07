@@ -99,10 +99,12 @@ export const projects: Project[] = [
         id: 'role',
         label: 'My role',
         question: 'What I did on the project',
+        compact: true,
         intro: 'I was the UX designer on a Webkeyz team that also had a UI designer and a project manager. The client reviewed each demo, and I applied their feedback.',
         blocks: [
           {
             type: 'cards',
+            plain: true,
             ordered: true,
             columns: 2,
             items: [

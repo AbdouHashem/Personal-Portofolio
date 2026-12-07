@@ -127,6 +127,18 @@ export function BlockView({ block, open }: { block: Block; open: OpenImage }) {
       );
     case 'cards': {
       const Tag = block.ordered ? 'ol' : 'ul';
+      if (block.plain) {
+        return (
+          <Tag className={'grid min-w-0 gap-x-10 gap-y-6 ' + (block.columns === 2 ? 'md:grid-cols-2' : '')}>
+            {block.items.map((item) => (
+              <li key={item.title} className="min-w-0 border-t border-[var(--line)] pt-4">
+                <h3 className="font-semibold"><AddText text={item.title} /></h3>
+                <p className="mt-1 text-[var(--muted-c)]"><AddText text={item.text} /></p>
+              </li>
+            ))}
+          </Tag>
+        );
+      }
       return (
         <Tag className={'grid min-w-0 gap-5 ' + (block.columns === 2 ? 'md:grid-cols-2' : '')}>
           {block.items.map((item, i) => (

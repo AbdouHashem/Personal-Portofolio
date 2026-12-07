@@ -130,9 +130,9 @@ function CaseStudy({ project }: { project: Project }) {
                   {!project.caseStudy?.hideSectionLines && <span className="h-px w-8 bg-[var(--accent-c)]" aria-hidden />}
                   <span>{s.label}</span>
                 </p>
-                <h2 id={s.id + '-q'} className="display fs-subsection mt-4"><AddText text={s.question} /></h2>
-                <p className="mt-5 max-w-[58ch] text-lg text-[var(--soft)]"><AddText text={s.intro} /></p>
-                <div className="mt-10 grid gap-10">
+                <h2 id={s.id + '-q'} className={'display mt-4 ' + (s.compact ? 'fs-block' : 'fs-subsection')}><AddText text={s.question} /></h2>
+                <p className={'max-w-[58ch] text-[var(--soft)] ' + (s.compact ? 'mt-3' : 'mt-5 text-lg')}><AddText text={s.intro} /></p>
+                <div className={'grid ' + (s.compact ? 'mt-6 gap-6' : 'mt-10 gap-10')}>
                   {s.blocks.map((b, j) => <BlockView key={j} block={b} open={open} />)}
                 </div>
               </section>
