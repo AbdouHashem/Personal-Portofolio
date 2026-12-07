@@ -14,7 +14,7 @@ import logoMapei from '@/assets/insutech/competitors/mapei.webp';
 import logoAfico from '@/assets/insutech/competitors/afico.webp';
 import logoRockal from '@/assets/insutech/competitors/rockal.webp';
 import logoChemaFoam from '@/assets/insutech/competitors/chema-foam.webp';
-import raseedCover from '@/assets/raseed/cover-phone.webp';
+import raseedCover from '@/assets/raseed/cover-phones.webp';
 import raseedSurvey1 from '@/assets/raseed/survey-1.webp';
 import raseedSurvey2 from '@/assets/raseed/survey-2.webp';
 import raseedLogin from '@/assets/raseed/ui-login.webp';
@@ -320,7 +320,7 @@ export const projects: Project[] = [
     summary: 'Redesigning a mobile attendance app for a Saudi software company, guided by user feedback.',
     description: 'How I made a staff attendance app clearer, faster and easier to trust',
     categories: ['Mobile app', 'UX research', 'HR tech'],
-    cover: { src: raseedCover, alt: 'Raseed attendance app home screen on a phone', fit: 'cover', tone: 'accent' },
+    cover: { src: raseedCover, alt: 'Raseed app screens: home, attendance log and new request', fit: 'cover', tone: 'charcoal' },
     meta: {
       company: 'World of System & Software',
       role: 'UX/UI Designer [ADD: confirm role]',
