@@ -39,7 +39,7 @@ export const projects: Project[] = [
     caseStudy: {
       kicker: '',
       title: 'How I made a 92-product catalogue easy to navigate',
-      subtitle: "I rebuilt Insutech’s information architecture around business lines, products and solutions, working with stakeholders and the client’s team.",
+      subtitle: 'As the UX designer on the Webkeyz team, I researched the problem and rebuilt Insutech’s information architecture around its business lines, then handed the work to the UI designer.',
       hideCover: true,
       hideTools: true,
       hideSectionLines: true,
@@ -66,6 +66,7 @@ export const projects: Project[] = [
       company: 'Webkeyz',
       role: 'UX Designer',
       timeline: '2026',
+      team: 'UX designer (me), UI designer, project manager',
       domain: 'Manufacturing',
       tools: ['Google Sheets', 'Figma'],
     },
@@ -91,6 +92,25 @@ export const projects: Project[] = [
             items: [
               { title: 'Construction Materials', text: 'Thermal insulation, waterproofing, Cladeco, Backer Boards and EPS Blocks.' },
               { title: 'Foam Packaging', text: 'Boxes and packaging.' },
+            ],
+          },
+        ],
+      },
+      {
+        id: 'role',
+        label: 'My role',
+        question: 'What I did on the project',
+        intro: 'I was the UX designer on a Webkeyz team that also had a UI designer and a project manager. The client reviewed each demo, and I applied their feedback.',
+        blocks: [
+          {
+            type: 'cards',
+            ordered: true,
+            columns: 2,
+            items: [
+              { title: 'Research', text: 'I prepared the stakeholder interview questions, met the stakeholders, and defined the problems. I also studied the competitors.' },
+              { title: 'Concept and IA', text: 'I built the first concept and wireframes, then rebuilt the information architecture around the business lines.' },
+              { title: 'Client feedback', text: 'I shared the work with the client through demos, gathered their feedback and applied it.' },
+              { title: 'Handoff', text: 'I delivered the work to the UI designer, followed up with the project manager, and presented the demos.' },
             ],
           },
         ],
