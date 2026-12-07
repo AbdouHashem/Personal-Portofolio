@@ -119,7 +119,7 @@ export const projects: Project[] = [
           {
             type: 'callout',
             label: 'Source',
-            text: 'Findings come from stakeholder interviews, not end users, so the personas still need validating with real buyers.',
+            text: 'Findings and personas come from stakeholder interviews: the client described who their buyers are. They have not yet been tested with end users.',
           },
           {
             type: 'cards',
@@ -132,7 +132,7 @@ export const projects: Project[] = [
               { title: 'Success means enquiries and specs', text: 'Stakeholders defined success as more qualified leads, easy access to technical documents, higher use of calls to action, and every lead flowing into Zoho CRM.' },
             ],
           },
-          { type: 'heading', text: 'Five personas, five different jobs' },
+          { type: 'heading', text: 'Five personas defined with the client' },
           {
             type: 'cards',
             ordered: true,
