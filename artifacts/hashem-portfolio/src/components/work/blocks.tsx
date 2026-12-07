@@ -148,7 +148,7 @@ export function BlockView({ block, open }: { block: Block; open: OpenImage }) {
               <div className="flex gap-5">
                 {block.ordered && <span className="pt-1 text-sm font-semibold tabular-nums text-[var(--accent-c)]" aria-hidden>{String(i + 1).padStart(2, '0')}</span>}
                 <div className="min-w-0">
-                  <h3 className="display fs-title"><AddText text={item.title} /></h3>
+                  <h3 className="display fs-title cs-card-title"><AddText text={item.title} /></h3>
                   <p className="mt-3 max-w-[62ch] leading-relaxed text-[var(--soft)]"><AddText text={item.text} /></p>
                   {item.stats && (
                     <dl className="mt-5 grid grid-cols-2 gap-4 border-t border-[var(--line)] pt-4">

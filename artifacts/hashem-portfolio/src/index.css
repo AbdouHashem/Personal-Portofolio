@@ -286,6 +286,7 @@
 .fs-subsection { font-size: clamp(2rem, 4.4vw, 3rem); }
 .fs-block { font-size: clamp(1.5rem, 2.6vw, 2rem); }
 .fs-title { font-size: clamp(1.25rem, 2.2vw, 1.75rem); }
+.cs-card-title { font-weight: 600; letter-spacing: -0.01em; }
 .kicker { font-size: var(--fs-caption); text-transform: uppercase; letter-spacing: .12em; color: var(--accent-c); font-weight: 600; }
 /* Temporarily hide section eyebrows; retain their content and original spacing for restoration. */
 .section-eyebrow { display: none; }
