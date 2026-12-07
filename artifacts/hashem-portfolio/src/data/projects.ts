@@ -108,7 +108,7 @@ export const projects: Project[] = [
             columns: 2,
             items: [
               { title: 'Research', text: 'I prepared the stakeholder interview questions, met the stakeholders, and defined the problems. I also studied the competitors.' },
-              { title: 'Concept and IA', text: 'I built the first concept and wireframes, then rebuilt the information architecture around the business lines.' },
+              { title: 'Concept and IA', text: 'I built the first concept and wireframes, then rebuilt the information architecture around the business lines. I also proposed the shared content sheet and the reusable page blocks.' },
               { title: 'Client feedback', text: 'I shared the work with the client through demos, gathered their feedback and applied it.' },
               { title: 'Handoff', text: 'I delivered the work to the UI designer, followed up with the project manager, and presented the demos.' },
             ],
@@ -284,7 +284,7 @@ export const projects: Project[] = [
             items: [
               {
                 title: 'Content repository',
-                text: 'One shared Google Sheet mapped the sitemap and content. The client reviewed and tracked progress in it.',
+                text: 'I proposed one shared Google Sheet with the client to document every product on the website and the whole information architecture. The client reviewed and tracked progress in it.',
                 image: {
                   src: insutechRepository,
                   alt: 'Google Sheet content repository listing business line, product line, category, subcategory, product and the status of each page’s content',
@@ -305,7 +305,7 @@ export const projects: Project[] = [
               },
               {
                 title: 'Page template building blocks',
-                text: '40 page sections that templates share, so one system fits 12 categories.',
+                text: 'I proposed building the product page template from reusable blocks, then assembling templates from them: 40 page sections that templates share, so one system fits 12 categories.',
                 stats: [
                   { value: '40', label: 'Reusable page sections' },
                   { value: '12', label: 'Categories they fit' },
