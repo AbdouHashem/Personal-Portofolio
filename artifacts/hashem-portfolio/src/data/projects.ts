@@ -254,7 +254,7 @@ export const projects: Project[] = [
       },
       {
         id: 'process',
-        label: 'Building the system',
+        label: 'The build',
         question: 'From findings to a working system',
         intro: 'The research set the direction. I then built the system in three steps, and the client reviewed each one. Their feedback was very positive.',
         blocks: [
@@ -302,7 +302,7 @@ export const projects: Project[] = [
       },
       {
         id: 'solution',
-        label: 'The solution explained',
+        label: 'The solution',
         question: 'One tree, with only the levels each product needs',
         intro: 'Every product follows a clear path from its business line. Category and subcategory appear only when a product line needs them.',
         blocks: [
