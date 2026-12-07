@@ -75,3 +75,31 @@ After the first publish, set `siteOrigin` in `src/data/seo.ts` to the verified p
 and rebuild. This enables canonical URLs and absolute sitemap entries without inventing a domain.
 Before then, `sitemap.xml` intentionally has no URL entries and the build warns about the missing origin.
 Never use the temporary development URL as the canonical origin.
+
+## Choosing a style: large cards or the light list
+
+Keep every case study consistent with Insutech. Decide per section, not per item.
+
+**Large cards (`cards`)** for what the reader must remember: findings, decisions, execution
+steps, the impact, and the definition of a core thing (for example the business lines). Use them
+when an item has an image, number or tree, or when each item is a title plus one or two sentences
+(2 to 5 items). Short text does not make an item unimportant.
+
+**Light list (`cards` with `plain: true`)** for sections that only support the story: the author's
+role, the problem summary, or commentary under a table. Pair it with `compact: true` on the
+section (smaller heading, tighter spacing). Use both together, never one alone.
+
+Rule of thumb: if removing the item would break the story, use a large card; if the reader
+would carry on without it, use the light list. When unsure, start with a large card.
+Do not mix the two styles inside one section unless one group is clearly secondary
+(for example takeaways under an evidence table).
+
+Related options: `callout` with `compact: true` for source and caveat notes (body-size text).
+`personas` block for compact persona cards (portrait, role, quote, wants, frustrations).
+
+## Section order and naming
+
+Context, My role, Problem, Research findings, Audit, Execution, Solution, Impact.
+Section labels have no leading "The". Say what the author did in "My role", and credit proposed
+ideas where they appear. Explain each piece of research once, in Research findings; the
+Execution section starts from those findings.
