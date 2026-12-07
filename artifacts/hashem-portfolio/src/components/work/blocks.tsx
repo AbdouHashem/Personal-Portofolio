@@ -95,16 +95,20 @@ export function BlockView({ block, open }: { block: Block; open: OpenImage }) {
       );
     case 'personas':
       return (
-        <ul className="grid min-w-0 gap-5 sm:grid-cols-2 lg:grid-cols-4">
+        <ul className="grid min-w-0 gap-5 md:grid-cols-2">
           {block.items.map((p) => (
             <li key={p.name} className="persona-card">
-              <img src={p.image.src} alt={p.image.alt} width={p.image.width ?? 360} height={p.image.height ?? 360} loading="lazy" decoding="async" className="persona-avatar" />
-              <h4 className="display fs-title font-bold">{p.name}</h4>
-              <p className="text-[var(--muted-c)]">{p.role}</p>
+              <div className="flex items-center gap-4">
+                <img src={p.image.src} alt={p.image.alt} width={p.image.width ?? 360} height={p.image.height ?? 360} loading="lazy" decoding="async" className="persona-avatar" />
+                <div className="min-w-0">
+                  <h4 className="display fs-title font-bold">{p.name}</h4>
+                  <p className="text-[var(--muted-c)]">{p.role}</p>
+                </div>
+              </div>
               <p className="persona-quote">“{p.quote}”</p>
-              <dl className="mt-auto grid gap-3">
-                <div><dt className="kicker">Wants</dt><dd>{p.wants}</dd></div>
-                <div><dt className="kicker">Frustrated by</dt><dd>{p.frustration}</dd></div>
+              <dl className="mt-auto grid gap-5 border-t border-[var(--line)] pt-5 sm:grid-cols-2">
+                <div><dt className="kicker">Wants</dt><dd className="mt-1">{p.wants}</dd></div>
+                <div><dt className="kicker">Frustrated by</dt><dd className="mt-1">{p.frustration}</dd></div>
               </dl>
             </li>
           ))}
