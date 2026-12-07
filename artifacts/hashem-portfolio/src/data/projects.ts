@@ -113,6 +113,7 @@ export const projects: Project[] = [
           {
             type: 'tree',
             label: 'Old Insutech site map',
+            interactive: true,
             root: {
               label: 'Old website',
               children: [
@@ -132,9 +133,10 @@ export const projects: Project[] = [
                     { label: 'Thermal Insulation' },
                   ],
                 },
+                { label: 'Projects' },
               ],
             },
-            caption: 'The previous structure: three groups under Products, with a separate Applications branch.',
+            caption: 'The previous structure: three groups under Products, a separate Applications branch and a Projects page.',
           },
           {
             type: 'image',

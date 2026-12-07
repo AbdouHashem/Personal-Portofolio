@@ -74,7 +74,7 @@ export function TreeDiagram({ tree }: { tree: ProjectTree }) {
   return (
     <figure aria-label={tree.label} className="min-w-0">
       <p className="tree-node tree-root"><AddText text={tree.root.label} /></p>
-      <ul className="mt-5 grid items-start gap-5 md:grid-cols-2">
+      <ul className={'mt-5 grid items-start gap-5 md:grid-cols-2' + (kids.length === 3 ? ' lg:grid-cols-3' : '')}>
         {kids.map((k) => <Branch key={k.label} node={k} depth={1} open={openSet.has(k.label)} onToggle={() => toggle(k.label)} />)}
       </ul>
       {tree.caption && <figcaption className="mt-4 text-center text-sm text-[var(--muted-c)]"><AddText text={tree.caption} /></figcaption>}
