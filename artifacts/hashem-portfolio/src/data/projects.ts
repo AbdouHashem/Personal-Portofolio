@@ -120,7 +120,7 @@ export const projects: Project[] = [
             type: 'callout',
             compact: true,
             label: 'Source',
-            text: 'Findings and personas come from stakeholder interviews. The client described their buyers; end users have not tested them yet.',
+            text: 'Based on stakeholder interviews with the Insutech team, who shared their goals, audiences and buyer profiles.',
           },
           {
             type: 'cards',
