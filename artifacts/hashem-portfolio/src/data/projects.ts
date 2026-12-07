@@ -246,7 +246,15 @@ export const projects: Project[] = [
               children: [
                 { label: 'Building Materials', children: [
                   { label: 'Thermal Insulation', children: [{ label: 'Eco Foam' }, { label: 'Insu Foam' }, { label: 'Iso Foam' }, { label: 'Blue Foam' }, { label: 'EPS 14 kg/m³' }] },
-                  { label: 'Waterproofing', children: [{ label: 'Bitumen membranes · Category', children: [{ label: 'Modified bitumen · Subcategory', children: [{ label: 'APP Bitumen Membrane', children: [{ label: 'Lux' }, { label: 'Bitumax' }, { label: 'InsuSol' }] }, { label: 'SBS Bitumen Membranes', children: [{ label: 'InsuGrand [ADD: confirm APP or SBS]' }, { label: 'BAT for basements [ADD: confirm APP or SBS]' }] }] }] }] },
+                  { label: 'Waterproofing', children: [
+  { label: 'Bitumen membranes · Category', children: [
+    { label: 'APP · Subcategory', children: [{ label: 'Lux' }, { label: 'Bitumax' }, { label: 'InsuSol' }, { label: 'InsuGrand' }, { label: 'InsuFort' }, { label: 'InsuExtra' }, { label: 'InsuUltra' }, { label: 'InsuLight' }] },
+    { label: 'SBS · Subcategory', children: [{ label: 'InsuMeric' }, { label: 'InsuStretch' }, { label: 'InsuBend' }, { label: 'InsuPoly' }, { label: 'InsuPro' }, { label: 'InsuPrene' }, { label: 'InsuPrene H' }] },
+    { label: 'Self Adhesive (SBS) · Subcategory', children: [{ label: 'Insustick' }, { label: 'Insustick Plus' }, { label: 'Insustick Pro' }] },
+    { label: 'Anti Root · Subcategory', children: [{ label: 'Anti Root APP' }, { label: 'Anti Root SBS' }] },
+  ] },
+  { label: 'BAT for basements [ADD: which category?]' },
+] },
                   { label: 'Cladeco', children: [{ label: 'Cladeco Facades' }, { label: 'Cladeco Elements' }] },
                   { label: 'Backer Boards', children: [{ label: 'Insutile® Build Board' }, { label: 'Ultraboard (Superboard)' }, { label: 'Soundboard' }, { label: 'Slopeboard' }, { label: 'Bathtub Board' }] },
                   { label: 'EPS Blocks', children: [{ label: 'InsuBlock (14 kg/m³)' }, { label: 'InsuBlock (17 kg/m³)' }, { label: 'InsuBlock (20 kg/m³)' }, { label: 'InsuBlock (25 kg/m³)' }, { label: 'Hourdi Block' }] },
