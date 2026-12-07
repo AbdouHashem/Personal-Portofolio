@@ -8,6 +8,10 @@ import uiProducts from '@/assets/insutech/ui-products.webp';
 import uiProductPage from '@/assets/insutech/ui-product-page.webp';
 import uiDownloads from '@/assets/insutech/ui-downloads.webp';
 import uiProjects from '@/assets/insutech/ui-projects.webp';
+import personaDan from '@/assets/insutech/persona-dan.webp';
+import personaNour from '@/assets/insutech/persona-nour.webp';
+import personaOmar from '@/assets/insutech/persona-omar.webp';
+import personaKarim from '@/assets/insutech/persona-karim.webp';
 import logoIsomat from '@/assets/insutech/competitors/isomat.webp';
 import logoTechnobit from '@/assets/insutech/competitors/technobit.webp';
 import logoMapei from '@/assets/insutech/competitors/mapei.webp';
@@ -95,7 +99,7 @@ export const projects: Project[] = [
         id: 'problem',
         label: 'The problem',
         question: 'An outdated site that made a large catalogue hard to explore',
-        intro: '92 products, 60 solutions and 40 projects competed for attention, while five different audiences had to use the same navigation.',
+        intro: '92 products, 60 solutions and 40 projects competed for attention, while four different audiences had to use the same navigation.',
         blocks: [
           {
             type: 'cards',
@@ -104,7 +108,7 @@ export const projects: Project[] = [
             items: [
               { title: 'Outdated', text: 'The look and structure no longer matched the size of Insutech.' },
               { title: 'Too much to show', text: '92 products, 60 solutions and 40 projects competing on the same pages, across different business lines.' },
-              { title: 'Too many audiences', text: 'Five very different personas, from procurement officers to site engineers, all had to share one menu.' },
+              { title: 'Too many audiences', text: 'Four very different personas, from procurement officers to foam packaging buyers, all had to share one menu.' },
               { title: 'Hard to discover', text: 'Information architecture and navigation grouped things by product, so users had to learn the structure before they could find anything.' },
             ],
           },
@@ -133,19 +137,11 @@ export const projects: Project[] = [
               { title: 'Success means enquiries and specs', text: 'Stakeholders defined success as more qualified leads, easy access to technical documents, higher use of calls to action, and every lead flowing into Zoho CRM.' },
             ],
           },
-          { type: 'heading', text: 'Five personas defined with the client' },
-          {
-            type: 'cards',
-            ordered: true,
-            columns: 2,
-            items: [
-              { title: 'International procurement officer', text: 'Wants a fast credibility check, clear specs and an easy way to send an RFQ. Downloads spec sheets, submits a form, then schedules an export meeting, with WhatsApp as backup.' },
-              { title: 'Consultant or specifier engineer', text: 'Needs deep technical information to specify products with confidence: systems, compliance and datasheets. Finds the right solution, downloads documents and shares them with the project team.' },
-              { title: 'Site engineer or applicator', text: 'Wants quick, practical guidance for real site conditions: which product to use and how to apply it. Browses on mobile and uses WhatsApp for urgent questions.' },
-              { title: 'Distributor or partnership seeker', text: 'Looks for a clear partnership process and proof the brand will sell: range, capacity and export strength. Explores products, then follows a “become a distributor” path.' },
-              { title: 'OEM foam packaging buyer', text: 'Needs consistent quality at scale, strong QC, reliable lead times and proven custom moulds. Checks capabilities, verifies specs and submits a detailed packaging RFQ, often with attachments.' },
-            ],
-          },
+          { type: 'heading', text: 'Four personas defined with the client' },
+          { type: 'image', image: { src: personaDan, width: 1600, height: 900, alt: 'Persona sheet: Dan Morgan, international procurement officer', caption: 'Dan Morgan, international procurement officer' }, tone: 'paper' },
+          { type: 'image', image: { src: personaNour, width: 1600, height: 900, alt: 'Persona sheet: Eng. Nour Ali, consultant engineer', caption: 'Eng. Nour Ali, consultant engineer' }, tone: 'paper' },
+          { type: 'image', image: { src: personaOmar, width: 1600, height: 900, alt: 'Persona sheet: Omar Khatib, the partnership builder', caption: 'Omar Khatib, the partnership builder' }, tone: 'paper' },
+          { type: 'image', image: { src: personaKarim, width: 1600, height: 900, alt: 'Persona sheet: Karim El-Masry, the quality-driven optimizer', caption: 'Karim El-Masry, the quality-driven optimizer' }, tone: 'paper' },
           { type: 'heading', text: 'What we took from it' },
           {
             type: 'list',
@@ -153,7 +149,7 @@ export const projects: Project[] = [
               'Lead with proof of scale on every key page: founding year, export reach and capacity.',
               'Give each persona a short path to one action: download, enquire, or become a distributor.',
               'Keep spec sheets and technical documents one step away from any product.',
-              'Design mobile-first for site engineers, and desktop-first for international buyers.',
+              'Support both contexts: mobile for local users, desktop for international buyers.',
               'Give Foam Packaging its own entry point and its own RFQ form.',
             ],
           },
