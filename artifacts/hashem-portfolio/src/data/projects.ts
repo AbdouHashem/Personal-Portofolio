@@ -72,7 +72,7 @@ export const projects: Project[] = [
     sections: [
       {
         id: 'context',
-        label: 'The context',
+        label: 'Context',
         question: 'Insutech: a growing range, an outgrown website',
         intro: 'Insutech manufactures and exports insulation and construction materials and foam packaging. Its range grew into several business lines, each with its own audience.',
         blocks: [
@@ -97,7 +97,7 @@ export const projects: Project[] = [
       },
       {
         id: 'problem',
-        label: 'The problem',
+        label: 'Problem',
         question: 'An outdated site that made a large catalogue hard to explore',
         intro: '92 products, 60 solutions and 40 projects competed for attention, while four different audiences had to use the same navigation.',
         blocks: [
@@ -206,7 +206,7 @@ export const projects: Project[] = [
       },
       {
         id: 'old-ia',
-        label: 'The audit',
+        label: 'Audit',
         question: 'Products were mixed together and Foam Packaging was buried',
         intro: 'I audited the existing site’s content and structure. It grouped Construction Materials, Foam Packaging and Decorations beneath Products. Applications formed a separate branch, leaving visitors to work out which route matched their needs.',
         blocks: [
@@ -352,7 +352,7 @@ export const projects: Project[] = [
       },
       {
         id: 'impact',
-        label: 'The impact',
+        label: 'Impact',
         question: 'The structure went live',
         intro: 'It was carried into the live website. The client later changed the visual design and animations.',
         blocks: [
