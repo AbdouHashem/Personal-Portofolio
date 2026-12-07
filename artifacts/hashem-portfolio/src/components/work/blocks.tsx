@@ -133,7 +133,7 @@ export function BlockView({ block, open }: { block: Block; open: OpenImage }) {
             {block.items.map((item, i) => (
               <li key={item.title} className="min-w-0">
                 {block.ordered && <span className="kicker tabular-nums block mb-2">{String(i + 1).padStart(2, '0')}</span>}
-                <h3 className="font-semibold"><AddText text={item.title} /></h3>
+                <h3 className="font-medium"><AddText text={item.title} /></h3>
                 <p className="mt-2 text-[var(--muted-c)]"><AddText text={item.text} /></p>
               </li>
             ))}
