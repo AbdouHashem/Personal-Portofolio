@@ -136,6 +136,17 @@ export const projects: Project[] = [
               { title: 'Hard to discover', text: 'Information architecture and navigation grouped things by product, so users had to learn the structure before they could find anything.' },
             ],
           },
+          {
+            type: 'image',
+            tone: 'ink',
+            image: {
+              src: insutechCurrentWebsite,
+              width: 1511,
+              height: 881,
+              alt: 'Insutech website displayed on a laptop, with the Products menu open to Foam Packaging and highlighted in orange',
+              caption: 'The old navigation grouped everything by product.',
+            },
+          },
         ],
       },
       {
