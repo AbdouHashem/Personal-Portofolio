@@ -246,17 +246,9 @@ export const projects: Project[] = [
               children: [
                 { label: 'Building Materials', children: [
                   { label: 'Thermal Insulation', children: [{ label: 'Eco Foam' }, { label: 'Insu Foam' }, { label: 'Iso Foam' }, { label: 'Blue Foam' }, { label: 'EPS 14 kg/m³' }] },
-                  { label: 'Waterproofing', children: [
-  { label: 'Bitumen membranes · Category', children: [
-    { label: 'APP · Subcategory', children: [{ label: 'Lux' }, { label: 'Bitumax' }, { label: 'InsuSol' }, { label: 'InsuGrand' }, { label: 'InsuFort' }, { label: 'InsuExtra' }, { label: 'InsuUltra' }, { label: 'InsuLight' }] },
-    { label: 'SBS · Subcategory', children: [{ label: 'InsuMeric' }, { label: 'InsuStretch' }, { label: 'InsuBend' }, { label: 'InsuPoly' }, { label: 'InsuPro' }, { label: 'InsuPrene' }, { label: 'InsuPrene H' }] },
-    { label: 'Self Adhesive (SBS) · Subcategory', children: [{ label: 'Insustick' }, { label: 'Insustick Plus' }, { label: 'Insustick Pro' }] },
-    { label: 'Anti Root · Subcategory', children: [{ label: 'Anti Root APP' }, { label: 'Anti Root SBS' }] },
-  ] },
-  { label: 'BAT for basements [ADD: which category?]' },
-] },
-                  { label: 'Cladeco', children: [{ label: 'Cladeco Facades' }, { label: 'Cladeco Elements' }] },
-                  { label: 'Backer Boards', children: [{ label: 'Insutile® Build Board' }, { label: 'Ultraboard (Superboard)' }, { label: 'Soundboard' }, { label: 'Slopeboard' }, { label: 'Bathtub Board' }] },
+                  { label: 'Waterproofing', children: [{ label: 'Bitumen Membrane · Category', children: [{ label: 'APP · Subcategory', children: [{ label: 'Lux' }, { label: 'Bitumax' }, { label: 'InsuSol' }, { label: 'InsuGrand' }, { label: 'InsuFort' }, { label: 'InsuExtra' }, { label: 'InsuUltra' }, { label: 'InsuLight' }] }, { label: 'SBS · Subcategory', children: [{ label: 'InsuMeric' }, { label: 'InsuStretch' }, { label: 'InsuBend' }, { label: 'InsuPoly' }, { label: 'InsuPro' }, { label: 'InsuPrene' }, { label: 'InsuPrene H' }] }, { label: 'Self Adhesive (SBS) · Subcategory', children: [{ label: 'Insustick' }, { label: 'Insustick Plus' }, { label: 'Insustick Pro' }] }, { label: 'Anti Root · Subcategory', children: [{ label: 'Anti Root APP' }, { label: 'Anti Root SBS' }] }] }, { label: 'Bituminous Emulsion · Category', children: [{ label: 'Insuguard · Subcategory', children: [{ label: 'Insuguard Rubber Base' }, { label: 'Insuguard Water Base' }] }, { label: 'Insucoat · Subcategory', children: [{ label: 'Insucoat Rubber Base' }, { label: 'Insucoat Water Base' }] }, { label: 'Insuprime · Subcategory', children: [{ label: 'Insuprime Solvent Base' }] }, { label: 'Insuseal · Subcategory', children: [{ label: 'Insuseal' }] }] }, { label: 'Single Ply Membrane · Category', children: [{ label: 'PVC · Subcategory', children: [{ label: 'BAT for basements (1.5 mm – 3.2 mm)' }, { label: 'SE for ponds and lakes (1.5 / 1.8 / 2 mm)' }] }, { label: 'TPO/FPO · Subcategory', children: [{ label: 'TPO/FPO roofing (1.5 mm – 3.2 mm)' }] }] }, { label: 'Bitumen Protection Boards · Category', children: [{ label: 'Insuboard Protection Board' }, { label: 'Insuboard Double Protection Board' }] }] },
+{ label: 'Cladeco', children: [{ label: 'Facade Cladding · Category', children: [{ label: 'Cladeco Facades' }] }, { label: 'Decorative Elements · Category', children: [{ label: 'Cladeco Elements' }] }] },
+{ label: 'Backer Boards', children: [{ label: 'Insutile® Build Board' }, { label: 'Ultraboard (Superboard)' }, { label: 'Soundboard' }, { label: 'Slopeboard' }, { label: 'Bathtub Board' }] },
                   { label: 'EPS Blocks', children: [{ label: 'InsuBlock (14 kg/m³)' }, { label: 'InsuBlock (17 kg/m³)' }, { label: 'InsuBlock (20 kg/m³)' }, { label: 'InsuBlock (25 kg/m³)' }, { label: 'Hourdi Block' }] },
                   { label: 'Interior Finishing', children: [{ label: 'Solid Surface Materials' }, { label: 'Compact HPL' }] },
                 ] },
@@ -272,7 +264,7 @@ export const projects: Project[] = [
                 ] },
               ],
             },
-            caption: 'Select a business line to open its product lines, then a product line to see its products. Waterproofing is the only branch that needs category and subcategory levels.',
+            caption: 'Select a business line to open its product lines, then a product line to see its products. Waterproofing goes down to category and subcategory, Cladeco needs only a category, and most product lines lead straight to products.',
           },
           { type: 'fullBleed', tone: 'charcoal', image: { src: uiNavigation, width: 1600, height: 1000, alt: 'The new Insutech products mega menu on a laptop: business lines open into product lines and their products', caption: 'The new products mega menu' } },
         ],
