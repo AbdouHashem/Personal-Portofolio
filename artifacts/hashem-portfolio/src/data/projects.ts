@@ -111,6 +111,54 @@ export const projects: Project[] = [
         ],
       },
       {
+        id: 'research',
+        label: 'Research findings',
+        question: 'What the stakeholder interviews told us',
+        intro: 'I ran structured interviews with Insutech’s stakeholders on positioning, goals, audiences and brand. Four findings shaped every decision after.',
+        blocks: [
+          {
+            type: 'callout',
+            label: 'Source',
+            text: 'Findings come from stakeholder interviews, not end users, so the personas still need validating with real buyers.',
+          },
+          {
+            type: 'cards',
+            ordered: true,
+            columns: 2,
+            items: [
+              { title: 'The site undersold the company', text: 'Insutech was founded in 1987 and exports to 108 countries, yet the old site made it look smaller than it is. Stakeholders said this lowers trust, especially for new international clients.' },
+              { title: 'The website was not the lead channel', text: 'Most leads came through phone, WhatsApp and social media. The site played a minor role, so the goal became making it the main place enquiries start.' },
+              { title: 'Two contexts of use', text: 'Local users are mostly on mobile, while international clients and procurement officers mostly use a laptop. Both had to work well.' },
+              { title: 'Success means enquiries and specs', text: 'Stakeholders defined success as more qualified leads, easy access to technical documents, higher use of calls to action, and every lead flowing into Zoho CRM.' },
+            ],
+          },
+          { type: 'heading', text: 'Five personas, five different jobs' },
+          {
+            type: 'cards',
+            ordered: true,
+            columns: 2,
+            items: [
+              { title: 'International procurement officer', text: 'Wants a fast credibility check, clear specs and an easy way to send an RFQ. Downloads spec sheets, submits a form, then schedules an export meeting, with WhatsApp as backup.' },
+              { title: 'Consultant or specifier engineer', text: 'Needs deep technical information to specify products with confidence: systems, compliance and datasheets. Finds the right solution, downloads documents and shares them with the project team.' },
+              { title: 'Site engineer or applicator', text: 'Wants quick, practical guidance for real site conditions: which product to use and how to apply it. Browses on mobile and uses WhatsApp for urgent questions.' },
+              { title: 'Distributor or partnership seeker', text: 'Looks for a clear partnership process and proof the brand will sell: range, capacity and export strength. Explores products, then follows a “become a distributor” path.' },
+              { title: 'OEM foam packaging buyer', text: 'Needs consistent quality at scale, strong QC, reliable lead times and proven custom moulds. Checks capabilities, verifies specs and submits a detailed packaging RFQ, often with attachments.' },
+            ],
+          },
+          { type: 'heading', text: 'What we took from it' },
+          {
+            type: 'list',
+            items: [
+              'Lead with proof of scale on every key page: founding year, export reach and capacity.',
+              'Give each persona a short path to one action: download, enquire, or become a distributor.',
+              'Keep spec sheets and technical documents one step away from any product.',
+              'Design mobile-first for site engineers, and desktop-first for international buyers.',
+              'Give Foam Packaging its own entry point and its own RFQ form.',
+            ],
+          },
+        ],
+      },
+      {
         id: 'old-ia',
         label: 'The old IA',
         question: 'Products were mixed together and Foam Packaging was buried',
