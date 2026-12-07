@@ -138,10 +138,15 @@ export const projects: Project[] = [
             ],
           },
           { type: 'heading', text: 'Four personas defined with the client' },
-          { type: 'image', image: { src: personaDan, width: 1600, height: 900, alt: 'Persona sheet: Dan Morgan, international procurement officer', caption: 'Dan Morgan, international procurement officer' }, tone: 'paper' },
-          { type: 'image', image: { src: personaNour, width: 1600, height: 900, alt: 'Persona sheet: Eng. Nour Ali, consultant engineer', caption: 'Eng. Nour Ali, consultant engineer' }, tone: 'paper' },
-          { type: 'image', image: { src: personaOmar, width: 1600, height: 900, alt: 'Persona sheet: Omar Khatib, the partnership builder', caption: 'Omar Khatib, the partnership builder' }, tone: 'paper' },
-          { type: 'image', image: { src: personaKarim, width: 1600, height: 900, alt: 'Persona sheet: Karim El-Masry, the quality-driven optimizer', caption: 'Karim El-Masry, the quality-driven optimizer' }, tone: 'paper' },
+          {
+            type: 'personas',
+            items: [
+              { name: 'Dan Morgan, 35', role: 'International procurement officer', quote: 'Show me certifications, capacity, and product data then we can talk pricing.', wants: 'Proof of export credibility, clear specs and an easy RFQ form.', frustration: 'Unclear export experience and slow replies to enquiries.', image: { src: personaDan, width: 360, height: 360, alt: 'Portrait of Dan Morgan' } },
+              { name: 'Eng. Nour Ali, 35', role: 'Consultant engineer', quote: 'If the datasheet doesn’t answer my questions, the brand won’t get specified.', wants: 'Structured technical content and a clean downloads library.', frustration: 'Missing or outdated datasheets and confusing categories.', image: { src: personaNour, width: 360, height: 360, alt: 'Portrait of Eng. Nour Ali' } },
+              { name: 'Omar Khatib, 30', role: 'Business developer, Riyadh', quote: 'I’m not just looking for products, I’m looking for a manufacturer I can build a market with.', wants: 'A clear “Become a Distributor” path and partner materials.', frustration: 'No clear pathway and weak export proof.', image: { src: personaOmar, width: 360, height: 360, alt: 'Portrait of Omar Khatib' } },
+              { name: 'Karim El-Masry, 29', role: 'Packaging development lead', quote: 'I need consistent output at scale, quality proof, clear specs, and a supplier that can keep up.', wants: 'Proof of mould capability, capacity and QC, and a packaging RFQ path.', frustration: 'Being sent through construction categories, with no way to upload drawings.', image: { src: personaKarim, width: 360, height: 360, alt: 'Portrait of Karim El-Masry' } },
+            ],
+          },
           { type: 'heading', text: 'What we took from it' },
           {
             type: 'list',

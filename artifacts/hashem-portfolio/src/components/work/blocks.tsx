@@ -93,6 +93,23 @@ export function BlockView({ block, open }: { block: Block; open: OpenImage }) {
             : <p className="display mt-3 fs-block font-bold leading-snug"><AddText text={block.text} /></p>}
         </aside>
       );
+    case 'personas':
+      return (
+        <ul className="grid min-w-0 gap-5 sm:grid-cols-2 lg:grid-cols-4">
+          {block.items.map((p) => (
+            <li key={p.name} className="persona-card">
+              <img src={p.image.src} alt={p.image.alt} width={p.image.width ?? 360} height={p.image.height ?? 360} loading="lazy" decoding="async" className="persona-avatar" />
+              <h4 className="display fs-title font-bold">{p.name}</h4>
+              <p className="text-[var(--muted-c)]">{p.role}</p>
+              <p className="persona-quote">“{p.quote}”</p>
+              <dl className="mt-auto grid gap-3">
+                <div><dt className="kicker">Wants</dt><dd>{p.wants}</dd></div>
+                <div><dt className="kicker">Frustrated by</dt><dd>{p.frustration}</dd></div>
+              </dl>
+            </li>
+          ))}
+        </ul>
+      );
     case 'numbers':
       return (
         <dl className="grid grid-cols-2 gap-px overflow-hidden rounded-[var(--radius)] border border-[var(--line)] bg-[var(--line)] sm:grid-cols-3">

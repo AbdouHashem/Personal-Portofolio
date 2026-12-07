@@ -49,6 +49,8 @@ export type Block =
   | { type: 'fullBleed'; image: ProjectImage; tone?: Tone }
   | { type: 'quote'; text: string; attribution: string }
   | { type: 'callout'; label?: string; text: string; /** Small note: body-size text and tighter padding. */ compact?: boolean }
+  /** Compact persona cards: avatar, role, quote, one want and one frustration. */
+  | { type: 'personas'; items: { name: string; role: string; quote: string; wants: string; frustration: string; image: ProjectImage }[] }
   | { type: 'numbers'; items: { value: string; label: string }[] }
   | { type: 'cards'; ordered?: boolean; columns?: 2; items: { title: string; text: string; image?: ProjectImage; tree?: ProjectTree; stats?: { value: string; label: string }[]; /** Small brand marks, shown on light tiles under the text. */ logos?: { name: string; src: string }[] }[] }
   | ({ type: 'tree' } & ProjectTree)
