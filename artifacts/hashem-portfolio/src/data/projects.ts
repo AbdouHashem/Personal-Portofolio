@@ -147,6 +147,32 @@ export const projects: Project[] = [
               { name: 'Karim El-Masry, 29', role: 'Foam packaging buyer, appliance maker', quote: 'I need foam packaging with consistent quality, clear specs, and a supplier that can keep up.', wants: 'Proof of custom mould capability and quality control, and an easy foam packaging RFQ.', frustration: 'Digging through construction products to find foam packaging, with no way to upload drawings.', image: { src: personaKarim, width: 360, height: 360, alt: 'Portrait of Karim El-Masry' } },
             ],
           },
+          { type: 'heading', text: 'What six competitors showed' },
+          { type: 'paragraph', text: 'I reviewed each competitor’s positioning, audience, strengths and weaknesses, then mapped its information architecture. Isomat, Techno bit, Mapei, Afico, Rockal and Chema Foam cover Insutech’s thermal, waterproofing and foam lines between them.' },
+          {
+            type: 'table',
+            caption: 'Competitor review: what each does well, and where it falls short',
+            columns: ['Competitor', 'Does well', 'Falls short'],
+            rows: [
+              ['Isomat (Greece)', 'Solutions-first structure that fits consultants, datasheet-driven product pages, certified products, many languages', 'Outdated design, limited contact channels'],
+              ['Techno bit (Egypt)', 'Measurable trust stats, prominent repeated forms, floating WhatsApp button', 'Dense pages, English only, complex product filters, sign-up needed to download'],
+              ['Mapei (Italy)', 'Best-in-class tools and downloads hub with filters, separate technical specifications, mobile app', 'Depth overwhelms without persona guidance, contact hidden in the side menu'],
+              ['Afico (KSA)', 'Focused identity, clean insulation-specific structure, modern design', 'English only, contact by email only'],
+              ['Rockal (Egypt)', 'Modern design, English and Arabic, clear site map, contact by WhatsApp or form', 'Few success records shown'],
+              ['Chema Foam (Egypt)', 'Strong “since 1987” credibility, clear EPS and XPS offer', 'Export trust signals not clearly visible'],
+            ],
+          },
+          {
+            type: 'cards',
+            ordered: true,
+            columns: 2,
+            items: [
+              { title: 'Technical documents win trust', text: 'Isomat and Mapei lead with datasheets and a downloads hub. Techno bit gates downloads behind sign-up, which is friction a buyer can avoid.' },
+              { title: 'Contact is often limited', text: 'Contact is hidden, email-only or limited at several competitors. Forms plus WhatsApp, as Techno bit and Rockal offer, match how Insutech’s leads already arrive.' },
+              { title: 'Export proof is an opening', text: 'Chema Foam does not make its markets or export process visible, and Rockal shows few success records. Insutech sells to 108 countries, and the site can show it.' },
+              { title: 'Little competition in foam packaging', text: 'Of the six, only Chema Foam covers both insulation and foam packaging, and its export signals are weak. Foam Packaging can stand as its own line.' },
+            ],
+          },
           { type: 'heading', text: 'How the findings shaped our decisions' },
           {
             type: 'cards',
