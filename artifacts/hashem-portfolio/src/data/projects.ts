@@ -148,7 +148,23 @@ export const projects: Project[] = [
             ],
           },
           { type: 'heading', text: 'What six competitors showed' },
-          { type: 'paragraph', text: 'I reviewed each competitor’s positioning, audience, strengths and weaknesses, then mapped its information architecture. Isomat, Techno bit, Mapei, Afico, Rockal and Chema Foam cover Insutech’s thermal, waterproofing and foam lines between them.' },
+          {
+            type: 'cards',
+            items: [
+              {
+                title: 'Six competitors reviewed',
+                text: 'I reviewed each competitor’s positioning, audience, strengths and weaknesses, then mapped how it names and organises its products. Together they cover Insutech’s thermal, waterproofing and foam lines.',
+                logos: [
+                  { name: 'Isomat', src: logoIsomat },
+                  { name: 'Techno bit', src: logoTechnobit },
+                  { name: 'Mapei', src: logoMapei },
+                  { name: 'Afico', src: logoAfico },
+                  { name: 'Rockal', src: logoRockal },
+                  { name: 'Chema Foam', src: logoChemaFoam },
+                ],
+              },
+            ],
+          },
           {
             type: 'table',
             caption: 'Competitor review: what each does well, and where it falls short',
@@ -239,32 +255,16 @@ export const projects: Project[] = [
       {
         id: 'process',
         label: 'The process',
-        question: 'From interviews to IA to a complete system',
-        intro: 'The client reviewed the work throughout, and the feedback was very positive.',
+        question: 'From research to a complete system',
+        intro: 'With the research in hand, I turned what we learned into a structure the client could review at every step. Their feedback was very positive.',
         blocks: [
           {
             type: 'cards',
             ordered: true,
             items: [
               {
-                title: 'Stakeholder interviews',
-                text: 'Business lines, customer types, content and the site’s role in enquiries.',
-              },
-              {
                 title: 'Content audit',
                 text: 'Reviewed the existing site, its content and its structure.',
-              },
-              {
-                title: 'Competitor analysis',
-                text: 'Compared how six competitors name and structure their products and organise their information architecture.',
-                logos: [
-                  { name: 'Isomat', src: logoIsomat },
-                  { name: 'Techno bit', src: logoTechnobit },
-                  { name: 'Mapei', src: logoMapei },
-                  { name: 'Afico', src: logoAfico },
-                  { name: 'Rockal', src: logoRockal },
-                  { name: 'Chema Foam', src: logoChemaFoam },
-                ],
               },
               {
                 title: 'Content repository',
