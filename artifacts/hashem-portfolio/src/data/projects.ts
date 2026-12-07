@@ -118,8 +118,9 @@ export const projects: Project[] = [
         blocks: [
           {
             type: 'callout',
+            compact: true,
             label: 'Source',
-            text: 'Findings and personas come from stakeholder interviews: the client described who their buyers are. They have not yet been tested with end users.',
+            text: 'Findings and personas come from stakeholder interviews. The client described their buyers; end users have not tested them yet.',
           },
           {
             type: 'cards',
@@ -399,7 +400,7 @@ export const projects: Project[] = [
         question: 'What did users actually say?',
         intro: 'I combined a survey of employees across departments with behaviour data from Hotjar and interviews with the development and HR teams.',
         blocks: [
-          { type: 'callout', label: 'Read with care', text: 'The survey had 7 responses. It is a directional signal, not statistical proof, so I treated it as a prompt for the stakeholder interviews and usage data rather than a verdict.' },
+          { type: 'callout', compact: true, label: 'Read with care', text: 'The survey had 7 responses. It is a directional signal, not statistical proof, so I treated it as a prompt for the stakeholder interviews and usage data rather than a verdict.' },
           { type: 'numbers', items: [
             { value: '71%', label: 'prefer fingerprint quick login' },
             { value: '86%', label: 'find check-in and check-out easy (5 of 5)' },
@@ -466,7 +467,7 @@ export const projects: Project[] = [
             'Add Dark Mode.',
             'Design tablet layouts, including landscape.',
           ] },
-          { type: 'callout', label: 'Outcome', text: '[ADD: results after launch, e.g. adoption or support-ticket changes, if available]' },
+          { type: 'callout', compact: true, label: 'Outcome', text: '[ADD: results after launch, e.g. adoption or support-ticket changes, if available]' },
         ],
       },
     ],

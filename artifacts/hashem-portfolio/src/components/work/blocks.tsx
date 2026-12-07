@@ -86,9 +86,11 @@ export function BlockView({ block, open }: { block: Block; open: OpenImage }) {
       );
     case 'callout':
       return (
-        <aside className="callout">
+        <aside className={block.compact ? 'callout callout-note' : 'callout'}>
           {block.label && <p className="kicker"><AddText text={block.label} /></p>}
-          <p className="display mt-3 fs-block font-bold leading-snug"><AddText text={block.text} /></p>
+          {block.compact
+            ? <p className="mt-2 max-w-3xl"><AddText text={block.text} /></p>
+            : <p className="display mt-3 fs-block font-bold leading-snug"><AddText text={block.text} /></p>}
         </aside>
       );
     case 'numbers':

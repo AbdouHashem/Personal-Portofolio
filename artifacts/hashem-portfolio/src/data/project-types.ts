@@ -48,7 +48,7 @@ export type Block =
   | { type: 'gallery'; images: ProjectImage[]; tone?: Tone }
   | { type: 'fullBleed'; image: ProjectImage; tone?: Tone }
   | { type: 'quote'; text: string; attribution: string }
-  | { type: 'callout'; label?: string; text: string }
+  | { type: 'callout'; label?: string; text: string; /** Small note: body-size text and tighter padding. */ compact?: boolean }
   | { type: 'numbers'; items: { value: string; label: string }[] }
   | { type: 'cards'; ordered?: boolean; columns?: 2; items: { title: string; text: string; image?: ProjectImage; tree?: ProjectTree; stats?: { value: string; label: string }[]; /** Small brand marks, shown on light tiles under the text. */ logos?: { name: string; src: string }[] }[] }
   | ({ type: 'tree' } & ProjectTree)
