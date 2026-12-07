@@ -66,7 +66,6 @@ export const projects: Project[] = [
       company: 'Webkeyz',
       role: 'UX Designer',
       timeline: '2026',
-      team: 'UX designer (me), UI designer, project manager',
       domain: 'Manufacturing',
       tools: ['Google Sheets', 'Figma'],
     },
