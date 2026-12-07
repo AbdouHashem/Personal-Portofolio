@@ -14,6 +14,13 @@ import logoMapei from '@/assets/insutech/competitors/mapei.webp';
 import logoAfico from '@/assets/insutech/competitors/afico.webp';
 import logoRockal from '@/assets/insutech/competitors/rockal.webp';
 import logoChemaFoam from '@/assets/insutech/competitors/chema-foam.webp';
+import raseedCover from '@/assets/raseed/cover-phone.webp';
+import raseedSurvey1 from '@/assets/raseed/survey-1.webp';
+import raseedSurvey2 from '@/assets/raseed/survey-2.webp';
+import raseedLogin from '@/assets/raseed/ui-login.webp';
+import raseedHome from '@/assets/raseed/ui-home-password.webp';
+import raseedLocation from '@/assets/raseed/ui-location.webp';
+import raseedDesignSystem from '@/assets/raseed/design-system.webp';
 import placeholderCover from '@/assets/covers/placeholder.svg';
 
 /**
@@ -293,15 +300,128 @@ export const projects: Project[] = [
     ],
   },
   {
-    slug: 'project-two',
-    title: 'Project name [ADD]',
-    summary: '[ADD one-line summary]',
-    description: '[ADD two lines: who it was for, and what changed.]',
-    categories: ['Mobile app', 'UX research', 'Fintech'],
-    cover: { src: placeholderCover, alt: 'Project cover placeholder', fit: 'cover', tone: 'surface' },
-    meta: { role: '[ADD]', timeline: '[ADD]', team: '[ADD]', domain: '[ADD]', tools: ['[ADD]'] },
-    sections: [],
-    placeholder: true,
+    slug: 'raseed-attendance-app-redesign',
+    title: 'Raseed Attendance App Redesign',
+    caseStudy: {
+      kicker: '',
+      title: 'How I made a staff attendance app clearer, faster and easier to trust',
+      subtitle: 'I used survey and usage feedback to redesign Raseed, a mobile attendance app, around a unified login, a clearer home screen and honest system feedback.',
+      hideTools: true,
+      hideSectionLines: true,
+    },
+    quickLook: {
+      label: 'The redesign at a glance',
+      images: [
+        { src: raseedLogin, width: 1600, height: 1000, alt: 'Unified login: splash screen with three sign-in routes', caption: 'Unified login' },
+        { src: raseedHome, width: 1600, height: 1000, alt: 'New home screen and password setup with criteria checklist', caption: 'Home and password setup' },
+        { src: raseedLocation, width: 1600, height: 1000, alt: 'Location confirmation and locating-in-progress states', caption: 'Location feedback' },
+      ],
+    },
+    summary: 'Redesigning a mobile attendance app for a Saudi software company, guided by user feedback.',
+    description: 'How I made a staff attendance app clearer, faster and easier to trust',
+    categories: ['Mobile app', 'UX research', 'HR tech'],
+    cover: { src: raseedCover, alt: 'Raseed attendance app home screen on a phone', fit: 'cover', tone: 'accent' },
+    meta: {
+      company: 'World of System & Software',
+      role: 'UX/UI Designer [ADD: confirm role]',
+      timeline: 'February 2025',
+      team: 'Design team [ADD: team size]',
+      domain: 'HR tech, attendance management',
+      tools: ['Figma', 'Google Forms', 'Hotjar'],
+    },
+    sections: [
+      {
+        id: 'context',
+        label: 'Context',
+        question: 'Why redesign an app that was already working?',
+        intro: 'Raseed replaced traditional fingerprint attendance systems and earned the trust of many companies. Growing customer needs made it harder to stay competitive, so the team stopped to evaluate what was working.',
+        blocks: [
+          { type: 'paragraph', text: 'After launch, the product needed an honest look at its achievements, its challenges and where to improve. The brief was to redesign the app’s experience across usability, performance efficiency and visual design, using usage data and the current app’s performance as the starting point.' },
+          { type: 'cards', ordered: true, columns: 2, items: [
+            { title: 'Align with the platforms code', text: 'An updated design that follows the Saudi unified platforms code.' },
+            { title: 'Fix usability problems', text: 'Resolve the issues surfaced by users and stakeholders.' },
+            { title: 'Raise satisfaction and engagement', text: 'Make daily check-in and check-out feel effortless.' },
+            { title: 'Hand off cleanly', text: 'Build a design system strong enough for a smooth handoff to development.' },
+          ] },
+        ],
+      },
+      {
+        id: 'research',
+        label: 'Research',
+        question: 'What did users actually say?',
+        intro: 'I combined a survey of employees across departments with behaviour data from Hotjar and interviews with the development and HR teams.',
+        blocks: [
+          { type: 'callout', label: 'Read with care', text: 'The survey had 7 responses. It is a directional signal, not statistical proof, so I treated it as a prompt for the stakeholder interviews and usage data rather than a verdict.' },
+          { type: 'numbers', items: [
+            { value: '71%', label: 'prefer fingerprint quick login' },
+            { value: '86%', label: 'find check-in and check-out easy (5 of 5)' },
+            { value: '86%', label: 'say the daily and monthly calendar makes tracking easy' },
+            { value: '43%', label: 'say notifications do not appear at the right time' },
+          ] },
+          { type: 'image', image: { src: raseedSurvey1, width: 1728, height: 745, alt: 'Survey charts on login method, attendance and request challenges, and the calendar', caption: 'Login method, challenges with attendance and requests, calendar usefulness (7 responses).' }, tone: 'surface' },
+          { type: 'image', image: { src: raseedSurvey2, width: 1728, height: 745, alt: 'Survey charts on check-in ease, notification timing and effectiveness, and login ease', caption: 'Check-in ease, notification timing and effectiveness, login ease (7 responses).' }, tone: 'surface' },
+          { type: 'paragraph', text: 'Open answers added detail the charts could not: the location sometimes showed a different city from where the user was, the process occasionally failed on the first try, leave requests were missing from the app, and people wanted landscape mode on tablets.' },
+        ],
+      },
+      {
+        id: 'findings',
+        label: 'Findings',
+        question: 'What needed fixing first?',
+        intro: 'Survey answers, Hotjar and the interviews pointed to the same three areas.',
+        blocks: [
+          { type: 'cards', ordered: true, columns: 2, items: [
+            { title: 'Experience', text: 'Texts needed to explain the process more clearly. The side menu was hard to navigate, especially logging out, and tablets had no landscape support.' },
+            { title: 'Performance and design', text: 'The app did not respond on weak connections. Spacing needed adjusting, sub-screens repeated headings, and some icons, like quick login, were unclear.' },
+            { title: 'Requests and notifications', text: 'Required fields were unclear, success confirmations were easy to miss, and the order of Save and Back made them hard to reach.' },
+          ] },
+        ],
+      },
+      {
+        id: 'approach',
+        label: 'Approach',
+        question: 'How did I scope the work?',
+        intro: 'I layered the work so each level built on the one below it.',
+        blocks: [
+          { type: 'list', ordered: true, items: [
+            'Visual design improvements: refresh the current experience.',
+            'Research-based improvements: UX value propositions drawn from the findings.',
+            'Ideas: opportunities to explore with the business and development teams.',
+          ] },
+          { type: 'paragraph', text: 'I built the design system to follow the Saudi platforms code, the national reference for government platform interfaces, so the app feels familiar to users. I customised it to Raseed’s own visual identity.' },
+          { type: 'image', image: { src: raseedDesignSystem, width: 1457, height: 365, alt: 'Raseed design system board with buttons and form inputs in every state', caption: 'Buttons and form inputs, each in every state.' }, tone: 'surface' },
+        ],
+      },
+      {
+        id: 'solution',
+        label: 'Solution',
+        question: 'What changed in the app?',
+        intro: 'Three research-based improvements shaped the new experience.',
+        blocks: [
+          { type: 'cards', ordered: true, columns: 2, items: [
+            { title: 'One login journey', text: 'The splash screen is now the start of login. It offers three routes: sign in with Nafath, sign in with an organisation account, or continue as a visitor. Fewer decisions up front lowers cognitive load, and an organisation-branded variant keeps the experience familiar.', image: { src: raseedLogin, width: 1600, height: 1000, alt: 'Splash screen leading to three login screens' } },
+            { title: 'A clearer home and a safer password step', text: 'The home screen now surfaces key information, a working-hours summary and a clearer time display. Navigation is easier because the most-used items sit in the bottom bar. Setting a new password shows a criteria checklist as you type.', image: { src: raseedHome, width: 1600, height: 1000, alt: 'New home screen and set-password screen' } },
+            { title: 'Honest feedback while locating', text: 'A location step confirms the branch name and address. While locating, a message says it may take longer because of internet issues and offers a Cancel action, so users always know the system’s state.', image: { src: raseedLocation, width: 1600, height: 1000, alt: 'Location confirmation sheet and locating state' } },
+          ] },
+        ],
+      },
+      {
+        id: 'next',
+        label: 'Next steps',
+        question: 'What comes next?',
+        intro: 'The redesign sets a base. These are the steps I recommended.',
+        blocks: [
+          { type: 'list', items: [
+            'Discuss the new ideas with the business and development teams.',
+            'Prioritise by value and time.',
+            'Run usability tests on the new flows.',
+            'Expand the user research beyond the first seven respondents.',
+            'Add Dark Mode.',
+            'Design tablet layouts, including landscape.',
+          ] },
+          { type: 'callout', label: 'Outcome', text: '[ADD: results after launch, e.g. adoption or support-ticket changes, if available]' },
+        ],
+      },
+    ],
   },
   {
     slug: 'project-three',
