@@ -52,7 +52,7 @@ export type Block =
   /** Compact persona cards: avatar, role, quote, one want and one frustration. */
   | { type: 'personas'; items: { name: string; role: string; quote: string; wants: string; frustration: string; image: ProjectImage }[] }
   | { type: 'numbers'; items: { value: string; label: string }[] }
-  | { type: 'cards'; ordered?: boolean; columns?: 2; /** Light list: no card boxes, body-size titles. */ plain?: boolean; items: { title: string; text: string; image?: ProjectImage; tree?: ProjectTree; stats?: { value: string; label: string }[]; /** Small brand marks, shown on light tiles under the text. */ logos?: { name: string; src: string }[] }[] }
+  | { type: 'cards'; ordered?: boolean; columns?: 2 | 4; /** Light list: no card boxes, body-size titles. */ plain?: boolean; items: { title: string; text: string; image?: ProjectImage; tree?: ProjectTree; stats?: { value: string; label: string }[]; /** Small brand marks, shown on light tiles under the text. */ logos?: { name: string; src: string }[] }[] }
   | ({ type: 'tree' } & ProjectTree)
   | { type: 'table'; caption: string; columns: string[]; rows: string[][] }
   /** A stepped hierarchy, e.g. an information-architecture path. */

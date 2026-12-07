@@ -129,7 +129,7 @@ export function BlockView({ block, open }: { block: Block; open: OpenImage }) {
       const Tag = block.ordered ? 'ol' : 'ul';
       if (block.plain) {
         return (
-          <Tag className={'grid min-w-0 gap-x-10 gap-y-6 ' + (block.columns === 2 ? 'md:grid-cols-2' : '')}>
+          <Tag className={'grid min-w-0 gap-x-10 gap-y-6 ' + (block.columns === 4 ? 'md:grid-cols-2 lg:grid-cols-4' : block.columns === 2 ? 'md:grid-cols-2' : '')}>
             {block.items.map((item, i) => (
               <li key={item.title} className="min-w-0 border-t border-[var(--line)] pt-4">
                 <h3 className="flex items-baseline gap-3 font-semibold">
