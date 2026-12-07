@@ -107,6 +107,7 @@ export const projects: Project[] = [
             plain: true,
             ordered: true,
             columns: 4,
+            contained: true,
             items: [
               { title: 'Research', text: 'I prepared interview questions, met stakeholders, defined the problems and studied competitors.' },
               { title: 'Concept and IA', text: 'I built the first concept and wireframes, then rebuilt the information architecture around the business lines.' },
