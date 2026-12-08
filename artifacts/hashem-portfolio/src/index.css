@@ -703,10 +703,14 @@ a.social-circle:hover { transform: translateY(-2px); }
 .compare-range:focus-visible + * , .compare:has(.compare-range:focus-visible) .compare-knob { outline: 2px solid var(--accent-c); outline-offset: 3px; }
 .compare-note { position: absolute; z-index: 2; transition: opacity .2s ease; }
 .compare-note.is-hidden { opacity: 0; pointer-events: none; }
-.compare-pin { position: relative; display: flex; align-items: center; gap: .5rem; transform: translate(-.5rem, -50%); cursor: pointer; text-align: start; color: #fff; }
-.compare-note-before .compare-pin { flex-direction: row-reverse; transform: translate(calc(-100% + .5rem), -50%); }
-.compare-dot { flex: none; inline-size: 1rem; block-size: 1rem; border-radius: 9999px; background: var(--accent-c); border: 2px solid #fff; box-shadow: 0 0 0 0 rgb(105 188 204 / .6); animation: compare-pulse 2s ease-out infinite; }
-.compare-note-card { display: grid; gap: .25rem; max-inline-size: 15rem; padding: .35rem .7rem; border-radius: .75rem; background: rgb(0 0 0 / .72); font-size: .8rem; line-height: 1.3; }
+.compare-pin { position: relative; display: block; inline-size: 1rem; block-size: 1rem; transform: translate(-50%, -50%); cursor: pointer; color: #fff; padding: 0; background: none; border: 0; }
+.compare-pin::after { content: ""; position: absolute; inset: -0.75rem; }
+.compare-dot { display: block; inline-size: 1rem; block-size: 1rem; border-radius: 9999px; background: var(--accent-c); border: 2px solid #fff; box-shadow: 0 0 0 0 rgb(105 188 204 / .6); animation: compare-pulse 2s ease-out infinite; }
+.compare-note-card { position: absolute; inset-block-start: 50%; inset-inline-start: calc(100% + .6rem); transform: translateY(-50%) translateX(-4px); inline-size: max-content; max-inline-size: 15rem; display: grid; gap: .25rem; padding: .4rem .75rem; border-radius: .75rem; background: rgb(0 0 0 / .8); font-size: .8rem; line-height: 1.3; text-align: start; opacity: 0; pointer-events: none; transition: opacity .15s ease, transform .15s ease; }
+.compare-note-before .compare-note-card { inset-inline-start: auto; inset-inline-end: calc(100% + .6rem); transform: translateY(-50%) translateX(4px); }
+.compare-pin:hover .compare-note-card, .compare-pin:focus-visible .compare-note-card, .compare-pin[aria-expanded="true"] .compare-note-card { opacity: 1; transform: translateY(-50%); }
+.compare-pin:hover .compare-dot, .compare-pin[aria-expanded="true"] .compare-dot { animation-play-state: paused; }
+.compare-pin:focus-visible { outline: 2px solid var(--accent-c); outline-offset: 4px; border-radius: 9999px; }
 .compare-note-text { font-size: .75rem; opacity: .85; }
 .compare-notes-list { display: none; margin-top: .75rem; gap: .35rem; font-size: .875rem; color: var(--muted-c); }
 @keyframes compare-pulse { 0% { box-shadow: 0 0 0 0 rgb(105 188 204 / .6); } 100% { box-shadow: 0 0 0 12px rgb(105 188 204 / 0); } }
