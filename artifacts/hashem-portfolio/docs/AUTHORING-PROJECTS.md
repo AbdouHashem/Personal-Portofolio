@@ -103,3 +103,7 @@ Context, My role, Problem, Research findings, Audit, Execution, Solution, Impact
 Section labels have no leading "The". Say what the author did in "My role", and credit proposed
 ideas where they appear. Explain each piece of research once, in Research findings; the
 Execution section starts from those findings.
+
+## When to number items
+
+Use `ordered: true` only when the order is real: steps that depend on each other (Execution: repository, then IA, then templates) or layers that build on one another. Parallel items such as problems, findings, goals, takeaways, roles and solution points are not numbered. Section numbers in the headings (`02 MY ROLE`) stay. Too many numbers in a row make a page feel heavy.

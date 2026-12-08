@@ -105,7 +105,6 @@ export const projects: Project[] = [
           {
             type: 'cards',
             plain: true,
-            ordered: true,
             columns: 4,
             contained: true,
             items: [
@@ -127,7 +126,6 @@ export const projects: Project[] = [
           {
             type: 'cards',
             plain: true,
-            ordered: true,
             columns: 2,
             items: [
               { title: 'Outdated', text: 'The look and structure no longer matched the size of Insutech.' },
@@ -163,7 +161,6 @@ export const projects: Project[] = [
           },
           {
             type: 'cards',
-            ordered: true,
             columns: 2,
             items: [
               { title: 'The site undersold the company', text: 'Insutech was founded in 1987 and exports to 108 countries, yet the old site made it look smaller than it is. Stakeholders said this lowers trust, especially for new international clients.' },
@@ -216,7 +213,6 @@ export const projects: Project[] = [
           {
             type: 'cards',
             plain: true,
-            ordered: true,
             columns: 2,
             items: [
               { title: 'Technical documents win trust', text: 'Isomat and Mapei lead with datasheets and a downloads hub. Techno bit gates downloads behind sign-up, which is friction a buyer can avoid.' },
@@ -228,7 +224,6 @@ export const projects: Project[] = [
           { type: 'heading', text: 'How the findings shaped our decisions' },
           {
             type: 'cards',
-            ordered: true,
             columns: 2,
             items: [
               { title: 'Prove scale early', text: 'Lead with the founding year, export reach and capacity on every key page, so international buyers get their credibility check in seconds.' },
@@ -447,7 +442,7 @@ export const projects: Project[] = [
         intro: 'Raseed replaced traditional fingerprint attendance systems and earned the trust of many companies. Growing customer needs made it harder to stay competitive, so the team stopped to evaluate what was working.',
         blocks: [
           { type: 'paragraph', text: 'After launch, the product needed an honest look at its achievements, its challenges and where to improve. The brief was to redesign the app’s experience across usability, performance efficiency and visual design, using usage data and the current app’s performance as the starting point.' },
-          { type: 'cards', ordered: true, columns: 2, items: [
+          { type: 'cards', columns: 2, items: [
             { title: 'Align with the platforms code', text: 'An updated design that follows the Saudi unified platforms code.' },
             { title: 'Fix usability problems', text: 'Resolve the issues surfaced by users and stakeholders.' },
             { title: 'Raise satisfaction and engagement', text: 'Make daily check-in and check-out feel effortless.' },
@@ -479,7 +474,7 @@ export const projects: Project[] = [
         question: 'What needed fixing first?',
         intro: 'Survey answers, Hotjar and the interviews pointed to the same three areas.',
         blocks: [
-          { type: 'cards', ordered: true, columns: 2, items: [
+          { type: 'cards', columns: 2, items: [
             { title: 'Experience', text: 'Texts needed to explain the process more clearly. The side menu was hard to navigate, especially logging out, and tablets had no landscape support.' },
             { title: 'Performance and design', text: 'The app did not respond on weak connections. Spacing needed adjusting, sub-screens repeated headings, and some icons, like quick login, were unclear.' },
             { title: 'Requests and notifications', text: 'Required fields were unclear, success confirmations were easy to miss, and the order of Save and Back made them hard to reach.' },
@@ -507,7 +502,7 @@ export const projects: Project[] = [
         question: 'What changed in the app?',
         intro: 'Three research-based improvements shaped the new experience.',
         blocks: [
-          { type: 'cards', ordered: true, columns: 2, items: [
+          { type: 'cards', columns: 2, items: [
             { title: 'One login journey', text: 'The splash screen is now the start of login. It offers three routes: sign in with Nafath, sign in with an organisation account, or continue as a visitor. Fewer decisions up front lowers cognitive load, and an organisation-branded variant keeps the experience familiar.', image: { src: raseedLogin, width: 1600, height: 1000, alt: 'Splash screen leading to three login screens' } },
             { title: 'A clearer home and a safer password step', text: 'The home screen now surfaces key information, a working-hours summary and a clearer time display. Navigation is easier because the most-used items sit in the bottom bar. Setting a new password shows a criteria checklist as you type.', image: { src: raseedHome, width: 1600, height: 1000, alt: 'New home screen and set-password screen' } },
             { title: 'Honest feedback while locating', text: 'A location step confirms the branch name and address. While locating, a message says it may take longer because of internet issues and offers a Cancel action, so users always know the system’s state.', image: { src: raseedLocation, width: 1600, height: 1000, alt: 'Location confirmation sheet and locating state' } },
