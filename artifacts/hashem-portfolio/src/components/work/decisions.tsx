@@ -37,7 +37,7 @@ export function Decisions({ items, open }: Props) {
 
       <div className="decision-card" role="tabpanel" key={i}>
         <div className="decision-text">
-          <dl className="grid gap-5">
+          <dl className="grid gap-6 md:grid-cols-3 md:gap-8">
             <div><dt className="kicker">Problem</dt><dd className="mt-1 text-[var(--soft)]"><AddText text={it.problem} /></dd></div>
             <div><dt className="kicker">Decision</dt><dd className="mt-1 text-[var(--soft)]"><AddText text={it.decision} /></dd></div>
             <div><dt className="kicker">Why</dt><dd className="mt-1 text-[var(--soft)]"><AddText text={it.why} /></dd></div>
@@ -45,7 +45,7 @@ export function Decisions({ items, open }: Props) {
         </div>
         <div className="min-w-0">
           {it.compare ? (
-            <CompareSlider {...it.compare} tone={it.tone} />
+            <CompareSlider {...it.compare} tone={it.tone} aspect="16 / 9" />
           ) : it.image ? (
             <figure>
               <button type="button" onClick={() => open(it.image!)} className={'figure-btn tone-' + (it.tone ?? 'paper')} aria-label={'Open image: ' + it.image.alt}>

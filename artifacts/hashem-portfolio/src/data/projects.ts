@@ -409,8 +409,8 @@ export const projects: Project[] = [
                   before: { src: compareBefore, width: 1152, height: 864, alt: 'The old Insutech homepage with a plain navigation bar' },
                   after: { src: compareAfter, width: 1152, height: 864, alt: 'The new Insutech homepage with the mega menu open' },
                   notes: [
-                    { side: 'before', x: 38, y: 27, title: 'Complex navigation' },
-                    { side: 'after', x: 54, y: 40, title: 'Clear mega menu based on business lines' },
+                    { side: 'before', x: 38, y: 19, title: 'Complex navigation' },
+                    { side: 'after', x: 54, y: 37, title: 'Clear mega menu based on business lines' },
                   ],
                 },
                 tone: 'charcoal',

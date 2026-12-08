@@ -20,10 +20,12 @@ interface Props {
   caption?: string;
   tone?: Tone;
   notes?: CompareNote[];
+  /** CSS aspect-ratio for the frame, such as '16 / 9'. The images are cropped to fit. Defaults to the After image's shape. */
+  aspect?: string;
 }
 
 /** Before / after comparison. Drag the handle, click anywhere, or use the arrow keys on the slider. */
-export function CompareSlider({ before, after, beforeLabel = 'Before', afterLabel = 'After', caption, tone = 'paper', notes = [] }: Props) {
+export function CompareSlider({ before, after, beforeLabel = 'Before', afterLabel = 'After', caption, tone = 'paper', notes = [], aspect }: Props) {
   const box = useRef<HTMLDivElement>(null);
   const [pos, setPos] = useState(50);
   const [openNote, setOpenNote] = useState<number | null>(null);
@@ -44,7 +46,7 @@ export function CompareSlider({ before, after, beforeLabel = 'Before', afterLabe
         ref={box}
         dir="ltr"
         className={'compare tone-' + tone}
-        style={{ aspectRatio: `${w} / ${h}` }}
+        style={{ aspectRatio: aspect ?? `${w} / ${h}` }}
         onPointerDown={(e) => { e.currentTarget.setPointerCapture(e.pointerId); moveTo(e.clientX); }}
         onPointerMove={(e) => { if (e.currentTarget.hasPointerCapture(e.pointerId)) moveTo(e.clientX); }}
       >
