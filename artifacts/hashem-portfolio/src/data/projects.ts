@@ -387,6 +387,10 @@ export const projects: Project[] = [
             after: { src: compareAfter, width: 1152, height: 864, alt: 'The new Insutech homepage on a laptop, with the products mega menu open and grouped by business line' },
             beforeLabel: 'Before',
             afterLabel: 'After',
+            notes: [
+              { side: 'before', x: 38, y: 27, title: 'Complex navigation' },
+              { side: 'after', x: 54, y: 40, title: 'Clear mega menu based on business lines' },
+            ],
             caption: 'Drag to compare the old navigation with the new mega menu.',
           },
         ],

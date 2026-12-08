@@ -120,4 +120,6 @@ Block `compare`: two images with the same proportions, shown with a draggable di
   caption: 'Drag to compare.' }                  // optional
 ```
 
+Optional `notes` add pins on the image: `{ side: 'before' | 'after', x: 38, y: 27, title: 'Complex navigation', text?: '…' }` (x and y are percentages from the left and top). A pin shows only while its side is revealed, so keep it inside that side's half. On phones the pins become a short list under the image.
+
 The slider takes its shape from the `after` image, and the `before` image is cropped to fit, so export both at the same size.

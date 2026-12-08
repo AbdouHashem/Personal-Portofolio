@@ -3,6 +3,15 @@ import { ChevronsLeftRight } from 'lucide-react';
 import type { ProjectImage, Tone } from '@/data/project-types';
 import { AddText } from '@/lib/add-text';
 
+export interface CompareNote {
+  side: 'before' | 'after';
+  /** Position on the image, in percent from the left and top. */
+  x: number;
+  y: number;
+  title: string;
+  text?: string;
+}
+
 interface Props {
   before: ProjectImage;
   after: ProjectImage;
@@ -10,12 +19,14 @@ interface Props {
   afterLabel?: string;
   caption?: string;
   tone?: Tone;
+  notes?: CompareNote[];
 }
 
 /** Before / after comparison. Drag the handle, click anywhere, or use the arrow keys on the slider. */
-export function CompareSlider({ before, after, beforeLabel = 'Before', afterLabel = 'After', caption, tone = 'paper' }: Props) {
+export function CompareSlider({ before, after, beforeLabel = 'Before', afterLabel = 'After', caption, tone = 'paper', notes = [] }: Props) {
   const box = useRef<HTMLDivElement>(null);
   const [pos, setPos] = useState(50);
+  const [openNote, setOpenNote] = useState<number | null>(null);
 
   const moveTo = useCallback((clientX: number) => {
     const el = box.current;
@@ -42,6 +53,22 @@ export function CompareSlider({ before, after, beforeLabel = 'Before', afterLabe
           className="compare-img" style={{ clipPath: `inset(0 ${100 - pos}% 0 0)` }} />
         <span className="compare-label" style={{ insetInlineStart: '0.75rem' }}>{beforeLabel}</span>
         <span className="compare-label" style={{ insetInlineEnd: '0.75rem' }}>{afterLabel}</span>
+        {notes.map((n, i) => {
+          const visible = n.side === 'before' ? n.x < pos : n.x > pos;
+          return (
+            <div key={i} className={'compare-note compare-note-' + n.side + (visible ? '' : ' is-hidden')} style={{ left: `${n.x}%`, top: `${n.y}%` }}
+              onPointerDown={(e) => e.stopPropagation()}>
+              <button type="button" className="compare-pin" aria-expanded={openNote === i} tabIndex={visible ? 0 : -1}
+                onClick={() => setOpenNote(openNote === i ? null : i)}>
+                <span className="compare-dot" aria-hidden />
+                <span className="compare-note-card">
+                  <strong>{n.title}</strong>
+                  {n.text && openNote === i && <span className="compare-note-text">{n.text}</span>}
+                </span>
+              </button>
+            </div>
+          );
+        })}
         <div className="compare-line" style={{ left: `${pos}%` }} aria-hidden>
           <span className="compare-knob"><ChevronsLeftRight size={18} /></span>
         </div>
@@ -52,6 +79,13 @@ export function CompareSlider({ before, after, beforeLabel = 'Before', afterLabe
           className="compare-range"
         />
       </div>
+      {notes.length > 0 && (
+        <ul className="compare-notes-list">
+          {notes.map((n, i) => (
+            <li key={i}><span className="kicker">{n.side === 'before' ? beforeLabel : afterLabel}</span> {n.title}{n.text ? `: ${n.text}` : ''}</li>
+          ))}
+        </ul>
+      )}
       {caption && <figcaption className="mt-3 text-center text-sm text-[var(--muted-c)]"><AddText text={caption} /></figcaption>}
     </figure>
   );

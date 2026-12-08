@@ -61,7 +61,7 @@ export function BlockView({ block, open }: { block: Block; open: OpenImage }) {
     case 'image':
       return <Figure image={block.image} open={open} tone={block.tone} ratio="max-h-[70vh]" />;
     case 'compare':
-      return <CompareSlider before={block.before} after={block.after} beforeLabel={block.beforeLabel} afterLabel={block.afterLabel} caption={block.caption} tone={block.tone} />;
+      return <CompareSlider before={block.before} after={block.after} beforeLabel={block.beforeLabel} afterLabel={block.afterLabel} caption={block.caption} tone={block.tone} notes={block.notes} />;
     case 'twoUp':
       return (
         <div className="grid gap-5 md:grid-cols-2">

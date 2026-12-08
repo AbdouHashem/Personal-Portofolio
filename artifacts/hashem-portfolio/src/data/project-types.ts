@@ -44,7 +44,7 @@ export type Block =
   | { type: 'list'; items: string[]; ordered?: boolean }
   | { type: 'chips'; label?: string; items: string[] }
   | { type: 'image'; image: ProjectImage; tone?: Tone }
-  | { type: 'compare'; before: ProjectImage; after: ProjectImage; beforeLabel?: string; afterLabel?: string; caption?: string; tone?: Tone }
+  | { type: 'compare'; before: ProjectImage; after: ProjectImage; beforeLabel?: string; afterLabel?: string; caption?: string; tone?: Tone; notes?: { side: 'before' | 'after'; x: number; y: number; title: string; text?: string }[] }
   | { type: 'twoUp'; images: [ProjectImage, ProjectImage]; tone?: Tone }
   | { type: 'gallery'; images: ProjectImage[]; tone?: Tone }
   | { type: 'fullBleed'; image: ProjectImage; tone?: Tone }
