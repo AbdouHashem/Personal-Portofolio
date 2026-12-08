@@ -692,3 +692,12 @@ a.social-circle:hover { transform: translateY(-2px); }
 .tree-panel[data-open='true'] .tree-panel-inner { visibility: visible; transition-delay: 0s; }
 .tree-children { display: grid; gap: .75rem; margin-inline-start: .75rem; margin-block-start: .75rem; padding-inline-start: .75rem; border-inline-start: 1px solid var(--line); }
 @media (prefers-reduced-motion: reduce) { .tree-panel, .tree-chevron, .tree-node-btn { transition: none; } }
+
+/* Before / after comparison slider */
+.compare { position: relative; overflow: hidden; border-radius: var(--radius); border: 1px solid var(--line); touch-action: pan-y; cursor: ew-resize; user-select: none; }
+.compare-img { position: absolute; inset: 0; inline-size: 100%; block-size: 100%; object-fit: cover; pointer-events: none; }
+.compare-label { position: absolute; inset-block-start: 0.75rem; padding: 0.25rem 0.75rem; border-radius: 9999px; font-size: 0.75rem; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: #fff; background: rgb(0 0 0 / 0.55); pointer-events: none; }
+.compare-line { position: absolute; inset-block: 0; inline-size: 2px; margin-inline-start: -1px; background: #fff; pointer-events: none; }
+.compare-knob { position: absolute; inset-block-start: 50%; inset-inline-start: 50%; transform: translate(-50%, -50%); display: grid; place-items: center; inline-size: 2.5rem; block-size: 2.5rem; border-radius: 9999px; background: #fff; color: #141414; box-shadow: 0 2px 10px rgb(0 0 0 / 0.35); }
+.compare-range { position: absolute; inset: 0; inline-size: 100%; block-size: 100%; opacity: 0; cursor: ew-resize; pointer-events: none; }
+.compare-range:focus-visible + * , .compare:has(.compare-range:focus-visible) .compare-knob { outline: 2px solid var(--accent-c); outline-offset: 3px; }

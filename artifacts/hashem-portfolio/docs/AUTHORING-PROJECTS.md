@@ -107,3 +107,17 @@ Execution section starts from those findings.
 ## When to number items
 
 Use `ordered: true` only when the order is real: steps that depend on each other (Execution: repository, then IA, then templates) or layers that build on one another. Parallel items such as problems, findings, goals, takeaways, roles and solution points are not numbered. Section numbers in the headings (`02 MY ROLE`) stay. Too many numbers in a row make a page feel heavy.
+
+## Before / after slider
+
+Block `compare`: two images with the same proportions, shown with a draggable divider (mouse, touch, or the arrow keys once focused).
+
+```ts
+{ type: 'compare',
+  before: { src: oldImg, width: 1511, height: 881, alt: 'Old homepage' },
+  after:  { src: newImg, width: 1511, height: 881, alt: 'New homepage' },
+  beforeLabel: 'Before', afterLabel: 'After',   // optional
+  caption: 'Drag to compare.' }                  // optional
+```
+
+The slider takes its shape from the `after` image, and the `before` image is cropped to fit, so export both at the same size.
