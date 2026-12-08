@@ -3,6 +3,8 @@ import insutechHero from '@/assets/insutech/cover-laptop.webp';
 import insutechTemplates from '@/assets/insutech/page-templates.webp';
 import insutechRepository from '@/assets/insutech/content-repository.webp';
 import insutechCurrentWebsite from '@/assets/insutech/current-website.webp';
+import compareBefore from '@/assets/insutech/compare-before.webp';
+import compareAfter from '@/assets/insutech/compare-after.webp';
 import uiNavigation from '@/assets/insutech/ui-navigation.webp';
 import uiProducts from '@/assets/insutech/ui-products.webp';
 import uiProductPage from '@/assets/insutech/ui-product-page.webp';
@@ -378,7 +380,15 @@ export const projects: Project[] = [
             },
             caption: 'Select a business line to open its product lines, then a product line to see its products. Waterproofing and Backer Boards use both optional levels, Thermal Insulation and Cladeco need only a category, and EPS Blocks and Interior Finishing lead straight to products.',
           },
-          { type: 'fullBleed', tone: 'charcoal', image: { src: uiNavigation, width: 1600, height: 1000, alt: 'The new Insutech products mega menu on a laptop: business lines open into product lines and their products', caption: 'The new products mega menu' } },
+          {
+            type: 'compare',
+            tone: 'charcoal',
+            before: { src: compareBefore, width: 1152, height: 864, alt: 'The old Insutech homepage on a laptop, with a plain navigation bar and a foam packaging banner' },
+            after: { src: compareAfter, width: 1152, height: 864, alt: 'The new Insutech homepage on a laptop, with the products mega menu open and grouped by business line' },
+            beforeLabel: 'Before',
+            afterLabel: 'After',
+            caption: 'Drag to compare the old navigation with the new mega menu.',
+          },
         ],
       },
       {
