@@ -123,3 +123,13 @@ Block `compare`: two images with the same proportions, shown with a draggable di
 Optional `notes` add pins on the image: `{ side: 'before' | 'after', x: 38, y: 27, title: 'Complex navigation', text?: '…' }` (x and y are percentages from the left and top). A pin shows only while its side is revealed, so keep it inside that side's half. On phones the pins become a short list under the image.
 
 The slider takes its shape from the `after` image, and the `before` image is cropped to fit, so export both at the same size.
+
+## Image budget
+
+Keep each case study under about 2 MB of images, and each image under about 200 KB at a maximum width of 1600px. Export as WebP. To shrink new PNG or JPG files:
+
+```
+python3 scripts/optimize_images.py src/assets/my-project --max-width 1600 --quality 80 --replace
+```
+
+It needs Pillow (`pip install pillow`). Update the imports to the new `.webp` names afterwards. Images in `public/recognition` are found automatically, so any format works there.
