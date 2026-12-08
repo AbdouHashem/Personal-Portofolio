@@ -133,3 +133,7 @@ python3 scripts/optimize_images.py src/assets/my-project --max-width 1600 --qual
 ```
 
 It needs Pillow (`pip install pillow`). Update the imports to the new `.webp` names afterwards. Images in `public/recognition` are found automatically, so any format works there.
+
+## Design decisions (stepper)
+
+Block `decisions`: one decision at a time, with tabs on top and a `1 / 5` pager underneath. Each item has `title` (short tab label), `problem`, `decision`, `why`, and optionally an `image` or a `compare` (before/after, with `notes` pins). Place it in its own compact section named "Design decisions", between Execution and Solution. Keep the tab titles to two or three words so all decisions stay visible at a glance.

@@ -334,6 +334,65 @@ export const projects: Project[] = [
         ],
       },
       {
+        id: 'decisions',
+        label: 'Design decisions',
+        question: 'How each decision solved a problem',
+        intro: 'Every decision answered a specific problem we found in the research and the audit. [ADD: review this draft wording]',
+        compact: true,
+        blocks: [
+          {
+            type: 'decisions',
+            items: [
+              {
+                title: 'Business lines',
+                problem: 'Four very different audiences had to share one menu grouped by product.',
+                decision: 'Build the information architecture around the business lines, not around products.',
+                why: 'Each persona finds their own line from the first click, without learning the structure first.',
+                image: { src: uiNavigation, width: 1600, height: 1000, alt: 'The new Insutech homepage with business lines in the main navigation', caption: 'Business lines lead the navigation' },
+                tone: 'charcoal',
+              },
+              {
+                title: 'Optional levels',
+                problem: '92 products, 60 solutions and 40 projects could not all fit one fixed path.',
+                decision: 'Use one tree where Category and Subcategory appear only when a product line needs them.',
+                why: 'Small lines stay short and large lines can go deeper, so nobody clicks through empty levels.',
+                image: { src: uiProducts, width: 1600, height: 1000, alt: 'A products page filtered by product line', caption: 'Products filtered by product line' },
+                tone: 'charcoal',
+              },
+              {
+                title: 'Mega menu',
+                problem: 'The old navigation hid the catalogue, so users had to learn it before finding anything.',
+                decision: 'Show business lines, product lines and products together in one mega menu.',
+                why: 'Users see what exists before they commit to a click.',
+                compare: {
+                  before: { src: compareBefore, width: 1152, height: 864, alt: 'The old Insutech homepage with a plain navigation bar' },
+                  after: { src: compareAfter, width: 1152, height: 864, alt: 'The new Insutech homepage with the mega menu open' },
+                  notes: [
+                    { side: 'before', x: 38, y: 27, title: 'Complex navigation' },
+                    { side: 'after', x: 54, y: 40, title: 'Clear mega menu based on business lines' },
+                  ],
+                },
+                tone: 'charcoal',
+              },
+              {
+                title: 'Page templates',
+                problem: 'Hundreds of product pages needed the same structure and the same quality.',
+                decision: 'Build templates from 40 reusable page sections that fit 12 categories.',
+                why: 'A new product page is assembled from tested parts instead of designed from scratch.',
+                image: { src: insutechTemplates, alt: 'Reusable page sections assembled into one page template', caption: 'Reusable sections assembled into a template' },
+              },
+              {
+                title: 'Shared content sheet',
+                problem: 'Product information and structure were scattered, so nobody had one source to review.',
+                decision: 'Document every product and the whole structure in one shared Google Sheet with the client.',
+                why: 'The client could review and track progress, and design and content stayed in sync.',
+                image: { src: insutechRepository, alt: 'The shared Google Sheet listing products and their structure', caption: 'The shared content repository' },
+              },
+            ],
+          },
+        ],
+      },
+      {
         id: 'solution',
         label: 'Solution',
         question: 'One tree, with only the levels each product needs',

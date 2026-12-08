@@ -1,3 +1,4 @@
+import type { DecisionItem } from '@/components/work/decisions';
 /**
  * Case-study content model. Every project page, card, filter and
  * "other projects" link is derived from these types — see docs/AUTHORING-PROJECTS.md.
@@ -44,6 +45,7 @@ export type Block =
   | { type: 'list'; items: string[]; ordered?: boolean }
   | { type: 'chips'; label?: string; items: string[] }
   | { type: 'image'; image: ProjectImage; tone?: Tone }
+  | { type: 'decisions'; items: DecisionItem[] }
   | { type: 'compare'; before: ProjectImage; after: ProjectImage; beforeLabel?: string; afterLabel?: string; caption?: string; tone?: Tone; notes?: { side: 'before' | 'after'; x: number; y: number; title: string; text?: string }[] }
   | { type: 'twoUp'; images: [ProjectImage, ProjectImage]; tone?: Tone }
   | { type: 'gallery'; images: ProjectImage[]; tone?: Tone }

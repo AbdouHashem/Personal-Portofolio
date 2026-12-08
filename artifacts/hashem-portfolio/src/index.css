@@ -716,3 +716,16 @@ a.social-circle:hover { transform: translateY(-2px); }
 @keyframes compare-pulse { 0% { box-shadow: 0 0 0 0 rgb(105 188 204 / .6); } 100% { box-shadow: 0 0 0 12px rgb(105 188 204 / 0); } }
 @media (max-width: 640px) { .compare-note-card { display: none; } .compare-notes-list { display: grid; } }
 @media (prefers-reduced-motion: reduce) { .compare-dot { animation: none; } .compare-note { transition: none; } }
+
+/* Design decisions: tabs, one card at a time, pager */
+.decision-tabs { display: flex; gap: .5rem; overflow-x: auto; padding-block-end: .25rem; margin-block-end: 1rem; scrollbar-width: none; }
+.decision-tabs::-webkit-scrollbar { display: none; }
+.decision-tab { flex: none; padding: .4rem .9rem; border: 1px solid var(--line); border-radius: 9999px; font-size: .9rem; color: var(--muted-c); white-space: nowrap; transition: background .2s ease, color .2s ease, border-color .2s ease; }
+.decision-tab:hover { color: var(--text); border-color: var(--muted-c); }
+.decision-tab.is-active { background: var(--accent-surface); border-color: transparent; color: var(--on-accent-surface); }
+.decision-tab:focus-visible { outline: 2px solid var(--accent-c); outline-offset: 2px; }
+.decision-card { display: grid; gap: 1.5rem; padding: 1.5rem; border: 1px solid var(--line); border-radius: var(--radius); background: var(--card-c); animation: decision-in .25s ease; }
+@media (min-width: 768px) { .decision-card { grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: 2rem; padding: 2rem; align-items: start; } }
+.decision-pager { position: static; margin: 1rem auto 0; inline-size: fit-content; }
+@keyframes decision-in { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: none; } }
+@media (prefers-reduced-motion: reduce) { .decision-card { animation: none; } .decision-tab { transition: none; } }
