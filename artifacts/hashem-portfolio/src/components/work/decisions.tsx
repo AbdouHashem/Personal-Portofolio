@@ -26,7 +26,7 @@ export function Decisions({ items, open }: Props) {
   const it = items[i];
 
   return (
-    <div>
+    <div className="min-w-0 max-w-full">
       <div className="decision-tabs" role="tablist" aria-label="Design decisions">
         {items.map((d, n) => (
           <button key={d.title} type="button" role="tab" aria-selected={n === i} className={'decision-tab' + (n === i ? ' is-active' : '')} onClick={() => setI(n)}>

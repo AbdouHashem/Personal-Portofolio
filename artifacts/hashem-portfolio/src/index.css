@@ -718,7 +718,7 @@ a.social-circle:hover { transform: translateY(-2px); }
 @media (prefers-reduced-motion: reduce) { .compare-dot { animation: none; } .compare-note { transition: none; } }
 
 /* Design decisions: tabs, one card at a time, pager */
-.decision-tabs { display: flex; gap: .5rem; overflow-x: auto; padding-block-end: .25rem; margin-block-end: 1rem; scrollbar-width: none; }
+.decision-tabs { display: flex; inline-size: 100%; max-inline-size: 100%; gap: .5rem; overflow-x: auto; padding-block-end: .25rem; margin-block-end: 1rem; scrollbar-width: none; }
 .decision-tabs::-webkit-scrollbar { display: none; }
 .decision-tab { flex: none; padding: .4rem .9rem; border: 1px solid var(--line); border-radius: 9999px; font-size: .9rem; color: var(--muted-c); white-space: nowrap; transition: background .2s ease, color .2s ease, border-color .2s ease; }
 .decision-tab:hover { color: var(--text); border-color: var(--muted-c); }
