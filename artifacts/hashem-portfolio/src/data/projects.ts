@@ -59,7 +59,7 @@ export const projects: Project[] = [
       images: [
         { src: uiNavigation, alt: 'Insutech homepage with the product navigation open: business lines and products grouped in a mega menu', caption: 'Navigation, products grouped by business line' },
         { src: uiProducts, alt: 'Waterproofing products page with product line tabs, filter chips and product cards', caption: 'Products, filtered by product line' },
-        { src: uiProductPage, alt: 'Product page for InsuSoul with tags, enquiry and data sheet actions, an exploded layer diagram and product overview', caption: 'Product page' },
+        { src: uiProductPage, alt: 'Product page for InsuSol with tags, enquiry and data sheet actions, an exploded layer diagram and product overview', caption: 'Product page' },
         { src: uiDownloads, alt: 'Download Center with document type tabs, business line filters and brochures, data sheets and tutorials', caption: 'Download Center' },
         { src: uiProjects, alt: 'Latest Projects page with sector and solution filters and project cards', caption: 'Projects, filtered by sector and solution' },
       ],
