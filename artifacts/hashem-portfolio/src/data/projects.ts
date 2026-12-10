@@ -125,7 +125,7 @@ export const projects: Project[] = [
         id: 'discovery',
         label: 'Discovery',
         question: 'Understanding the business beyond the initial brief',
-        intro: 'The project started with input from the sales team, highlighting two key challenges: a complex product portfolio and diverse audience needs. To gain a deeper understanding, I conducted structured interviews with Insutech’s stakeholders, exploring business goals, brand positioning, customer segments, and expectations for the new website.',
+        intro: 'The project started with input from the sales team, highlighting two key challenges: a complex product portfolio and diverse audience needs.',
         blocks: [
           {
             type: 'image',
@@ -138,7 +138,7 @@ export const projects: Project[] = [
               caption: 'The previous website: a dated look and a menu built around the product catalogue.',
             },
           },
-          { type: 'heading', text: 'Key findings' },
+          { type: 'heading', text: 'Key findings from the stakeholder interviews' },
           {
             type: 'cards',
             columns: 2,
