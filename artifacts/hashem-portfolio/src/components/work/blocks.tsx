@@ -122,10 +122,11 @@ export function BlockView({ block, open }: { block: Block; open: OpenImage }) {
       );
     case 'numbers':
       return (
-        <dl className="grid grid-cols-2 gap-px overflow-hidden rounded-[var(--radius)] border border-[var(--line)] bg-[var(--line)] sm:grid-cols-3">
+        <dl className={'grid gap-px overflow-hidden rounded-[var(--radius)] border border-[var(--line)] bg-[var(--line)] sm:grid-cols-3 ' + (block.items.length === 3 ? 'grid-cols-1' : 'grid-cols-2')}>
           {block.items.map((n, i) => (
-            <div key={i} className="flex flex-col-reverse bg-[var(--bg)] p-6 md:p-8">
-              <dt className="mt-2 text-[var(--muted-c)]"><AddText text={n.label} /></dt>
+            <div key={i} className="flex flex-col-reverse justify-end bg-[var(--bg)] p-6 md:p-8">
+              {n.text && <dd className="mt-1 text-sm text-[var(--muted-c)]"><AddText text={n.text} /></dd>}
+              <dt className="mt-2 font-medium"><AddText text={n.label} /></dt>
               <dd className="display fs-number tabular-nums" data-testid={'text-number-' + i}><AddText text={n.value} /></dd>
             </div>
           ))}
@@ -150,7 +151,7 @@ export function BlockView({ block, open }: { block: Block; open: OpenImage }) {
         <Tag className={'grid min-w-0 gap-5 ' + (block.columns === 2 ? 'md:grid-cols-2' : '')}>
           {block.items.map((item, i) => (
             <li key={item.title} className={'grid min-w-0 gap-6 rounded-[var(--radius)] border border-[var(--line)] bg-[var(--card-c)] p-6 md:p-8 ' +
-              (item.image || item.tree || item.logos ? 'md:grid-cols-2 md:items-start' : '')}>
+              ((item.image || item.tree || item.logos) && block.columns !== 2 ? 'md:grid-cols-2 md:items-start' : '') + (item.image && block.columns === 2 ? 'grid-rows-[1fr_auto]' : '')}>
               <div className="flex gap-5">
                 {block.ordered && <span className="pt-1 text-sm font-semibold tabular-nums text-[var(--accent-c)]" aria-hidden>{String(i + 1).padStart(2, '0')}</span>}
                 <div className="min-w-0">

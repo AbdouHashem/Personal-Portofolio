@@ -3,6 +3,8 @@ import insutechHero from '@/assets/insutech/cover-laptop.webp';
 import insutechTemplates from '@/assets/insutech/page-templates.webp';
 import insutechRepository from '@/assets/insutech/content-repository.webp';
 import insutechCurrentWebsite from '@/assets/insutech/current-website.webp';
+import businessConstruction from '@/assets/insutech/business-construction.webp';
+import businessPackaging from '@/assets/insutech/business-packaging.webp';
 import insutechOldHomepage from '@/assets/insutech/old-homepage.webp';
 import compareBefore from '@/assets/insutech/compare-before.webp';
 import compareAfter from '@/assets/insutech/compare-after.webp';
@@ -41,14 +43,14 @@ export const projects: Project[] = [
     title: 'Insutech Website Revamping',
     caseStudy: {
       kicker: '',
-      title: 'How I made a 92-product catalogue easy to navigate',
-      subtitle: 'As the UX designer on the Webkeyz team, I researched the problem and rebuilt Insutech’s information architecture around its business lines, then handed the work to the UI designer.',
+      title: 'Bringing digital clarity to a complex industrial business',
+      subtitle: 'Redesigning Insutech’s digital experience to reflect its industrial scale, serve diverse audiences, and simplify the discovery of products, solutions, and projects across multiple business lines.',
       hideCover: true,
       hideTools: true,
       hideSectionLines: true,
     },
     summary: 'Rebuilding a manufacturer’s website around how its buyers actually look for products.',
-    description: 'How I made a 92-product catalogue easy to navigate',
+    description: 'Bringing digital clarity to a complex industrial business',
     categories: ['Website', 'Information architecture', 'B2B'],
     cover: {
       src: insutechHero,
@@ -77,14 +79,14 @@ export const projects: Project[] = [
         id: 'context',
         label: 'Context',
         question: 'Insutech: a growing range, an outgrown website',
-        intro: 'Insutech manufactures and exports insulation and construction materials and foam packaging. Its range grew into several business lines, each with its own audience.',
+        intro: 'Insutech manufactures and exports insulation, construction materials, and foam packaging solutions across multiple industries. As its business and product portfolio expanded, its digital presence struggled to keep pace with the company’s scale, expertise, and increasingly diverse audiences.',
         blocks: [
           {
             type: 'numbers',
             items: [
-              { value: '92', label: 'Products' },
-              { value: '60', label: 'Solutions' },
-              { value: '40', label: 'Projects' },
+              { value: '92', label: 'Products', text: 'Across multiple business lines.' },
+              { value: '60', label: 'Integrated Solutions', text: 'Addressing diverse industry needs and technical challenges.' },
+              { value: '40+', label: 'Documented Projects', text: 'Showcasing real-world applications and industry expertise.' },
             ],
           },
           { type: 'heading', text: 'Two main business lines' },
@@ -92,8 +94,8 @@ export const projects: Project[] = [
             type: 'cards',
             columns: 2,
             items: [
-              { title: 'Construction Materials', text: 'Thermal insulation, waterproofing, Cladeco, Backer Boards and EPS Blocks.' },
-              { title: 'Foam Packaging', text: 'Boxes and packaging.' },
+              { title: 'Construction Materials', text: 'Thermal insulation, waterproofing, Cladeco, Backer Boards and EPS Blocks.', image: { src: businessConstruction, width: 900, height: 470, alt: 'Construction materials: blue insulation boards, grey backer boards, cladding panels, EPS blocks, waterproofing rolls and foil-faced insulation', caption: '' } },
+              { title: 'Foam Packaging', text: 'Boxes and packaging.', image: { src: businessPackaging, width: 900, height: 487, alt: 'Foam packaging: moulded boxes with lids, protective inserts, corner protectors and trays', caption: '' } },
             ],
           },
         ],
@@ -111,10 +113,10 @@ export const projects: Project[] = [
             columns: 4,
             contained: true,
             items: [
-              { title: 'Research', text: 'I prepared interview questions, met stakeholders, defined the problems and studied competitors.' },
-              { title: 'Concept and IA', text: 'I built the first concept and wireframes, then rebuilt the information architecture around the business lines.' },
-              { title: 'Client feedback', text: 'I shared the work with the client through demos, then gathered their feedback and applied it to the designs.' },
-              { title: 'Handoff', text: 'I delivered the work to the UI designer, followed up with the project manager, and presented the demos.' },
+              { title: 'Research', text: 'Conducted stakeholder interviews, identified key challenges, and analyzed competitors.' },
+              { title: 'Concept & Information Architecture', text: 'Developed the initial design concept and wireframes, then restructured the information architecture around the company’s business lines.' },
+              { title: 'Client Collaboration', text: 'Presented design proposals through client demos, gathered feedback, and refined the designs accordingly.' },
+              { title: 'Design Handoff', text: 'Handed over the UX deliverables to the UI designer and coordinated with the project manager throughout the design process.' },
             ],
           },
         ],
