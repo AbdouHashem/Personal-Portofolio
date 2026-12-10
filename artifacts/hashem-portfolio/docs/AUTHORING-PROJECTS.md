@@ -99,9 +99,9 @@ Related options: `callout` with `compact: true` for source and caveat notes (bod
 
 ## Section order and naming
 
-Context, My role, Problem, Research findings, Audit, Execution, Solution, Impact.
+Context, My role, Discovery (the initial problem plus research findings), Audit, Execution, Solution, Impact.
 Section labels have no leading "The". Say what the author did in "My role", and credit proposed
-ideas where they appear. Explain each piece of research once, in Research findings; the
+ideas where they appear. Explain each piece of research once, in Discovery; the
 Execution section starts from those findings.
 
 ## When to number items

@@ -122,21 +122,19 @@ export const projects: Project[] = [
         ],
       },
       {
-        id: 'problem',
-        label: 'Problem',
-        question: 'An outdated site that made a large catalogue hard to explore',
-        compact: true,
-        intro: '92 products, 60 solutions and 40 projects competed for attention, while four different audiences had to use the same navigation.',
+        id: 'discovery',
+        label: 'Discovery',
+        question: 'Understanding the business beyond the initial brief',
+        intro: 'The project started with input from the sales team, highlighting two key challenges: a complex product portfolio and diverse audience needs. To gain a deeper understanding, I conducted structured interviews with Insutech’s stakeholders, exploring business goals, brand positioning, customer segments, and expectations for the new website.',
         blocks: [
+          { type: 'heading', text: 'The initial challenges' },
           {
             type: 'cards',
             plain: true,
             columns: 2,
             items: [
-              { title: 'Outdated', text: 'The look and structure no longer matched the size of Insutech.' },
-              { title: 'Too much to show', text: '92 products, 60 solutions and 40 projects competing on the same pages, across different business lines.' },
-              { title: 'Too many audiences', text: 'Four very different personas, from procurement officers to foam packaging buyers, all had to share one menu.' },
-              { title: 'Hard to discover', text: 'Information architecture and navigation grouped things by product, so users had to learn the structure before they could find anything.' },
+              { title: 'A complex product portfolio', text: '92 products, 60 solutions and 40 projects competing for attention across different business lines.' },
+              { title: 'Diverse audience needs', text: 'Procurement officers, engineers, distributors and foam packaging buyers all had to share one menu.' },
             ],
           },
           {
@@ -150,31 +148,19 @@ export const projects: Project[] = [
               caption: 'The previous website: a dated look and a menu built around the product catalogue.',
             },
           },
-        ],
-      },
-      {
-        id: 'research',
-        label: 'Research findings',
-        question: 'What the stakeholder interviews told us',
-        intro: 'I ran structured interviews with Insutech’s stakeholders on positioning, goals, audiences and brand. Four findings shaped every decision after.',
-        blocks: [
-          {
-            type: 'callout',
-            compact: true,
-            label: 'Source',
-            text: 'Based on stakeholder interviews with the Insutech team, who shared their goals, audiences and buyer profiles.',
-          },
+          { type: 'heading', text: 'Key findings' },
           {
             type: 'cards',
             columns: 2,
             items: [
-              { title: 'The site undersold the company', text: 'Insutech was founded in 1987 and exports to 108 countries, yet the old site made it look smaller than it is. Stakeholders said this lowers trust, especially for new international clients.' },
-              { title: 'The website was not the lead channel', text: 'Most leads came through phone, WhatsApp and social media. The site played a minor role, so the goal became making it the main place enquiries start.' },
-              { title: 'Two contexts of use', text: 'Local users are mostly on mobile, while international clients and procurement officers mostly use a laptop. Both had to work well.' },
-              { title: 'Success means enquiries and specs', text: 'Stakeholders defined success as more qualified leads, easy access to technical documents, higher use of calls to action, and every lead flowing into Zoho CRM.' },
+              { title: 'A digital presence that undersold the company', text: 'Despite its established expertise and international reach, the existing website failed to reflect Insutech’s true scale and capabilities, raising concerns about credibility among new international clients.' },
+              { title: 'An underutilized lead generation channel', text: 'Most enquiries came through phone, WhatsApp, and social media, while the website played a limited role in generating leads.' },
+              { title: 'Diverse audiences and contexts of use', text: 'Stakeholders highlighted different browsing behaviors, with local customers primarily using mobile devices and international clients and procurement officers relying more on desktop.' },
+              { title: 'Complex content and limited discoverability', text: 'The breadth of products, solutions, and projects across multiple business lines required a clearer information architecture that accommodated different audience needs.' },
             ],
           },
-          { type: 'heading', text: 'Four personas defined with the client' },
+          { type: 'heading', text: 'Understanding the target audiences' },
+          { type: 'paragraph', text: 'Insutech’s team provided four established customer personas based on their knowledge of the market and existing customers. These served as the starting point for understanding audience goals, information needs, and expectations, informing the subsequent information architecture and design decisions.' },
           {
             type: 'personas',
             items: [
