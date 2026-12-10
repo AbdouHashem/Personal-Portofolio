@@ -94,7 +94,7 @@ export const projects: Project[] = [
             type: 'cards',
             columns: 2,
             items: [
-              { title: 'Construction Materials', text: 'Thermal insulation, waterproofing, Cladeco, Backer Boards and EPS Blocks.', image: { src: businessConstruction, width: 1000, height: 523, alt: 'Construction materials: blue insulation boards, grey backer boards, cladding panels, EPS blocks, waterproofing rolls and foil-faced insulation', caption: '' } },
+              { title: 'Construction Materials', text: 'Thermal insulation, waterproofing, Cladeco, Backer Boards and EPS Blocks.', image: { src: businessConstruction, width: 1000, height: 513, alt: 'Construction materials: blue insulation boards, grey backer boards, cladding panels, EPS blocks, waterproofing rolls and foil-faced insulation', caption: '' } },
               { title: 'Foam Packaging', text: 'Boxes and packaging.', image: { src: businessPackaging, width: 1000, height: 538, alt: 'Foam packaging: moulded boxes with lids, protective inserts, corner protectors and trays', caption: '' } },
             ],
           },
