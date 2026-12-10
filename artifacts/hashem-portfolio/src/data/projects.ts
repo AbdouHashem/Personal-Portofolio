@@ -139,6 +139,7 @@ export const projects: Project[] = [
             },
           },
           { type: 'heading', text: 'Key findings from the stakeholder interviews' },
+          { type: 'paragraph', text: 'I ran structured interviews with Insutech’s stakeholders to understand their business goals, brand positioning, customer segments, and expectations for the new website. Four findings stood out.' },
           {
             type: 'cards',
             columns: 2,
