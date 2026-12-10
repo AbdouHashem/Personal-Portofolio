@@ -16,7 +16,7 @@ export interface ProjectImage {
 }
 
 /** Backdrop used behind contained (non-photographic) imagery. */
-export type Tone = 'ink' | 'paper' | 'surface' | 'accent' | 'charcoal';
+export type Tone = 'ink' | 'paper' | 'surface' | 'accent' | 'charcoal' | 'clear';
 
 export interface CoverImage extends ProjectImage {
   /** 'cover' crops to fill; 'contain' floats the artwork on the tone backdrop. */

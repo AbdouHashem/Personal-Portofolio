@@ -94,8 +94,8 @@ export const projects: Project[] = [
             type: 'cards',
             columns: 2,
             items: [
-              { title: 'Construction Materials', text: 'Thermal insulation, waterproofing, Cladeco, Backer Boards and EPS Blocks.', image: { src: businessConstruction, width: 900, height: 470, alt: 'Construction materials: blue insulation boards, grey backer boards, cladding panels, EPS blocks, waterproofing rolls and foil-faced insulation', caption: '' } },
-              { title: 'Foam Packaging', text: 'Boxes and packaging.', image: { src: businessPackaging, width: 900, height: 487, alt: 'Foam packaging: moulded boxes with lids, protective inserts, corner protectors and trays', caption: '' } },
+              { title: 'Construction Materials', text: 'Thermal insulation, waterproofing, Cladeco, Backer Boards and EPS Blocks.', image: { src: businessConstruction, width: 1000, height: 523, alt: 'Construction materials: blue insulation boards, grey backer boards, cladding panels, EPS blocks, waterproofing rolls and foil-faced insulation', caption: '' } },
+              { title: 'Foam Packaging', text: 'Boxes and packaging.', image: { src: businessPackaging, width: 1000, height: 538, alt: 'Foam packaging: moulded boxes with lids, protective inserts, corner protectors and trays', caption: '' } },
             ],
           },
         ],
@@ -114,7 +114,7 @@ export const projects: Project[] = [
             contained: true,
             items: [
               { title: 'Research', text: 'Conducted stakeholder interviews, identified key challenges, and analyzed competitors.' },
-              { title: 'Concept & Information Architecture', text: 'Developed the initial design concept and wireframes, then restructured the information architecture around the company’s business lines.' },
+              { title: 'Concept & IA', text: 'Developed the initial design concept and wireframes, then restructured the information architecture around the company’s business lines.' },
               { title: 'Client Collaboration', text: 'Presented design proposals through client demos, gathered feedback, and refined the designs accordingly.' },
               { title: 'Design Handoff', text: 'Handed over the UX deliverables to the UI designer and coordinated with the project manager throughout the design process.' },
             ],
