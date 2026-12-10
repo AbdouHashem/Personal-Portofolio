@@ -151,7 +151,7 @@ export const projects: Project[] = [
             ],
           },
           { type: 'heading', text: 'Understanding the target audiences' },
-          { type: 'paragraph', text: 'Insutech’s team provided four established customer personas based on their knowledge of the market and existing customers. These served as the starting point for understanding audience goals, information needs, and expectations, informing the subsequent information architecture and design decisions.' },
+          { type: 'paragraph', text: 'Insutech’s team provided four established customer personas, which became the starting point for understanding audience goals and needs.' },
           {
             type: 'personas',
             items: [
