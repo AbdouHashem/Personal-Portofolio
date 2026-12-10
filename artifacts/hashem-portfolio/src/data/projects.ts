@@ -3,6 +3,7 @@ import insutechHero from '@/assets/insutech/cover-laptop.webp';
 import insutechTemplates from '@/assets/insutech/page-templates.webp';
 import insutechRepository from '@/assets/insutech/content-repository.webp';
 import insutechCurrentWebsite from '@/assets/insutech/current-website.webp';
+import insutechOldHomepage from '@/assets/insutech/old-homepage.webp';
 import compareBefore from '@/assets/insutech/compare-before.webp';
 import compareAfter from '@/assets/insutech/compare-after.webp';
 import uiNavigation from '@/assets/insutech/ui-navigation.webp';
@@ -135,6 +136,17 @@ export const projects: Project[] = [
               { title: 'Too many audiences', text: 'Four very different personas, from procurement officers to foam packaging buyers, all had to share one menu.' },
               { title: 'Hard to discover', text: 'Information architecture and navigation grouped things by product, so users had to learn the structure before they could find anything.' },
             ],
+          },
+          {
+            type: 'image',
+            tone: 'paper',
+            image: {
+              src: insutechOldHomepage,
+              width: 1389,
+              height: 809,
+              alt: 'The previous Insutech homepage on a laptop, with a dark header, a foam packaging banner and an Explore Products section',
+              caption: 'The previous website: a dated look and a menu built around the product catalogue.',
+            },
           },
           {
             type: 'image',
