@@ -127,16 +127,6 @@ export const projects: Project[] = [
         question: 'Understanding the business beyond the initial brief',
         intro: 'The project started with input from the sales team, highlighting two key challenges: a complex product portfolio and diverse audience needs. To gain a deeper understanding, I conducted structured interviews with Insutech’s stakeholders, exploring business goals, brand positioning, customer segments, and expectations for the new website.',
         blocks: [
-          { type: 'heading', text: 'The initial challenges' },
-          {
-            type: 'cards',
-            plain: true,
-            columns: 2,
-            items: [
-              { title: 'A complex product portfolio', text: '92 products, 60 solutions and 40 projects competing for attention across different business lines.' },
-              { title: 'Diverse audience needs', text: 'Procurement officers, engineers, distributors and foam packaging buyers all had to share one menu.' },
-            ],
-          },
           {
             type: 'image',
             tone: 'ink',
