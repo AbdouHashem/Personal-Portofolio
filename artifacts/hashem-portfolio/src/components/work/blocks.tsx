@@ -178,7 +178,7 @@ export function BlockView({ block, open }: { block: Block; open: OpenImage }) {
                   ))}
                 </ul>
               )}
-              {item.image && <Figure image={item.image} open={open} tone={block.columns === 2 ? 'clear' : 'paper'} className={block.columns === 2 ? 'max-w-[72%]' : ''} />}
+              {item.image && <Figure image={item.image} open={open} tone={block.columns === 2 ? 'clear' : 'paper'} className={block.columns === 2 ? 'md:max-w-[72%] justify-self-end' : ''} />}
               {item.tree && <TreeDiagram tree={item.tree} />}
             </li>
           ))}
