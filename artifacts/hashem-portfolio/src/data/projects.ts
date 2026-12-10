@@ -139,24 +139,13 @@ export const projects: Project[] = [
           },
           {
             type: 'image',
-            tone: 'paper',
+            tone: 'ink',
             image: {
               src: insutechOldHomepage,
               width: 1389,
               height: 809,
               alt: 'The previous Insutech homepage on a laptop, with a dark header, a foam packaging banner and an Explore Products section',
               caption: 'The previous website: a dated look and a menu built around the product catalogue.',
-            },
-          },
-          {
-            type: 'image',
-            tone: 'ink',
-            image: {
-              src: insutechCurrentWebsite,
-              width: 1511,
-              height: 881,
-              alt: 'Insutech website displayed on a laptop, with the Products menu open to Foam Packaging and highlighted in orange',
-              caption: 'The old navigation grouped everything by product.',
             },
           },
         ],
