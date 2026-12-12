@@ -6,6 +6,8 @@ import { CompareSlider, type CompareNote } from './compare-slider';
 
 export interface DecisionItem {
   title: string;
+  /** Which of the main decisions this one puts into practice. */
+  serves?: string;
   problem: string;
   decision: string;
   why: string;
@@ -37,6 +39,7 @@ export function Decisions({ items, open }: Props) {
 
       <div className="decision-card" role="tabpanel" key={i}>
         <div className="decision-text">
+          {it.serves && <p className="mb-4 text-sm text-[var(--muted-c)]">Part of: <span className="font-medium text-[var(--soft)]"><AddText text={it.serves} /></span></p>}
           <dl className="grid gap-6 md:grid-cols-3 md:gap-8">
             <div><dt className="kicker">Problem</dt><dd className="mt-1 text-[var(--soft)]"><AddText text={it.problem} /></dd></div>
             <div><dt className="kicker">Decision</dt><dd className="mt-1 text-[var(--soft)]"><AddText text={it.decision} /></dd></div>
