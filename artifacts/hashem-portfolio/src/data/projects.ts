@@ -357,7 +357,7 @@ export const projects: Project[] = [
                 ] },
               ],
             },
-            caption: 'Select a business line to explore its product lines and products.',
+            caption: 'Products are organised by business line, then by product line where one is needed.',
           },
           { type: 'heading', text: 'How each decision solved a problem' },
           {
