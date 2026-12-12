@@ -304,7 +304,7 @@ export const projects: Project[] = [
                 ],
                 image: {
                   src: insutechTemplates,
-                  alt: 'Reusable page sections such as hero, feature cards, specification table, gallery and video, assembled into one page template',
+                  alt: 'Diagram of reusable page sections assembled into product page templates: 40 page sections and 7 templates in a modular template system',
                   caption: 'Reusable sections assembled into page templates',
                 },
               },
