@@ -297,10 +297,10 @@ export const projects: Project[] = [
               },
               {
                 title: 'Page template building blocks',
-                text: 'I proposed building the product page template from reusable blocks, then assembling templates from them: 40 page sections that templates share, so one system fits 12 categories.',
+                text: 'I proposed building the product page template from reusable blocks, then assembling templates from them: 40 page sections shared across 7 templates, so one system covers every product category.',
                 stats: [
                   { value: '40', label: 'Reusable page sections' },
-                  { value: '12', label: 'Categories they fit' },
+                  { value: '7', label: 'Product page templates' },
                 ],
                 image: {
                   src: insutechTemplates,
@@ -397,7 +397,7 @@ export const projects: Project[] = [
               {
                 title: 'Page templates',
                 problem: 'Hundreds of product pages needed the same structure and the same quality.',
-                decision: 'Build templates from 40 reusable page sections that fit 12 categories.',
+                decision: 'Build 7 product page templates from 40 reusable page sections.',
                 why: 'A new product page is assembled from tested parts instead of designed from scratch.',
                 image: { src: insutechTemplates, alt: 'Reusable page sections assembled into one page template', caption: 'Reusable sections assembled into a template' },
               },
