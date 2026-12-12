@@ -357,7 +357,7 @@ export const projects: Project[] = [
                 ] },
               ],
             },
-            caption: 'Select a business line to open its product lines, then a product line to see its products. Waterproofing and Backer Boards use both optional levels, Thermal Insulation and Cladeco need only a category, and EPS Blocks and Interior Finishing lead straight to products.',
+            caption: 'Select a business line to explore its product lines and products.',
           },
           { type: 'heading', text: 'How each decision solved a problem' },
           {
