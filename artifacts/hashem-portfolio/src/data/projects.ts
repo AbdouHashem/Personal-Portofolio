@@ -105,7 +105,7 @@ export const projects: Project[] = [
         label: 'My role',
         question: 'What I did on the project',
         compact: true,
-        intro: 'I was the UX designer on a Webkeyz team that also had a UI designer and a project manager. The client reviewed each demo, and I applied their feedback.',
+        intro: 'I was the UX designer on this project at Webkeyz, working alongside a UI designer and a project manager.',
         blocks: [
           {
             type: 'cards',
