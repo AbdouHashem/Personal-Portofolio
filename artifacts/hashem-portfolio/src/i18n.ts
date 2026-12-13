@@ -58,9 +58,9 @@ const en = {
     linkMissing: 'Link not added yet',
     status: { live: 'Live', beta: 'Beta', building: 'Building', unknown: '[ADD] Status' },
     philoKicker: 'Design philosophy',
-    balanceLabel: 'Function and Beauty as two overlapping squares, held in balance',
-    function: 'Function',
-    beauty: 'Beauty',
+    balanceLabel: 'Aesthetics and Functionality as two overlapping squares, held in balance',
+    function: 'Aesthetics',
+    beauty: 'Functionality',
   },
   contact: {
     lead: 'A product, a problem, a job opportunity, or a class to teach. Write to me and I will reply personally.',
