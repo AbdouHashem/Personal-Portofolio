@@ -40,7 +40,7 @@ export function Recognition() {
                       onOpen={(_, index) => setLightbox({ card, index })}
                     />
                   ) : (
-                    <div className="aspect-[2/1] overflow-hidden bg-[var(--bg)]" role="img"
+                    <div className="aspect-[3/2] overflow-hidden bg-[var(--bg)]" role="img"
                       aria-label={`Photos for ${card.title} have not been added yet`}>
                       <img src={placeholderCover} alt="" width={1200} height={600} loading="lazy"
                         className="h-full w-full object-cover" />

@@ -10,7 +10,7 @@
   border-radius: 999px; font-size: .8125rem; font-weight: 600;
   background: var(--accent-surface); color: #fff;
 }
-#recognition .sh-carousel { position: relative; min-inline-size: 0; aspect-ratio: 2 / 1; background: var(--ink); }
+#recognition .sh-carousel { position: relative; min-inline-size: 0; aspect-ratio: 3 / 2; background: var(--ink); }
 #recognition .sh-carousel-track {
   position: absolute; inset: 0; display: flex; inline-size: 100%; block-size: 100%;
   overflow-x: auto; scroll-snap-type: x mandatory; overscroll-behavior-x: contain; scrollbar-width: none;
