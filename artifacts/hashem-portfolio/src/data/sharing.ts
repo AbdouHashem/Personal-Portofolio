@@ -107,7 +107,7 @@ export const sharingPlaces: SharingPlace[] = [
         caption: 'Community talk with Mahmoud Isaac, live talk poster',
         width: 1572,
         height: 1001,
-        fit: 'contain',
+        fit: 'cover',
       },
     ],
   },
