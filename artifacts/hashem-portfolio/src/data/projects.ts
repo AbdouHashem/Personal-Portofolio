@@ -356,10 +356,19 @@ export const projects: Project[] = [
                   { label: 'Custom Packaging', children: [{ label: 'Custom EPS Packaging for All Needs' }] },
                 ] },
                 { label: 'Solutions', children: [
-                  { label: 'Waterproofing', children: [{ label: 'Bitumen Membrane/Emulsion' }, { label: 'PVC' }] },
-                  { label: 'Backer Boards' },
-                  { label: 'EPS Construction Solutions' },
-                  { label: 'Thermal Insulation' },
+                  { label: 'Waterproofing', children: [
+                    { label: 'Bitumen Membrane/Emulsion', children: [{ label: 'Roofs' }, { label: 'Basement/Foundations' }, { label: 'Wet Areas/Bathrooms' }, { label: 'Construction' }] },
+                    { label: 'PVC', children: [{ label: 'Roofs' }, { label: 'Infrastructure' }, { label: 'Water Structures' }] },
+                  ] },
+                  { label: 'Backer Boards', children: [
+                    { label: 'Wet Areas', children: [{ label: 'Bathrooms/Toilets' }, { label: 'Shower Systems' }, { label: 'Bathtubs' }, { label: 'Pipe Boxing' }, { label: 'Shower Trays/Boxes/Niches' }, { label: 'Sink Boxes' }, { label: 'Spas/Saunas/Wellness areas' }, { label: 'Kitchens and Laundry Areas' }] },
+                    { label: 'Tile Backing', children: [{ label: 'Wall Tiles' }, { label: 'Floor Tiles' }] },
+                    { label: 'Partitions and Lightweight Construction', children: [{ label: 'Toilet Partitions' }, { label: 'Shower Partitions' }, { label: 'Locker Partitions' }, { label: 'Spa and Wellness Walls' }, { label: 'Curved Walls' }] },
+                    { label: 'Underfloor Heating', children: [{ label: 'Underfloor Heating Systems' }] },
+                    { label: 'Renovation Projects', children: [{ label: 'Renovation/Refurbishment Projects' }] },
+                  ] },
+                  { label: 'EPS Construction Solutions', children: [{ label: 'Void Filling' }, { label: 'Lightweight Concrete' }, { label: 'Floor Raising' }, { label: 'Geofoam and Landscaping' }, { label: 'Pontoons and Buoys' }, { label: 'Geo Foam Roadwork (Culverts, Highways, etc.)' }, { label: 'ICF' }, { label: 'EIFS System' }] },
+                  { label: 'Thermal Insulation', children: [{ label: 'External Wall Insulation' }, { label: 'Cavity/Internal Wall Insulation' }, { label: 'Floor Insulation' }, { label: 'Roof Insulation' }, { label: 'Foundations Insulation' }, { label: 'Building Envelope' }] },
                 ] },
                 { label: 'Projects' },
               ],
