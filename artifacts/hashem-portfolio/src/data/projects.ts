@@ -285,14 +285,14 @@ export const projects: Project[] = [
               },
               {
                 title: 'Building new IA around business lines',
-                text: 'The site now starts from two business lines. Each persona finds what it needs faster, and Foam Packaging, with its own persona, finally has a clear path.',
+                text: 'The site now starts from two business lines. Each persona finds what it needs faster, and Foam Packaging, with its own persona, finally has a clear path. Applications became Solutions, the term competitors use, and follows the same tree logic as the rest of the site.',
                 tree: {
-                  label: 'New business-line entry points',
+                  label: 'New top-level structure',
                   root: {
                     label: 'Insutech',
-                    children: [{ label: 'Construction Materials' }, { label: 'Foam Packaging' }],
+                    children: [{ label: 'Construction Materials' }, { label: 'Foam Packaging' }, { label: 'Solutions' }, { label: 'Projects' }],
                   },
-                  caption: 'Two clear starting points for different audiences.',
+                  caption: 'Two business lines, with Solutions and Projects alongside them.',
                 },
               },
               {
@@ -355,9 +355,16 @@ export const projects: Project[] = [
                   { label: 'Manufacturing', children: [{ label: 'Cold Storage Equipment' }, { label: 'Insulated Metal Panels' }, { label: 'Sectional Garage Doors' }] },
                   { label: 'Custom Packaging', children: [{ label: 'Custom EPS Packaging for All Needs' }] },
                 ] },
+                { label: 'Solutions', children: [
+                  { label: 'Waterproofing', children: [{ label: 'Bitumen Membrane/Emulsion' }, { label: 'PVC' }] },
+                  { label: 'Backer Boards' },
+                  { label: 'EPS Construction Solutions' },
+                  { label: 'Thermal Insulation' },
+                ] },
+                { label: 'Projects' },
               ],
             },
-            caption: 'Products are organised by business line, then by product line where one is needed.',
+            caption: 'Business lines hold the products. Solutions, renamed from Applications, follows the same tree, and Projects stays as it was.',
           },
           { type: 'heading', text: 'Putting the decisions into practice' },
           {
