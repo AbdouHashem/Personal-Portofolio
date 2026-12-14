@@ -398,7 +398,7 @@ export const projects: Project[] = [
                 decision: 'Add contextual calls to action across the site, each leading to its own form, with every submission going to Zoho CRM and then to the relevant specialist.',
                 why: 'Each visitor says what they need from the start, and the team receives qualified leads they can follow up on, instead of unsorted messages.',
                 image: { src: leadFlow, width: 1487, height: 1058, alt: 'Lead generation flow: four contextual calls to action lead to four dedicated forms, which feed Zoho CRM and then the relevant specialist', caption: 'From call to action to specialist' },
-                tone: 'charcoal',
+                tone: 'blend',
               },
               {
                 title: 'Business lines',
