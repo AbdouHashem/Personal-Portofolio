@@ -194,13 +194,12 @@ export const projects: Project[] = [
           },
           {
             type: 'cards',
-            plain: true,
-            columns: 2,
+            columns: 4,
             items: [
-              { title: 'Technical documents win trust', text: 'The strongest competitors lead with datasheets and an open downloads hub.' },
-              { title: 'Contact is often limited', text: 'Several competitors limit contact to email. Forms plus WhatsApp match how Insutech’s leads already arrive.' },
-              { title: 'Export proof is an opening', text: 'Few competitors show their export reach. Insutech sells to 108 countries, and the site can show it.' },
-              { title: 'Little competition in foam packaging', text: 'Only one of the six also covers foam packaging, so it can stand as its own line.' },
+              { title: 'Technical documents win trust', text: 'Strong competitors lead with datasheets and open downloads.' },
+              { title: 'Contact is often limited', text: 'Forms plus WhatsApp match how Insutech’s leads arrive.' },
+              { title: 'Export proof is an opening', text: 'Insutech sells to 108 countries, and the site can show it.' },
+              { title: 'Little competition in foam packaging', text: 'Only one of the six also covers foam packaging.' },
             ],
           },
           { type: 'heading', text: 'How the findings shaped our decisions' },
