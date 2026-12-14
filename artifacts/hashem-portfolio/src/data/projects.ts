@@ -220,7 +220,7 @@ export const projects: Project[] = [
         id: 'old-ia',
         label: 'Audit',
         question: 'The same offering was organised in two different ways',
-        intro: 'I audited the existing site’s content and structure. Products were grouped by material type, so waterproofing and thermal insulation products sat together under Construction Materials. Applications then split the same offering by purpose, into Waterproofing, Construction and Thermal Insulation. With two different logics, visitors had to guess which route to follow, and Foam Packaging, a separate business line, appeared as just one product group.',
+        intro: 'I audited the existing site’s content and structure. Products were grouped by material type, while Applications grouped the same offering by purpose. With two different logics, visitors had to guess which route to follow, and Foam Packaging was just one product group among others.',
         blocks: [
           {
             type: 'tree',
