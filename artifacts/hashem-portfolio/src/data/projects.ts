@@ -285,7 +285,7 @@ export const projects: Project[] = [
               },
               {
                 title: 'Building new IA around business lines',
-                text: 'The site now starts from two business lines. Each persona finds what it needs faster, and Foam Packaging, with its own persona, finally has a clear path. Applications became Solutions, the term competitors use, and follows the same tree logic as the rest of the site.',
+                text: 'The site now starts from two business lines. Each persona finds what it needs faster, and Foam Packaging, with its own persona, finally has a clear path. Applications became Solutions, the term competitors use. It also describes the offer better: technical expertise combined with specific products to solve a problem, not just where a product is applied. It follows the same tree logic as the rest of the site.',
                 tree: {
                   label: 'New top-level structure',
                   root: {
