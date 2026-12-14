@@ -8,6 +8,8 @@ import businessPackaging from '@/assets/insutech/business-packaging.webp';
 import insutechOldHomepage from '@/assets/insutech/old-homepage.webp';
 import compareBefore from '@/assets/insutech/compare-before.webp';
 import compareAfter from '@/assets/insutech/compare-after.webp';
+import scaleBefore from '@/assets/insutech/scale-before.webp';
+import scaleAfter from '@/assets/insutech/scale-after.webp';
 import uiNavigation from '@/assets/insutech/ui-navigation.webp';
 import uiProducts from '@/assets/insutech/ui-products.webp';
 import uiProductPage from '@/assets/insutech/ui-product-page.webp';
@@ -374,8 +376,23 @@ export const projects: Project[] = [
             type: 'decisions',
             items: [
               {
+                title: 'Proof of scale',
+                problem: 'The homepage opened with a single product slide, so a new international buyer could not see how big or established Insutech is.',
+                decision: 'Open with certifications and a numbers section: countries exported to, years of experience, manufacturing sites and completed projects.',
+                why: 'Credibility is judged in the first scroll. Proof of scale now comes before the catalogue, where the old site buried it.',
+                compare: {
+                  before: { src: scaleBefore, width: 1265, height: 710, alt: 'The old Insutech homepage opening with a Foam Packaging slide' },
+                  after: { src: scaleAfter, width: 1265, height: 710, alt: 'The new Insutech homepage with certification badges and key numbers: 105+ countries, 38+ years, 5+ sites, 500+ projects' },
+                  notes: [
+                    { side: 'before', x: 45, y: 38, title: 'One product, no company proof' },
+                    { side: 'after', x: 56, y: 26, title: 'Certifications up front' },
+                    { side: 'after', x: 75, y: 76, title: 'Scale in four numbers' },
+                  ],
+                },
+                tone: 'charcoal',
+              },
+              {
                 title: 'Business lines',
-                serves: 'Design around diverse audience needs',
                 problem: 'Different audiences with different goals had to share one menu grouped by product.',
                 decision: 'Build the navigation around business lines instead of products.',
                 why: 'Each audience finds its own path from the first click, without learning the structure first.',
@@ -384,7 +401,6 @@ export const projects: Project[] = [
               },
               {
                 title: 'Optional levels',
-                serves: 'Simplify content discovery',
                 problem: 'A large catalogue could not fit one fixed path.',
                 decision: 'Use one structure where extra levels appear only when a product line needs them.',
                 why: 'Small lines stay short and large lines can go deeper, so nobody clicks through empty levels.',
@@ -393,7 +409,6 @@ export const projects: Project[] = [
               },
               {
                 title: 'Mega menu',
-                serves: 'Simplify content discovery',
                 problem: 'The old navigation hid the catalogue, so users had to learn it before finding anything.',
                 decision: 'Show business lines, product lines and products together in one mega menu.',
                 why: 'Users see what exists before they commit to a click.',
@@ -409,7 +424,6 @@ export const projects: Project[] = [
               },
               {
                 title: 'Page templates',
-                serves: 'Simplify content discovery',
                 problem: 'Many product pages needed the same structure and the same quality.',
                 decision: 'Build 7 product page templates from 40 reusable page sections.',
                 why: 'A new product page is assembled from tested parts instead of designed from scratch.',
@@ -417,7 +431,6 @@ export const projects: Project[] = [
               },
               {
                 title: 'Shared content sheet',
-                serves: 'Simplify content discovery',
                 problem: 'Product information and structure were scattered, so nobody had one source to review.',
                 decision: 'Document products and structure in one shared sheet with the client.',
                 why: 'The client could review and track progress, and design and content stayed in sync.',
