@@ -10,6 +10,7 @@ import compareBefore from '@/assets/insutech/compare-before.webp';
 import compareAfter from '@/assets/insutech/compare-after.webp';
 import scaleBefore from '@/assets/insutech/scale-before.webp';
 import scaleAfter from '@/assets/insutech/scale-after.webp';
+import leadFlow from '@/assets/insutech/lead-flow.webp';
 import uiNavigation from '@/assets/insutech/ui-navigation.webp';
 import uiProducts from '@/assets/insutech/ui-products.webp';
 import uiProductPage from '@/assets/insutech/ui-product-page.webp';
@@ -389,6 +390,14 @@ export const projects: Project[] = [
                     { side: 'after', x: 70, y: 66, title: 'Scale in four numbers' },
                   ],
                 },
+                tone: 'charcoal',
+              },
+              {
+                title: 'Lead generation',
+                problem: 'Most enquiries arrived by phone, WhatsApp and social media, so the website did little to capture or qualify opportunities.',
+                decision: 'Add contextual calls to action across the site, each leading to its own form, with every submission going to Zoho CRM and then to the relevant specialist.',
+                why: 'Each visitor says what they need from the start, and the team receives qualified leads they can follow up on, instead of unsorted messages.',
+                image: { src: leadFlow, width: 1487, height: 1058, alt: 'Lead generation flow: four contextual calls to action lead to four dedicated forms, which feed Zoho CRM and then the relevant specialist', caption: 'From call to action to specialist' },
                 tone: 'charcoal',
               },
               {
