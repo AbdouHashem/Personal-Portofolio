@@ -19,7 +19,9 @@ function collectImages(p: Project): ProjectImage[] {
   for (const s of p.sections) for (const b of s.blocks) {
     if (b.type === 'image' || b.type === 'fullBleed') out.push(b.image);
     else if (b.type === 'twoUp' || b.type === 'gallery') out.push(...b.images);
-    else if (b.type === 'cards') for (const item of b.items) if (item.image) out.push(item.image);
+    else if (b.type === 'cards' || b.type === 'decisions') {
+      for (const item of b.items) if (item.image) out.push(item.image);
+    }
   }
   return out;
 }
