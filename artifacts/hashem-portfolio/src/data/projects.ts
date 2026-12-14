@@ -381,12 +381,12 @@ export const projects: Project[] = [
                 decision: 'Open with certifications and a numbers section: countries exported to, years of experience, manufacturing sites and completed projects.',
                 why: 'Credibility is judged in the first scroll. Proof of scale now comes before the catalogue, where the old site buried it.',
                 compare: {
-                  before: { src: scaleBefore, width: 1265, height: 710, alt: 'The old Insutech homepage opening with a Foam Packaging slide' },
-                  after: { src: scaleAfter, width: 1265, height: 710, alt: 'The new Insutech homepage with certification badges and key numbers: 105+ countries, 38+ years, 5+ sites, 500+ projects' },
+                  before: { src: scaleBefore, width: 1440, height: 810, alt: 'The old Insutech homepage opening with a Foam Packaging slide' },
+                  after: { src: scaleAfter, width: 1440, height: 810, alt: 'The new Insutech homepage with certification badges and key numbers: 105+ countries, 38+ years, 5+ sites, 500+ projects' },
                   notes: [
-                    { side: 'before', x: 45, y: 38, title: 'One product, no company proof' },
-                    { side: 'after', x: 56, y: 26, title: 'Certifications up front' },
-                    { side: 'after', x: 75, y: 76, title: 'Scale in four numbers' },
+                    { side: 'before', x: 46, y: 39, title: 'One product, no company proof' },
+                    { side: 'after', x: 56, y: 29, title: 'Certifications up front' },
+                    { side: 'after', x: 70, y: 66, title: 'Scale in four numbers' },
                   ],
                 },
                 tone: 'charcoal',
