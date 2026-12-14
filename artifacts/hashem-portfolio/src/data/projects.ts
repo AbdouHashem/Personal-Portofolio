@@ -219,8 +219,8 @@ export const projects: Project[] = [
       {
         id: 'old-ia',
         label: 'Audit',
-        question: 'Products were mixed together and Foam Packaging was buried',
-        intro: 'I audited the existing site’s content and structure. It grouped Construction Materials, Foam Packaging and Decorations beneath Products. Applications formed a separate branch, leaving visitors to work out which route matched their needs.',
+        question: 'The same offering was organised in two different ways',
+        intro: 'I audited the existing site’s content and structure. Products were grouped by material type, so waterproofing and thermal insulation products sat together under Construction Materials. Applications then split the same offering by purpose, into Waterproofing, Construction and Thermal Insulation. With two different logics, visitors had to guess which route to follow, and Foam Packaging, a separate business line, appeared as just one product group.',
         blocks: [
           {
             type: 'tree',
@@ -249,7 +249,7 @@ export const projects: Project[] = [
                 { label: 'Projects' },
               ],
             },
-            caption: 'The previous structure: three groups under Products, a separate Applications branch and a Projects page.',
+            caption: 'Products were grouped by material type, while Applications grouped the same offering by purpose.',
           },
           {
             type: 'image',
