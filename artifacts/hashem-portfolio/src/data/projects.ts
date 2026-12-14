@@ -43,14 +43,14 @@ export const projects: Project[] = [
     title: 'Insutech Website Revamping',
     caseStudy: {
       kicker: '',
-      title: 'Bringing digital clarity to a complex industrial business',
+      title: 'Simplifying Insutech’s complex digital experience',
       subtitle: 'Redesigning Insutech’s digital experience to reflect its industrial scale, serve diverse audiences, and simplify the discovery of products, solutions, and projects across multiple business lines.',
       hideCover: true,
       hideTools: true,
       hideSectionLines: true,
     },
     summary: 'Rebuilding a manufacturer’s website around how its buyers actually look for products.',
-    description: 'Bringing digital clarity to a complex industrial business',
+    description: 'Simplifying Insutech’s complex digital experience',
     categories: ['Website', 'Information architecture', 'B2B'],
     cover: {
       src: insutechHero,
