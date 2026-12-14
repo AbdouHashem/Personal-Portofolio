@@ -228,7 +228,7 @@ export const projects: Project[] = [
             interactive: true,
             openFirstLevel: true,
             root: {
-              label: 'Old website',
+              label: 'Old IA',
               children: [
                 {
                   label: 'Products',
@@ -289,7 +289,7 @@ export const projects: Project[] = [
                 tree: {
                   label: 'New top-level structure',
                   root: {
-                    label: 'Insutech',
+                    label: 'Updated IA',
                     children: [{ label: 'Construction Materials' }, { label: 'Foam Packaging' }, { label: 'Solutions' }, { label: 'Projects' }],
                   },
                   caption: 'Two business lines, with Solutions and Projects alongside them.',
@@ -335,7 +335,7 @@ export const projects: Project[] = [
             interactive: true,
             openFirstLevel: true,
             root: {
-              label: 'Insutech',
+              label: 'Updated IA',
               children: [
                 { label: 'Building Materials', children: [
 { label: 'Thermal Insulation', children: [{ label: 'XPS Sheets · Category', children: [{ label: 'Insu Foam' }, { label: 'Iso Foam' }, { label: 'Blue Foam' }] }, { label: 'EPS Sheets · Category', children: [{ label: 'EPS 14 kg/m³' }, { label: 'EPS 17 kg/m³' }, { label: 'EPS 20 kg/m³' }, { label: 'EPS 25 kg/m³' }, { label: 'EPS 30 kg/m³' }, { label: 'EPS 35 kg/m³' }] }] },
