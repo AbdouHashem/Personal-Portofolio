@@ -50,7 +50,7 @@ export function Decisions({ items, open }: Props) {
             <figure>
               <button type="button" onClick={() => open(it.image!)} className={'figure-btn tone-' + (it.tone ?? 'paper')} aria-label={'Open image: ' + it.image.alt}>
                 <img src={it.image.src} alt={it.image.alt} width={it.image.width ?? 1600} height={it.image.height ?? 900} loading="lazy" decoding="async"
-                  className="block w-full object-contain max-h-[60vh]" />
+                  className={'block w-full object-contain ' + (it.tone === 'navy' ? '' : 'max-h-[60vh]')} />
                 <span className="figure-zoom" aria-hidden><Maximize2 size={16} /></span>
               </button>
               {it.image.caption && <figcaption className="mt-3 text-center text-sm text-[var(--muted-c)]"><AddText text={it.image.caption} /></figcaption>}

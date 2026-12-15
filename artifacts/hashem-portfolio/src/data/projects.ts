@@ -12,7 +12,7 @@ import scaleBefore from '@/assets/insutech/scale-before.webp';
 import scaleAfter from '@/assets/insutech/scale-after.webp';
 import leadFlow from '@/assets/insutech/lead-flow.webp';
 import uiNavigation from '@/assets/insutech/ui-navigation.webp';
-import uiNavigationHero from '@/assets/insutech/ui-navigation-hero.webp';
+import uiNavigationHero from '@/assets/insutech/ui-navigation-menu.webp';
 import uiProducts from '@/assets/insutech/ui-products.webp';
 import uiProductPage from '@/assets/insutech/ui-product-page.webp';
 import uiDownloads from '@/assets/insutech/ui-downloads.webp';
@@ -406,7 +406,7 @@ export const projects: Project[] = [
                 problem: 'Different audiences with different goals had to share one menu grouped by product.',
                 decision: 'Build the navigation around business lines instead of products.',
                 why: 'Each audience finds its own path from the first click, without learning the structure first.',
-                image: { src: uiNavigationHero, width: 1487, height: 840, alt: 'The new Insutech homepage: Construction Materials and Foam Packaging lead the navigation and the hero', caption: 'Business lines lead the navigation and the hero' },
+                image: { src: uiNavigationHero, width: 1536, height: 1024, alt: 'The new navigation: Building Materials and Foam Packaging each open their own menu of product lines', caption: 'Each business line opens its own menu' },
                 tone: 'navy',
               },
               {
