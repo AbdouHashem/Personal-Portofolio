@@ -443,7 +443,7 @@ a.social-circle:hover { transform: translateY(-2px); }
 .tone-charcoal { background: #272B2E; } /* matches the laptop mockup backdrop */
 .decision-media { /* experiment: keep the whole card inside one screen on wide viewports */
   width: 100%;
-  max-width: max(32rem, calc((100svh - 24rem - var(--extra, 0px)) * var(--ar, 1.78)));
+  max-width: max(46rem, calc((100svh - 19rem - var(--extra, 0px)) * var(--ar, 1.78)));
   margin-inline: auto;
 }
 .level-switch { display: flex; flex-wrap: wrap; gap: .5rem; margin-bottom: 1rem; }
