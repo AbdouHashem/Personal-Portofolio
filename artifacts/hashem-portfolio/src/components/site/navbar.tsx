@@ -84,9 +84,9 @@ export function Navbar() {
     <>
       <header className="fixed inset-x-0 top-4 z-50 flex justify-center px-4">
         <nav ref={nav} aria-label={t('nav.primary')}
-          className="flex w-full max-w-[760px] items-center gap-2 rounded-full border border-[var(--line)] bg-[var(--nav-bg)] py-2 ps-5 pe-2 backdrop-blur-xl">
+          className="flex w-full max-w-[47.5rem] items-center gap-2 rounded-full border border-[var(--line)] bg-[var(--nav-bg)] py-2 ps-5 pe-2 backdrop-blur-xl">
           <Link to="/" aria-label={t('nav.home')} className="flex items-center gap-3 rounded-full py-1 text-[var(--text)]" data-testid="link-home">
-            <Logo className="logo-intro h-[18px] w-auto" />
+            <Logo className="logo-intro h-[1.125rem] w-auto" />
           </Link>
           <ul className="mx-auto hidden items-center gap-1 md:flex">
             {navItems.map((n) => (
@@ -119,7 +119,7 @@ export function Navbar() {
             className="fixed inset-0 z-[60] flex flex-col overflow-y-auto overscroll-contain bg-[var(--bg)] md:hidden">
             <div aria-hidden className="kufic-grid pointer-events-none absolute inset-0" />
             <div className="relative flex shrink-0 items-center justify-between px-8 pt-8">
-              <Logo className="h-[22px] w-auto text-[var(--text)]" />
+              <Logo className="h-[1.375rem] w-auto text-[var(--text)]" />
               <div className="flex items-center gap-2">
                 <ThemeToggle />
                 <button type="button" onClick={() => setOpen(false)} aria-label={t('nav.closeMenu')}

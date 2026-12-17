@@ -18,7 +18,7 @@ export function Philosophy() {
           </figure>
         </div>
 
-        <ol className="mt-20 grid gap-px overflow-hidden rounded-[20px] border border-[var(--line)] bg-[var(--line)] md:grid-cols-3">
+        <ol className="mt-20 grid gap-px overflow-hidden rounded-[1.25rem] border border-[var(--line)] bg-[var(--line)] md:grid-cols-3">
           {philosophy.principles.map((p, i) => (
             <li key={p.id} className="flex flex-col gap-4 bg-[var(--card-c)] p-7" data-testid={'text-principle-' + p.id}>
               <span className="font-[family-name:var(--font-display)] text-sm font-extrabold tracking-[.12em] text-[var(--accent-c)]">{String(i + 1).padStart(2, '0')}</span>

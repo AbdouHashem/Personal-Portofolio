@@ -30,7 +30,7 @@ export function Recognition() {
         <ul className="mt-14 grid gap-4 md:grid-cols-2 lg:grid-cols-3">
           {cards.map((card) => (
             <li key={card.id} className="flex">
-              <article data-reveal className="recognition-card flex w-full flex-col overflow-hidden rounded-[20px] border border-[var(--line)] bg-[var(--card-c)]"
+              <article data-reveal className="recognition-card flex w-full flex-col overflow-hidden rounded-[1.25rem] border border-[var(--line)] bg-[var(--card-c)]"
                 data-testid={'card-recognition-' + card.id}>
                 <div className="relative">
                   {card.gallery.length ? (
