@@ -42,19 +42,12 @@ export function Decisions({ items, open }: Props) {
 
   return (
     <div className="min-w-0 max-w-full">
-      <div className="decision-head">
       <div className="decision-tabs" role="tablist" aria-label="Design decisions">
         {items.map((d, n) => (
           <button key={d.title} type="button" role="tab" aria-selected={n === i} className={'decision-tab' + (n === i ? ' is-active' : '')} onClick={() => { setI(n); setLv(0); }}>
             {d.title}
           </button>
         ))}
-      </div>
-      <div className="ql-controls decision-pager" role="group" aria-label="Decision pager">
-        <button type="button" className="ql-arrow" onClick={() => go(-1)} aria-label="Previous decision"><ChevronLeft size={15} strokeWidth={1.75} aria-hidden /></button>
-        <span className="ql-count" aria-live="polite" aria-atomic="true">{i + 1} / {items.length}</span>
-        <button type="button" className="ql-arrow" onClick={() => go(1)} aria-label="Next decision"><ChevronRight size={15} strokeWidth={1.75} aria-hidden /></button>
-      </div>
       </div>
 
       <div className="decision-card" role="tabpanel" key={i}>
@@ -88,6 +81,12 @@ export function Decisions({ items, open }: Props) {
             </figure>
           ) : null}
         </div>
+      </div>
+
+      <div className="ql-controls decision-pager" role="group" aria-label="Decision pager">
+        <button type="button" className="ql-arrow" onClick={() => go(-1)} aria-label="Previous decision"><ChevronLeft size={15} strokeWidth={1.75} aria-hidden /></button>
+        <span className="ql-count" aria-live="polite" aria-atomic="true">{i + 1} / {items.length}</span>
+        <button type="button" className="ql-arrow" onClick={() => go(1)} aria-label="Next decision"><ChevronRight size={15} strokeWidth={1.75} aria-hidden /></button>
       </div>
     </div>
   );
