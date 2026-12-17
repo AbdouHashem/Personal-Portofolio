@@ -466,10 +466,18 @@ a.social-circle:hover { transform: translateY(-2px); }
 .decision-media { /* every tab shares one stage height, sized so tabs, card and pager fit the screen */
   --stage-h: max(20rem, calc(100svh - 20.8rem));
   width: 100%;
-  max-width: max(32rem, calc((var(--stage-h) - var(--extra, 0px)) * var(--ar, 1.78)));
+  max-width: max(32rem, calc((var(--stage-h) - var(--extra, 0px) - var(--switch-h, 0rem)) * var(--ar, 1.78) + var(--side, 0rem)));
   margin-inline: auto;
 }
 .level-switch { display: flex; flex-wrap: wrap; gap: var(--space-2); margin-bottom: var(--space-4); }
+/* Level switch: stacked in the side space next to the image on wider screens */
+.decision-media.has-side { --switch-h: 3.5rem; }
+@media (min-width: 768px) {
+  .decision-media.has-side { --switch-h: 0rem; --side: 10.5rem; }
+  .decision-levels { display: grid; grid-template-columns: 9rem minmax(0, 1fr); column-gap: var(--space-6); align-items: start; }
+  .decision-levels .level-switch { flex-direction: column; flex-wrap: nowrap; margin-bottom: 0; }
+  .decision-levels .decision-tab { text-align: center; }
+}
 .figure-btn.tone-navy { background: var(--tone-navy); padding: 0; } /* artwork with its own backdrop fills the frame edge to edge */
 .tone-accent { background: var(--accent-surface); }
 /* Transparent PNGs that sit directly on their card: no box, edges flush with the container. */

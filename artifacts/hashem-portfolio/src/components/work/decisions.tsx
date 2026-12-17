@@ -22,10 +22,10 @@ export interface DecisionItem {
  */
 const FIT_TO_VIEWPORT = true;
 
-/** Height in the media box that is not the image itself: level switch + caption, so every tab fills the same stage. */
+/** Height in the media box that is not the image itself (the caption), so every tab fills the same stage. */
 function extraRem(it: DecisionItem): string {
   const caption = it.levels ? it.levels[0]?.image.caption : it.image?.caption;
-  return ((it.levels ? 3.5 : 0) + (caption ? 2 : 0)) + 'rem';
+  return (caption ? 2 : 0) + 'rem';
 }
 
 function mediaRatio(it: DecisionItem): number {
@@ -106,16 +106,16 @@ export function Decisions({ items, open }: Props) {
 
 function DecisionMedia({ it, lv, setLv, open }: { it: DecisionItem; lv: number; setLv: (n: number) => void; open: (img: ProjectImage) => void }) {
   return (
-    <div className={'min-w-0' + (FIT_TO_VIEWPORT ? ' decision-media' : '')} style={FIT_TO_VIEWPORT ? ({ '--ar': mediaRatio(it), '--extra': extraRem(it) } as CSSProperties) : undefined}>
-      {it.levels && (
-        <div className="level-switch" role="group" aria-label="Filter levels">
-          {it.levels.map((l, n) => (
-            <button key={l.label} type="button" aria-pressed={n === lv} className={'decision-tab' + (n === lv ? ' is-active' : '')} onClick={() => setLv(n)}>{l.label}</button>
-          ))}
-        </div>
-      )}
+    <div className={'min-w-0' + (FIT_TO_VIEWPORT ? ' decision-media' : '') + (it.levels ? ' has-side' : '')} style={FIT_TO_VIEWPORT ? ({ '--ar': mediaRatio(it), '--extra': extraRem(it) } as CSSProperties) : undefined}>
       {it.levels ? (
-        <LevelFigure image={it.levels[Math.min(lv, it.levels.length - 1)].image} tone={it.tone} open={open} />
+        <div className="decision-levels">
+          <div className="level-switch" role="group" aria-label="Filter levels">
+            {it.levels.map((l, n) => (
+              <button key={l.label} type="button" aria-pressed={n === lv} className={'decision-tab' + (n === lv ? ' is-active' : '')} onClick={() => setLv(n)}>{l.label}</button>
+            ))}
+          </div>
+          <LevelFigure image={it.levels[Math.min(lv, it.levels.length - 1)].image} tone={it.tone} open={open} />
+        </div>
       ) : it.compare ? (
         <CompareSlider {...it.compare} tone={it.tone} aspect="16 / 9" />
       ) : it.image ? (
