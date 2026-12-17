@@ -291,6 +291,9 @@
 /* Heading scale: reuse these instead of one-off clamp() values.
    section = site section titles (Work, About, Brands…) and the case study title,
    subsection = secondary section titles (case study sections, Other projects), block = headings inside a section. */
+/* Experiment: UI scale. On desktop everything built on rem (type, spacing, radii) renders at 90%,
+   which matches the feel of browser zoom 90%. Delete this block to go back to 100%. */
+@media (min-width: 1024px) { html { font-size: 90%; } }
 .fs-hero { font-size: var(--fs-hero); }
 .fs-statement { font-size: var(--fs-statement); }
 .fs-number { font-size: var(--fs-number); }
