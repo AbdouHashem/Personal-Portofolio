@@ -45,7 +45,7 @@ export function BlockView({ block, open }: { block: Block; open: OpenImage }) {
           {block.label && <p className="kicker mb-4"><AddText text={block.label} /></p>}
           <Tag className={'grid gap-px overflow-hidden rounded-[var(--radius)] border border-[var(--line)] bg-[var(--line)] ' + (two ? 'sm:grid-cols-2' : 'max-w-[64ch]')}>
             {block.items.map((it, i) => (
-              <li key={i} className={'flex gap-5 bg-[var(--card-c)] px-5 py-4' + (two ? ' md:px-6' : '')}>
+              <li key={i} className={'flex gap-5 px-5 py-4 ' + (two ? 'bg-[var(--bg)] md:px-6' : 'bg-[var(--card-c)]')}>
                 {!two && (
                   <span className="mt-[.55em] shrink-0 text-sm font-semibold tabular-nums text-[var(--accent-c)]" aria-hidden>
                     {block.ordered ? String(i + 1).padStart(2, '0') : <span className="block size-1.5 translate-y-1 bg-[var(--accent-c)]" />}
