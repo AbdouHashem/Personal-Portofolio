@@ -316,7 +316,7 @@ export const projects: Project[] = [
       {
         id: 'solution',
         label: 'Solution',
-        question: 'One tree, with only the levels each product needs',
+        question: 'One structure, flexible hierarchy',
         intro: 'Every product follows a clear path from its business line. Category and subcategory appear only when a product line needs them.',
         blocks: [
           {
