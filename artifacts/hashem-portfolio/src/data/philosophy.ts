@@ -5,8 +5,8 @@ export interface Philosophy {
 }
 
 export const philosophy: Philosophy = {
-  statement: 'Design is not a job. It is a way of seeing, and a philosophy of life:',
-  emphasis: 'the constant balance between aesthetics and functionality.',
+  statement: 'Design is more than a career.',
+  emphasis: 'It’s a philosophy of life.',
   principles: [
     { id: 'p-1', title: 'Look beyond the screen', body: 'My process starts with understanding the people, the problem, and the business before exploring solutions.' },
     { id: 'p-2', title: 'Find direction together', body: 'Working with stakeholders, teams, and users turns different perspectives into a shared direction.' },
