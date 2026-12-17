@@ -51,7 +51,7 @@ export const projects: Project[] = [
     caseStudy: {
       kicker: '',
       title: 'Simplifying Insutech’s complex digital experience',
-      subtitle: 'Redesigning Insutech’s digital experience to reflect its industrial scale, serve diverse audiences, and simplify the discovery of products, solutions, and projects across multiple business lines.',
+      subtitle: 'Redesigning Insutech’s website to reflect its industrial scale, serve diverse audiences, and simplify discovery across its business lines.',
       hideCover: true,
       hideTools: true,
       hideSectionLines: true,
@@ -85,8 +85,8 @@ export const projects: Project[] = [
       {
         id: 'context',
         label: 'Context',
-        question: 'Insutech: a growing range, an outgrown website',
-        intro: 'Insutech manufactures and exports insulation, construction materials, and foam packaging solutions across multiple industries. As its business and product portfolio expanded, its digital presence struggled to keep pace with the company’s scale, expertise, and increasingly diverse audiences.',
+        question: 'Insutech: outgrowing its digital presence',
+        intro: 'Insutech manufactures and exports insulation, construction materials, and foam packaging. Its website no longer reflected its growing scale, expertise, or diverse audiences.',
         blocks: [
           {
             type: 'numbers',
@@ -146,7 +146,7 @@ export const projects: Project[] = [
             },
           },
           { type: 'heading', text: 'Key findings from the stakeholder interviews' },
-          { type: 'paragraph', text: 'I ran structured interviews with Insutech’s stakeholders to understand their business goals, brand positioning, customer segments, and expectations for the new website. Four findings stood out.' },
+          { type: 'paragraph', text: 'Structured stakeholder interviews explored business goals, brand positioning, audience needs, and website expectations, revealing four key findings.' },
           {
             type: 'cards',
             columns: 2,
@@ -220,8 +220,8 @@ export const projects: Project[] = [
       {
         id: 'old-ia',
         label: 'Audit',
-        question: 'The same offering was organised in two different ways',
-        intro: 'I audited the existing site’s content and structure. Products were grouped by material type, while Applications grouped the same offering by purpose. With two different logics, visitors had to guess which route to follow, and Foam Packaging was just one product group among others.',
+        question: 'One offering, two navigation paths',
+        intro: 'The audit revealed two overlapping structures, by material and application, confusing visitors and understating Foam Packaging as a business line.',
         blocks: [
           {
             type: 'tree',
