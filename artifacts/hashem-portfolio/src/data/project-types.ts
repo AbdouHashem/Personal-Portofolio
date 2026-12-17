@@ -44,6 +44,7 @@ export type Block =
   | { type: 'paragraph'; text: string }
   | { type: 'list'; items: string[]; ordered?: boolean }
   | { type: 'chips'; label?: string; items: string[] }
+  | { type: 'takeaways'; label?: string; items: string[] }
   | { type: 'image'; image: ProjectImage; tone?: Tone }
   | { type: 'decisions'; items: DecisionItem[] }
   | { type: 'compare'; before: ProjectImage; after: ProjectImage; beforeLabel?: string; afterLabel?: string; caption?: string; tone?: Tone; notes?: { side: 'before' | 'after'; x: number; y: number; title: string; text?: string }[] }

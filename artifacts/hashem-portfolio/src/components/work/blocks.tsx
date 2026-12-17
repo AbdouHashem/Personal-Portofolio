@@ -59,6 +59,13 @@ export function BlockView({ block, open }: { block: Block; open: OpenImage }) {
           <ul className="flex flex-wrap gap-2">{block.items.map((c) => <li key={c} className="chip"><AddText text={c} /></li>)}</ul>
         </div>
       );
+    case 'takeaways':
+      return (
+        <div>
+          {block.label && <p className="kicker mb-4"><AddText text={block.label} /></p>}
+          <ul className="takeaways">{block.items.map((c) => <li key={c}><AddText text={c} /></li>)}</ul>
+        </div>
+      );
     case 'image':
       return <Figure image={block.image} open={open} tone={block.tone} ratio="max-h-[70vh]" />;
     case 'decisions':

@@ -200,9 +200,9 @@ export const projects: Project[] = [
             ],
           },
           {
-            type: 'chips',
-            label: 'What the review showed',
-            items: ['Technical documents win trust', 'Contact is often limited', 'Export proof is an opening', 'Little competition in foam packaging'],
+            type: 'takeaways',
+            label: 'Key takeaways',
+            items: ['Technical documents build trust', 'Limited contact channels', 'Opportunity to showcase export credibility', 'Limited competition in foam packaging'],
           },
           { type: 'heading', text: 'How the findings shaped our decisions' },
           {
