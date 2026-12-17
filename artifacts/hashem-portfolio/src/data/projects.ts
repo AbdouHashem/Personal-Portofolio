@@ -146,7 +146,7 @@ export const projects: Project[] = [
             },
           },
           { type: 'heading', text: 'Key findings from the stakeholder interviews' },
-          { type: 'paragraph', text: 'Structured stakeholder interviews explored business goals, brand positioning, audience needs, and website expectations, revealing four key findings.' },
+          { type: 'paragraph', text: 'I ran structured stakeholder interviews on business goals, brand positioning, audience needs, and website expectations.' },
           {
             type: 'cards',
             columns: 2,
@@ -221,7 +221,7 @@ export const projects: Project[] = [
         id: 'old-ia',
         label: 'Audit',
         question: 'One offering, two navigation paths',
-        intro: 'The audit revealed two overlapping structures, by material and application, confusing visitors and understating Foam Packaging as a business line.',
+        intro: 'My audit found two overlapping structures, by material and by application, that confused visitors and understated Foam Packaging as a business line.',
         blocks: [
           {
             type: 'tree',
