@@ -383,9 +383,9 @@ export const projects: Project[] = [
             items: [
               {
                 title: 'Proof of scale',
-                problem: 'The homepage opened with a single product slide, so a new international buyer could not see how big or established Insutech is.',
-                decision: 'Open with certifications and a numbers section: countries exported to, years of experience, manufacturing sites and completed projects.',
-                why: 'Credibility is judged in the first scroll. Proof of scale now comes before the catalogue, where the old site buried it.',
+                problem: 'The product-focused homepage failed to communicate Insutech’s scale and expertise.',
+                decision: 'Showcase certifications, global reach, experience, and key business figures early.',
+                why: 'Build credibility with international buyers before they explore the catalogue.',
                 compare: {
                   before: { src: scaleBefore, width: 1440, height: 810, alt: 'The old Insutech homepage opening with a Foam Packaging slide' },
                   after: { src: scaleAfter, width: 1440, height: 810, alt: 'The new Insutech homepage with certification badges and key numbers: 105+ countries, 38+ years, 5+ sites, 500+ projects' },
@@ -399,9 +399,9 @@ export const projects: Project[] = [
               },
               {
                 title: 'Lead generation',
-                problem: 'Most enquiries arrived by phone, WhatsApp and social media, so the website did little to capture or qualify opportunities.',
-                decision: 'Add contextual calls to action across the site, each leading to its own form, with every submission going to Zoho CRM and then to the relevant specialist.',
-                why: 'Each visitor says what they need from the start, and the team receives qualified leads they can follow up on, instead of unsorted messages.',
+                problem: 'Most enquiries came through external channels, leaving the website underutilized.',
+                decision: 'Introduce contextual CTAs and dedicated forms connected to Zoho CRM.',
+                why: 'Capture qualified leads and direct each enquiry to the relevant specialist.',
                 image: { src: leadFlow, width: 1487, height: 1058, alt: 'Lead generation flow: four contextual calls to action lead to four dedicated forms, which feed Zoho CRM and then the relevant specialist', caption: 'From call to action to specialist' },
                 tone: 'blend',
               },
