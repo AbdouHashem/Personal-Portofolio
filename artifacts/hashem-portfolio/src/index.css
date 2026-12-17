@@ -463,9 +463,10 @@ a.social-circle:hover { transform: translateY(-2px); }
 .tone-paper { background: var(--paper); }
 .tone-surface { background: var(--surface); }
 .tone-charcoal { background: var(--tone-charcoal); } /* matches the laptop mockup backdrop */
-.decision-media { /* experiment: keep the whole card inside one screen on wide viewports */
+.decision-media { /* every tab shares one stage height, sized so tabs, card and pager fit the screen */
+  --stage-h: max(20rem, calc(100svh - 22.5rem));
   width: 100%;
-  max-width: max(46rem, calc((100svh - 19rem - var(--extra, 0px)) * var(--ar, 1.78)));
+  max-width: max(32rem, calc((var(--stage-h) - var(--extra, 0px)) * var(--ar, 1.78)));
   margin-inline: auto;
 }
 .level-switch { display: flex; flex-wrap: wrap; gap: var(--space-2); margin-bottom: var(--space-4); }
