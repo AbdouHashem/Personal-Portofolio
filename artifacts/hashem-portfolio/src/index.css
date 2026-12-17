@@ -295,9 +295,10 @@
 /* Experiment: UI scale. On desktop everything built on rem (type, spacing, radii) renders at 90%,
    which matches the feel of browser zoom 90%. Delete this block to go back to 100%. */
 @media (min-width: 1024px) { html { font-size: 90%; } }
-/* Key takeaways: single editorial row, no backgrounds or cards */
-.takeaways { display: grid; gap: var(--space-5); grid-template-columns: repeat(4, minmax(0, 1fr)); }
-.takeaways li { padding-block-start: var(--space-3); border-block-start: 1px solid var(--line); font-family: var(--font-display); font-weight: 700; font-size: var(--fs-body); line-height: 1.35; color: var(--text); text-wrap: balance; }
+/* Key takeaways: same light-list box as "My role" (contained, plain, body-size titles) */
+.takeaways-box { border-radius: var(--radius); border: 1px solid var(--line); background: var(--card-c); padding: clamp(1.5rem, 3vw, 2rem); }
+.takeaways { display: grid; gap: var(--space-5) var(--space-8); grid-template-columns: repeat(4, minmax(0, 1fr)); margin-block-start: var(--space-4); }
+.takeaways li { font-weight: 500; line-height: 1.45; color: var(--text); }
 @media (max-width: 1023px) { .takeaways { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 @media (max-width: 479px) { .takeaways { grid-template-columns: 1fr; gap: var(--space-4); } }
 .section-y { padding-block: var(--section-y); }

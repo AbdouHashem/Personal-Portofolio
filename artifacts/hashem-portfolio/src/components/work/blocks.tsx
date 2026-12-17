@@ -61,8 +61,8 @@ export function BlockView({ block, open }: { block: Block; open: OpenImage }) {
       );
     case 'takeaways':
       return (
-        <div>
-          {block.label && <p className="kicker mb-4"><AddText text={block.label} /></p>}
+        <div className="takeaways-box">
+          {block.label && <p className="kicker"><AddText text={block.label} /></p>}
           <ul className="takeaways">{block.items.map((c) => <li key={c}><AddText text={c} /></li>)}</ul>
         </div>
       );
