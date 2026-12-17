@@ -111,8 +111,7 @@ export function BlockView({ block, open }: { block: Block; open: OpenImage }) {
                   <p className="text-[var(--muted-c)]">{p.role}</p>
                 </div>
               </div>
-              <p className="persona-quote">“{p.quote}”</p>
-              <dl className="grid content-start gap-5 border-t border-[var(--line)] pt-5 sm:grid-cols-2">
+              <dl className="mt-5 grid content-start gap-5 border-t border-[var(--line)] pt-5 sm:grid-cols-2">
                 <div><dt className="kicker">Wants</dt><dd className="mt-1 text-[var(--soft)]">{p.wants}</dd></div>
                 <div><dt className="kicker">Frustrated by</dt><dd className="mt-1 text-[var(--soft)]">{p.frustration}</dd></div>
               </dl>
