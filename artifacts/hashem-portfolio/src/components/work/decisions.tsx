@@ -1,4 +1,4 @@
-import { useState } from 'react';
+import { useState, type CSSProperties } from 'react';
 import { ChevronLeft, ChevronRight, Maximize2 } from 'lucide-react';
 import type { ProjectImage, Tone } from '@/data/project-types';
 import { AddText } from '@/lib/add-text';
@@ -14,6 +14,18 @@ export interface DecisionItem {
   /** A switcher over several screenshots in one frame; the buttons are the labels. */
   levels?: { label: string; image: ProjectImage }[];
   tone?: Tone;
+}
+
+/**
+ * Experiment: scale the media so tabs, text and image fit one screen.
+ * To go back to the old full-width layout, set this to false (or revert the commit that added it).
+ */
+const FIT_TO_VIEWPORT = true;
+
+function mediaRatio(it: DecisionItem): number {
+  const im = it.levels?.[0]?.image ?? it.image;
+  if (it.compare) return 16 / 9;
+  return im ? (im.width ?? 16) / (im.height ?? 9) : 16 / 9;
 }
 
 interface Props {
@@ -46,7 +58,7 @@ export function Decisions({ items, open }: Props) {
             <div><dt className="kicker">Why</dt><dd className="mt-1 text-[var(--soft)]"><AddText text={it.why} /></dd></div>
           </dl>
         </div>
-        <div className="min-w-0">
+        <div className={'min-w-0' + (FIT_TO_VIEWPORT ? ' decision-media' : '')} style={FIT_TO_VIEWPORT ? ({ '--ar': mediaRatio(it), '--extra': it.levels ? '56px' : '0px' } as CSSProperties) : undefined}>
           {it.levels && (
             <div className="level-switch" role="group" aria-label="Filter levels">
               {it.levels.map((l, n) => (
