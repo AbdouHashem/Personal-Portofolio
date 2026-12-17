@@ -19,9 +19,30 @@ export function Navbar() {
   const panel = useRef<HTMLDivElement>(null);
   const nav = useRef<HTMLElement>(null);
   const [active, setActive] = useState<ReturnType<typeof activeNavSection>>(null);
+  const [hidden, setHidden] = useState(false);
   const reduce = useReducedMotion();
 
   useEffect(() => setOpen(false), [pathname]);
+
+  // Hide on scroll down to give the content the space, show again on scroll up (or on focus / near the top).
+  useEffect(() => {
+    let last = window.scrollY;
+    let frame = 0;
+    const update = () => {
+      frame = 0;
+      const y = Math.max(0, window.scrollY);
+      const delta = y - last;
+      if (y < 80) setHidden(false);
+      else if (delta > 8) setHidden(true);
+      else if (delta < -8) setHidden(false);
+      if (Math.abs(delta) > 8 || y < 80) last = y;
+    };
+    const onScroll = () => { if (!frame) frame = requestAnimationFrame(update); };
+    window.addEventListener('scroll', onScroll, { passive: true });
+    return () => { cancelAnimationFrame(frame); window.removeEventListener('scroll', onScroll); };
+  }, []);
+  useEffect(() => { setHidden(false); }, [pathname]);
+  useEffect(() => { if (open) setHidden(false); }, [open]);
 
   useEffect(() => {
     let frame = 0;
@@ -34,7 +55,7 @@ export function Navbar() {
         const { top, bottom } = element.getBoundingClientRect();
         return [{ target, top, bottom }];
       });
-      setActive(activeNavSection(pathname, sections, window.innerHeight, (nav.current?.getBoundingClientRect().bottom ?? 80) + 8));
+      setActive(activeNavSection(pathname, sections, window.innerHeight, (nav.current ? nav.current.offsetHeight + 16 : 68) + 8));
     };
     const schedule = () => {
       if (!disposed && !frame) frame = requestAnimationFrame(update);
@@ -82,7 +103,7 @@ export function Navbar() {
 
   return (
     <>
-      <header className="fixed inset-x-0 top-4 z-50 flex justify-center px-4">
+      <header className="site-header fixed inset-x-0 top-4 z-50 flex justify-center px-4" data-hidden={hidden && !open} onFocus={() => setHidden(false)}>
         <nav ref={nav} aria-label={t('nav.primary')}
           className="flex w-full max-w-[47.5rem] items-center gap-2 rounded-full border border-[var(--line)] bg-[var(--nav-bg)] py-2 ps-5 pe-2 backdrop-blur-xl">
           <Link to="/" aria-label={t('nav.home')} className="flex items-center gap-3 rounded-full py-1 text-[var(--text)]" data-testid="link-home">

@@ -295,6 +295,10 @@
 /* Experiment: UI scale. On desktop everything built on rem (type, spacing, radii) renders at 90%,
    which matches the feel of browser zoom 90%. Delete this block to go back to 100%. */
 @media (min-width: 1024px) { html { font-size: 90%; } }
+/* Navbar hides on scroll down and returns on scroll up */
+.site-header { transition: transform .3s var(--ease), visibility 0s; }
+.site-header[data-hidden='true'] { transform: translateY(calc(-100% - 1.5rem)); visibility: hidden; transition: transform .3s var(--ease), visibility 0s linear .3s; }
+@media (prefers-reduced-motion: reduce) { .site-header, .site-header[data-hidden='true'] { transition: none; } }
 .section-y { padding-block: var(--section-y); }
 .section-y-sm { padding-block: var(--section-y-sm); }
 .fs-hero { font-size: var(--fs-hero); }
