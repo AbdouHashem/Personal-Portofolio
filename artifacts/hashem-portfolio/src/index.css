@@ -297,7 +297,7 @@
 @media (min-width: 1024px) { html { font-size: 90%; } }
 /* Key takeaways: single editorial row, no backgrounds or cards */
 .takeaways { display: grid; gap: var(--space-5); grid-template-columns: repeat(4, minmax(0, 1fr)); }
-.takeaways li { padding-block-start: var(--space-3); border-block-start: 2px solid var(--accent-c); font-family: var(--font-display); font-weight: 700; font-size: var(--fs-body); line-height: 1.35; color: var(--text); text-wrap: balance; }
+.takeaways li { padding-block-start: var(--space-3); border-block-start: 1px solid var(--line); font-family: var(--font-display); font-weight: 700; font-size: var(--fs-body); line-height: 1.35; color: var(--text); text-wrap: balance; }
 @media (max-width: 1023px) { .takeaways { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 @media (max-width: 479px) { .takeaways { grid-template-columns: 1fr; gap: var(--space-4); } }
 .section-y { padding-block: var(--section-y); }
