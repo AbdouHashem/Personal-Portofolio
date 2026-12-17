@@ -11,6 +11,8 @@ export interface DecisionItem {
   why: string;
   image?: ProjectImage;
   compare?: { before: ProjectImage; after: ProjectImage; beforeLabel?: string; afterLabel?: string; notes?: CompareNote[] };
+  /** A switcher over several screenshots in one frame; the buttons are the labels. */
+  levels?: { label: string; image: ProjectImage }[];
   tone?: Tone;
 }
 
@@ -22,14 +24,15 @@ interface Props {
 /** One design decision at a time: problem, decision and reason, with an image or a before/after slider. */
 export function Decisions({ items, open }: Props) {
   const [i, setI] = useState(0);
-  const go = (d: 1 | -1) => setI((i + d + items.length) % items.length);
+  const [lv, setLv] = useState(0);
+  const go = (d: 1 | -1) => { setI((i + d + items.length) % items.length); setLv(0); };
   const it = items[i];
 
   return (
     <div className="min-w-0 max-w-full">
       <div className="decision-tabs" role="tablist" aria-label="Design decisions">
         {items.map((d, n) => (
-          <button key={d.title} type="button" role="tab" aria-selected={n === i} className={'decision-tab' + (n === i ? ' is-active' : '')} onClick={() => setI(n)}>
+          <button key={d.title} type="button" role="tab" aria-selected={n === i} className={'decision-tab' + (n === i ? ' is-active' : '')} onClick={() => { setI(n); setLv(0); }}>
             {d.title}
           </button>
         ))}
@@ -44,7 +47,16 @@ export function Decisions({ items, open }: Props) {
           </dl>
         </div>
         <div className="min-w-0">
-          {it.compare ? (
+          {it.levels && (
+            <div className="level-switch" role="group" aria-label="Filter levels">
+              {it.levels.map((l, n) => (
+                <button key={l.label} type="button" aria-pressed={n === lv} className={'decision-tab' + (n === lv ? ' is-active' : '')} onClick={() => setLv(n)}>{l.label}</button>
+              ))}
+            </div>
+          )}
+          {it.levels ? (
+            <LevelFigure image={it.levels[Math.min(lv, it.levels.length - 1)].image} tone={it.tone} open={open} />
+          ) : it.compare ? (
             <CompareSlider {...it.compare} tone={it.tone} aspect="16 / 9" />
           ) : it.image ? (
             <figure>
@@ -65,5 +77,17 @@ export function Decisions({ items, open }: Props) {
         <button type="button" className="ql-arrow" onClick={() => go(1)} aria-label="Next decision"><ChevronRight size={15} strokeWidth={1.75} aria-hidden /></button>
       </div>
     </div>
+  );
+}
+
+function LevelFigure({ image, tone, open }: { image: ProjectImage; tone?: Tone; open: (img: ProjectImage) => void }) {
+  return (
+    <figure>
+      <button type="button" onClick={() => open(image)} className={'figure-btn tone-' + (tone ?? 'paper')} aria-label={'Open image: ' + image.alt}>
+        <img src={image.src} alt={image.alt} width={image.width ?? 1400} height={image.height ?? 713} decoding="async" className="block w-full object-contain" />
+        <span className="figure-zoom" aria-hidden><Maximize2 size={16} /></span>
+      </button>
+      {image.caption && <figcaption className="mt-3 text-center text-sm text-[var(--muted-c)]"><AddText text={image.caption} /></figcaption>}
+    </figure>
   );
 }

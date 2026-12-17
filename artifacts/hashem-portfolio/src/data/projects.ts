@@ -12,6 +12,9 @@ import scaleBefore from '@/assets/insutech/scale-before.webp';
 import scaleAfter from '@/assets/insutech/scale-after.webp';
 import leadFlow from '@/assets/insutech/lead-flow.webp';
 import uiNavigation from '@/assets/insutech/ui-navigation.webp';
+import levels0 from '@/assets/insutech/levels-0.webp';
+import levels1 from '@/assets/insutech/levels-1.webp';
+import levels2 from '@/assets/insutech/levels-2.webp';
 import uiNavigationHero from '@/assets/insutech/ui-navigation-menu.webp';
 import uiProducts from '@/assets/insutech/ui-products.webp';
 import uiProductPage from '@/assets/insutech/ui-product-page.webp';
@@ -414,7 +417,11 @@ export const projects: Project[] = [
                 problem: 'A large catalogue could not fit one fixed path.',
                 decision: 'Use one structure where extra levels appear only when a product line needs them.',
                 why: 'Small lines stay short and large lines can go deeper, so nobody clicks through empty levels.',
-                image: { src: uiProducts, width: 1600, height: 1000, alt: 'A products page filtered by product line', caption: 'Products filtered by product line' },
+                levels: [
+                  { label: 'No filter', image: { src: levels0, width: 1400, height: 713, alt: 'EPS Blocks page: the products are listed directly, with no filter', caption: 'EPS Blocks: a short line shows its products directly' } },
+                  { label: 'One level', image: { src: levels1, width: 1400, height: 713, alt: 'Thermal Insulation page with one row of filter tabs: All, XPS Sheets and EPS Sheets', caption: 'Thermal Insulation: one row of filters' } },
+                  { label: 'Two levels', image: { src: levels2, width: 1400, height: 713, alt: 'Waterproofing page with two rows of filters: product type tabs and a row of sub-type chips', caption: 'Waterproofing: product types, then sub-types' } },
+                ],
                 tone: 'charcoal',
               },
               {

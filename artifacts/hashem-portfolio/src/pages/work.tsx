@@ -20,7 +20,10 @@ function collectImages(p: Project): ProjectImage[] {
     if (b.type === 'image' || b.type === 'fullBleed') out.push(b.image);
     else if (b.type === 'twoUp' || b.type === 'gallery') out.push(...b.images);
     else if (b.type === 'cards' || b.type === 'decisions') {
-      for (const item of b.items) if (item.image) out.push(item.image);
+      for (const item of b.items) {
+        if (item.image) out.push(item.image);
+        if ('levels' in item && item.levels) for (const l of item.levels) out.push(l.image);
+      }
     }
   }
   return out;
