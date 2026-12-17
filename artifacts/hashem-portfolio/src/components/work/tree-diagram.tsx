@@ -41,7 +41,7 @@ function Branch({ node, depth, open, onToggle }: BranchProps) {
 function StaticBranch({ node, depth = 0 }: { node: ProjectTreeNode; depth?: number }) {
   return (
     <li className="min-w-0">
-      <p className="rounded-xl border border-[var(--line)] bg-[var(--card-c)] px-4 py-3 text-sm font-medium leading-relaxed">
+      <p className="tree-node">
         <AddText text={node.label} />
       </p>
       {!!node.children?.length && (
