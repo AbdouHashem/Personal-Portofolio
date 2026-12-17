@@ -22,6 +22,12 @@ export interface DecisionItem {
  */
 const FIT_TO_VIEWPORT = true;
 
+/** Height in the media box that is not the image itself: level switch + caption, so every tab fills the same stage. */
+function extraRem(it: DecisionItem): string {
+  const caption = it.levels ? it.levels[0]?.image.caption : it.image?.caption;
+  return ((it.levels ? 3.5 : 0) + (caption ? 2 : 0)) + 'rem';
+}
+
 function mediaRatio(it: DecisionItem): number {
   const im = it.levels?.[0]?.image ?? it.image;
   if (it.compare) return 16 / 9;
@@ -100,7 +106,7 @@ export function Decisions({ items, open }: Props) {
 
 function DecisionMedia({ it, lv, setLv, open }: { it: DecisionItem; lv: number; setLv: (n: number) => void; open: (img: ProjectImage) => void }) {
   return (
-    <div className={'min-w-0' + (FIT_TO_VIEWPORT ? ' decision-media' : '')} style={FIT_TO_VIEWPORT ? ({ '--ar': mediaRatio(it), '--extra': it.levels ? '56px' : '0px' } as CSSProperties) : undefined}>
+    <div className={'min-w-0' + (FIT_TO_VIEWPORT ? ' decision-media' : '')} style={FIT_TO_VIEWPORT ? ({ '--ar': mediaRatio(it), '--extra': extraRem(it) } as CSSProperties) : undefined}>
       {it.levels && (
         <div className="level-switch" role="group" aria-label="Filter levels">
           {it.levels.map((l, n) => (
