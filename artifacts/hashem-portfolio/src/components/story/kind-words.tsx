@@ -8,7 +8,7 @@ export function KindWords() {
   const { t } = useTranslation();
   return (
     <section id="kind-words" aria-labelledby="kind-words-title" className="border-t border-[var(--line)] bg-[var(--surface)]">
-      <div className="container-site py-[clamp(5rem,10vw,8rem)]">
+      <div className="container-site section-y">
           <SnapRail label={t('story.kindRail')} id="rail-kind-words" stackHeadingOnMobile
             heading={<SectionHead kicker={t('story.kindKicker')} title={t('story.kindTitle')} id="kind-words-title" />}>
             {testimonials.map((item, i) => (

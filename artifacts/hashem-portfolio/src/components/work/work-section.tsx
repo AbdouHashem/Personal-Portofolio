@@ -22,7 +22,7 @@ export function WorkSection({ featuredOnly = false }: { featuredOnly?: boolean }
 
   return (
     <section id="work" tabIndex={-1} aria-labelledby="work-title" className="work-grid border-t border-[var(--line)] bg-[var(--surface)] outline-none">
-      <div className="container-site py-[clamp(5rem,10vw,8.5rem)]">
+      <div className="container-site section-y">
         <div className="grid gap-4 md:grid-cols-12 md:items-center md:gap-8">
           <div className="md:col-span-7">
             <p className="kicker section-eyebrow">{t('work.kicker')}</p>

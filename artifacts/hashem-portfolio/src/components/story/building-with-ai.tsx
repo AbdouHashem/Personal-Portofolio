@@ -9,7 +9,7 @@ export function BuildingWithAi() {
   return (
     <section id="ai" aria-labelledby="ai-title" className="relative overflow-hidden border-t border-[var(--line)] bg-[var(--surface)]">
       <div aria-hidden className="kufic-grid pointer-events-none absolute inset-0" />
-      <div className="container-site relative py-[clamp(5rem,10vw,8rem)]">
+      <div className="container-site relative section-y">
         <SectionHead kicker={t('story.aiKicker')} title={t('story.aiTitle')} id="ai-title" />
         <p className="mt-8 max-w-[58ch] text-lg leading-relaxed text-[var(--soft)]">{aiIntro}</p>
         <ul className="mt-14 grid gap-4 lg:grid-cols-3">

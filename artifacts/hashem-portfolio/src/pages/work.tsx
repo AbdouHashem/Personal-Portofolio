@@ -147,7 +147,7 @@ function CaseStudy({ project }: { project: Project }) {
       )}
 
       <section aria-labelledby="others-title" className="border-t border-[var(--line)] bg-[var(--surface)]">
-        <div className="container-site py-[clamp(4.5rem,9vw,7rem)]">
+        <div className="container-site section-y-sm">
           <div className="flex flex-wrap items-end justify-between gap-6">
             <h2 id="others-title" className="display fs-subsection">{t('case.others')}</h2>
             <Link to="/#work" className="chip" data-testid="link-all-work">{t('case.allWork')}</Link>

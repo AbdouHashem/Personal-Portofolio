@@ -79,7 +79,7 @@ export function Teaching() {
 
   return (
     <section id="teaching" aria-labelledby="teaching-title" className="border-t border-[var(--line)] bg-[var(--bg)]">
-      <div className="container-site py-[clamp(5rem,10vw,8rem)]">
+      <div className="container-site section-y">
         <header data-reveal>
           <div>
             <h2 id="teaching-title" className="display max-w-[18ch] fs-section">{sharingHeader.headline}</h2>

@@ -24,7 +24,7 @@ export function Recognition() {
     <section id="recognition" aria-labelledby="recognition-title"
       className="relative overflow-hidden border-t border-[var(--line)] bg-[var(--surface)]">
       <div aria-hidden className="kufic-grid pointer-events-none absolute inset-0" />
-      <div className="container-site relative py-[clamp(5rem,10vw,8rem)]">
+      <div className="container-site relative section-y">
         <SectionHead kicker="Recognition" title={header.headline} id="recognition-title" />
         <p className="mt-8 max-w-[58ch] text-lg leading-relaxed text-[var(--soft)]">{header.paragraph}</p>
         <ul className="mt-14 grid gap-4 md:grid-cols-2 lg:grid-cols-3">

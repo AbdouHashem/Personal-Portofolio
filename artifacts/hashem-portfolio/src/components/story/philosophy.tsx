@@ -5,7 +5,7 @@ export function Philosophy() {
   const { t } = useTranslation();
   return (
     <section id="philosophy" aria-labelledby="philosophy-title" className="border-t border-[var(--line)] bg-[var(--bg)]">
-      <div className="container-site py-[clamp(5rem,10vw,8rem)]">
+      <div className="container-site section-y">
         <p className="kicker section-eyebrow">{t('story.philoKicker')}</p>
         <div className="mt-8 grid items-center gap-14 lg:grid-cols-[1.35fr_1fr] lg:gap-20">
           <h2 id="philosophy-title" className="display fs-statement">

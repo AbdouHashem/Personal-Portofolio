@@ -8,7 +8,7 @@ export function PhasePlaceholder({ id, phase, index, tone = 'bg' }: Props) {
   return (
     <section id={id} tabIndex={-1} aria-labelledby={id + '-title'}
       className={'border-t border-[var(--line)] outline-none ' + (tone === 'surface' ? 'bg-[var(--surface)]' : 'bg-[var(--bg)]')}>
-      <div className="container-site grid gap-8 py-[clamp(5rem,10vw,8rem)] md:grid-cols-12">
+      <div className="container-site grid gap-8 section-y md:grid-cols-12">
         <div className="md:col-span-4">
           <p className="kicker">{index}</p>
         </div>
