@@ -1,4 +1,4 @@
-import { useState, type CSSProperties } from 'react';
+import { useEffect, useRef, useState, type CSSProperties, type TouchEvent } from 'react';
 import { ChevronLeft, ChevronRight, Maximize2 } from 'lucide-react';
 import type { ProjectImage, Tone } from '@/data/project-types';
 import { AddText } from '@/lib/add-text';
@@ -39,10 +39,32 @@ export function Decisions({ items, open }: Props) {
   const [lv, setLv] = useState(0);
   const go = (d: 1 | -1) => { setI((i + d + items.length) % items.length); setLv(0); };
   const it = items[i];
+  const tabsRef = useRef<HTMLDivElement>(null);
+  const touch = useRef<{ x: number; y: number } | null>(null);
+
+  // Keep the active tab in view when the decision changes by swipe or arrow.
+  useEffect(() => {
+    const box = tabsRef.current;
+    const el = box?.querySelector<HTMLElement>('.is-active');
+    if (box && el) box.scrollTo({ left: el.offsetLeft - (box.clientWidth - el.offsetWidth) / 2, behavior: 'smooth' });
+  }, [i]);
+
+  // Touch: swipe sideways on the card to move between decisions (the before/after slider and tab rows keep their own drag).
+  const onTouchStart = (e: TouchEvent) => {
+    const t = e.touches[0];
+    touch.current = (e.target as HTMLElement).closest('.compare, .level-switch') ? null : { x: t.clientX, y: t.clientY };
+  };
+  const onTouchEnd = (e: TouchEvent) => {
+    const s = touch.current; touch.current = null;
+    if (!s) return;
+    const t = e.changedTouches[0];
+    const dx = t.clientX - s.x, dy = t.clientY - s.y;
+    if (Math.abs(dx) > 56 && Math.abs(dx) > Math.abs(dy) * 1.5) go(dx < 0 ? 1 : -1);
+  };
 
   return (
     <div className="min-w-0 max-w-full">
-      <div className="decision-tabs" role="tablist" aria-label="Design decisions">
+      <div className="decision-tabs" role="tablist" aria-label="Design decisions" ref={tabsRef}>
         {items.map((d, n) => (
           <button key={d.title} type="button" role="tab" aria-selected={n === i} className={'decision-tab' + (n === i ? ' is-active' : '')} onClick={() => { setI(n); setLv(0); }}>
             {d.title}
@@ -50,7 +72,7 @@ export function Decisions({ items, open }: Props) {
         ))}
       </div>
 
-      <div className="decision-card" role="tabpanel">
+      <div className="decision-card" role="tabpanel" onTouchStart={onTouchStart} onTouchEnd={onTouchEnd}>
         <div className="decision-text" key={i}>
           <dl className="grid gap-6 md:grid-cols-3 md:gap-8">
             <div><dt className="kicker">Problem</dt><dd className="mt-1 text-[var(--soft)]"><AddText text={it.problem} /></dd></div>
