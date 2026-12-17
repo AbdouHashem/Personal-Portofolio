@@ -121,9 +121,9 @@ export const projects: Project[] = [
             contained: true,
             items: [
               { title: 'Research', text: 'Conducted stakeholder interviews, identified key challenges, and analyzed competitors.' },
-              { title: 'Concept & IA', text: 'Developed the initial design concept and wireframes, then restructured the information architecture around the company’s business lines.' },
-              { title: 'Client Collaboration', text: 'Presented design proposals through client demos, gathered feedback, and refined the designs accordingly.' },
-              { title: 'Design Handoff', text: 'Handed over the UX deliverables to the UI designer and coordinated with the project manager throughout the design process.' },
+              { title: 'Concept & IA', text: 'Developed the design concept, created wireframes, and restructured the information architecture.' },
+              { title: 'Client Collaboration', text: 'Presented design proposals, gathered client feedback, and refined the designs.' },
+              { title: 'Design Handoff', text: 'Delivered UX designs to the UI designer and coordinated with the project manager.' },
             ],
           },
         ],
