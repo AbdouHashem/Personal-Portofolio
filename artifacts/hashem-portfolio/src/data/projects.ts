@@ -201,6 +201,7 @@ export const projects: Project[] = [
           },
           {
             type: 'list',
+            columns: 2,
             label: 'Key takeaways',
             items: ['Technical documents build trust', 'Limited contact channels', 'Opportunity to showcase export credibility', 'Limited competition in foam packaging'],
           },

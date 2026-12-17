@@ -42,7 +42,7 @@ export interface ProjectTree {
 export type Block =
   | { type: 'heading'; text: string }
   | { type: 'paragraph'; text: string }
-  | { type: 'list'; label?: string; items: string[]; ordered?: boolean }
+  | { type: 'list'; label?: string; items: string[]; ordered?: boolean; /** Two columns, no markers: for short takeaways. */ columns?: 2 }
   | { type: 'chips'; label?: string; items: string[] }
   | { type: 'image'; image: ProjectImage; tone?: Tone }
   | { type: 'decisions'; items: DecisionItem[] }
