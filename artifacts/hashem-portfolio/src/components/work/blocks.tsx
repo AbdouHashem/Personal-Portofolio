@@ -40,16 +40,19 @@ export function BlockView({ block, open }: { block: Block; open: OpenImage }) {
     case 'list': {
       const Tag = block.ordered ? 'ol' : 'ul';
       return (
-        <Tag className="grid max-w-[64ch] gap-px overflow-hidden rounded-[var(--radius)] border border-[var(--line)] bg-[var(--line)]">
-          {block.items.map((it, i) => (
-            <li key={i} className="flex gap-5 bg-[var(--card-c)] px-5 py-4">
-              <span className="mt-[.55em] shrink-0 text-sm font-semibold tabular-nums text-[var(--accent-c)]" aria-hidden>
-                {block.ordered ? String(i + 1).padStart(2, '0') : <span className="block size-1.5 translate-y-1 bg-[var(--accent-c)]" />}
-              </span>
-              <span><AddText text={it} /></span>
-            </li>
-          ))}
-        </Tag>
+        <div>
+          {block.label && <p className="kicker mb-4"><AddText text={block.label} /></p>}
+          <Tag className="grid max-w-[64ch] gap-px overflow-hidden rounded-[var(--radius)] border border-[var(--line)] bg-[var(--line)]">
+            {block.items.map((it, i) => (
+              <li key={i} className="flex gap-5 bg-[var(--card-c)] px-5 py-4">
+                <span className="mt-[.55em] shrink-0 text-sm font-semibold tabular-nums text-[var(--accent-c)]" aria-hidden>
+                  {block.ordered ? String(i + 1).padStart(2, '0') : <span className="block size-1.5 translate-y-1 bg-[var(--accent-c)]" />}
+                </span>
+                <span><AddText text={it} /></span>
+              </li>
+            ))}
+          </Tag>
+        </div>
       );
     }
     case 'chips':
@@ -57,13 +60,6 @@ export function BlockView({ block, open }: { block: Block; open: OpenImage }) {
         <div>
           {block.label && <p className="mb-3 text-sm text-[var(--muted-c)]"><AddText text={block.label} /></p>}
           <ul className="flex flex-wrap gap-2">{block.items.map((c) => <li key={c} className="chip"><AddText text={c} /></li>)}</ul>
-        </div>
-      );
-    case 'takeaways':
-      return (
-        <div className="takeaways-box">
-          {block.label && <p className="kicker"><AddText text={block.label} /></p>}
-          <ul className="takeaways">{block.items.map((c) => <li key={c}><AddText text={c} /></li>)}</ul>
         </div>
       );
     case 'image':
