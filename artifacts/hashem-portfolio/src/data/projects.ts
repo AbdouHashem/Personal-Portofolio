@@ -411,11 +411,11 @@ export const projects: Project[] = [
                 decision: 'Show business lines, product lines and products together in one mega menu.',
                 why: 'Users see what exists before they commit to a click.',
                 compare: {
-                  before: { src: compareBefore, width: 1152, height: 864, alt: 'The old Insutech homepage with a plain navigation bar' },
-                  after: { src: compareAfter, width: 1152, height: 864, alt: 'The new Insutech homepage with the mega menu open' },
+                  before: { src: compareBefore, width: 1370, height: 800, alt: 'Laptop showing the old Insutech homepage with a nested dropdown list under Products' },
+                  after: { src: compareAfter, width: 1370, height: 800, alt: 'Laptop showing the new Insutech homepage with the mega menu open' },
                   notes: [
-                    { side: 'before', x: 38, y: 19, title: 'Complex navigation' },
-                    { side: 'after', x: 54, y: 37, title: 'Clear mega menu based on business lines' },
+                    { side: 'before', x: 41, y: 30, title: 'Unclear dropdown', text: 'A nested dropdown list made it hard to see what the catalogue held.' },
+                    { side: 'after', x: 60, y: 46, title: 'Clearer entry point', text: 'Business lines, product lines and products sit together in one mega menu, so visitors see what exists before they click.' },
                   ],
                 },
                 tone: 'charcoal',
