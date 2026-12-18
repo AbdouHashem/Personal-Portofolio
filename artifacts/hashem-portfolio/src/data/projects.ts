@@ -477,8 +477,9 @@ export const projects: Project[] = [
             ],
           },
           { type: 'callout', label: 'Key takeaway', text: 'Complexity doesn’t need to be removed. It needs to be organized around meaningful user journeys.' },
-          { type: 'callout', compact: true, label: 'Read with care', text: 'No post-launch metrics are reported here, and the client later changed the visual design and animations, so the live site looks different from these designs.' },
-          { type: 'paragraph', text: 'Insutech · Website Revamping · 2026' },
+          // Hidden for now, restore when needed:
+          // { type: 'callout', compact: true, label: 'Read with care', text: 'No post-launch metrics are reported here, and the client later changed the visual design and animations, so the live site looks different from these designs.' },
+          // { type: 'paragraph', text: 'Insutech · Website Revamping · 2026' },
         ],
       },
     ],
