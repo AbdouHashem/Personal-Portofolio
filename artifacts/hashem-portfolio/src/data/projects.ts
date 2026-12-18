@@ -419,9 +419,9 @@ export const projects: Project[] = [
                 decision: 'Use one structure where extra levels appear only when a product line needs them.',
                 why: 'Small lines stay short and large lines can go deeper, so nobody clicks through empty levels.',
                 levels: [
-                  { label: 'No filter', image: { src: levels0, width: 1400, height: 713, alt: 'EPS Blocks page: the products are listed directly, with no filter', caption: 'EPS Blocks: a short line shows its products directly' } },
-                  { label: 'One level', image: { src: levels1, width: 1400, height: 713, alt: 'Thermal Insulation page with one row of filter tabs: All, XPS Sheets and EPS Sheets', caption: 'Thermal Insulation: one row of filters' } },
-                  { label: 'Two levels', image: { src: levels2, width: 1400, height: 713, alt: 'Waterproofing page with two rows of filters: product type tabs and a row of sub-type chips', caption: 'Waterproofing: product types, then sub-types' } },
+                  { label: 'No filter', image: { src: levels0, width: 1370, height: 800, alt: 'Laptop showing the EPS Blocks page: the products are listed directly, with no filter', caption: 'EPS Blocks: a short line shows its products directly' } },
+                  { label: 'One level', image: { src: levels1, width: 1370, height: 800, alt: 'Laptop showing the Thermal Insulation page with one row of filter tabs: All, XPS Sheets and EPS Sheets', caption: 'Thermal Insulation: one row of filters' } },
+                  { label: 'Two levels', image: { src: levels2, width: 1370, height: 800, alt: 'Laptop showing the Waterproofing page with two rows of filters: product type tabs and a row of sub-type chips', caption: 'Waterproofing: product types, then sub-types' } },
                 ],
                 tone: 'charcoal',
               },
