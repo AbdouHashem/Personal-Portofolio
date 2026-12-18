@@ -31,8 +31,6 @@ import logoAfico from '@/assets/insutech/competitors/afico.webp';
 import logoRockal from '@/assets/insutech/competitors/rockal.webp';
 import logoChemaFoam from '@/assets/insutech/competitors/chema-foam.webp';
 import raseedCover from '@/assets/raseed/cover-phones.webp';
-import raseedSurvey1 from '@/assets/raseed/survey-1.webp';
-import raseedSurvey2 from '@/assets/raseed/survey-2.webp';
 import raseedLogin from '@/assets/raseed/ui-login.webp';
 import raseedHome from '@/assets/raseed/ui-home-password.webp';
 import raseedLocation from '@/assets/raseed/ui-location.webp';
@@ -542,8 +540,26 @@ export const projects: Project[] = [
             { value: '86%', label: 'say the daily and monthly calendar makes tracking easy' },
             { value: '43%', label: 'say notifications do not appear at the right time' },
           ] },
-          { type: 'image', image: { src: raseedSurvey1, width: 1728, height: 745, alt: 'Survey charts on login method, attendance and request challenges, and the calendar', caption: 'Login method, challenges with attendance and requests, calendar usefulness (7 responses).' }, tone: 'surface' },
-          { type: 'image', image: { src: raseedSurvey2, width: 1728, height: 745, alt: 'Survey charts on check-in ease, notification timing and effectiveness, and login ease', caption: 'Check-in ease, notification timing and effectiveness, login ease (7 responses).' }, tone: 'surface' },
+          { type: 'survey', total: 7, caption: 'Login method, challenges with attendance and requests, calendar usefulness (7 responses).', items: [
+            { question: 'Which method do you rely on most to log in to the app?', kind: 'choice', options: [
+              { label: 'Fingerprint (quick login)', count: 5 }, { label: 'Email and password', count: 1 }, { label: 'Both', count: 1 } ] },
+            { question: 'Did you face any challenges using the attendance feature (clock in)?', kind: 'choice', options: [
+              { label: 'I have not used the feature before', count: 4 }, { label: 'No', count: 2 }, { label: 'Yes', count: 1 } ] },
+            { question: 'Did you face any challenges when submitting requests?', kind: 'choice', options: [
+              { label: 'No', count: 5 }, { label: 'Yes', count: 1 }, { label: 'The feature is disabled (creating requests)', count: 1 } ] },
+            { question: 'Does the daily and monthly calendar let you track your status easily?', kind: 'choice', options: [
+              { label: 'Yes', count: 6 }, { label: 'No', count: 1 } ] },
+          ] },
+          { type: 'survey', total: 7, caption: 'Check-in ease, notification timing and effectiveness, login ease (7 responses).', items: [
+            { question: 'How easy is it to use the attendance feature (check-in, check-out)?', kind: 'scale', options: [
+              { label: '1', count: 0 }, { label: '2', count: 1 }, { label: '3', count: 0 }, { label: '4', count: 0 }, { label: '5', count: 6 } ] },
+            { question: 'Do notifications appear at the right time?', kind: 'choice', options: [
+              { label: 'Yes', count: 4 }, { label: 'No', count: 3 } ] },
+            { question: 'How effective is the notification system in alerting you?', kind: 'scale', options: [
+              { label: '1', count: 1 }, { label: '2', count: 1 }, { label: '3', count: 2 }, { label: '4', count: 0 }, { label: '5', count: 3 } ] },
+            { question: 'How easy is it to log in with your preferred method?', kind: 'scale', options: [
+              { label: '1', count: 0 }, { label: '2', count: 0 }, { label: '3', count: 0 }, { label: '4', count: 1 }, { label: '5', count: 6 } ] },
+          ] },
           { type: 'paragraph', text: 'Open answers added detail the charts could not: the location sometimes showed a different city from where the user was, the process occasionally failed on the first try, leave requests were missing from the app, and people wanted landscape mode on tablets.' },
         ],
       },

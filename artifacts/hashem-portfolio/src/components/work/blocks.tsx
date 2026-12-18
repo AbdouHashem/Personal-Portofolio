@@ -5,6 +5,7 @@ import { AddText } from '@/lib/add-text';
 import { TreeDiagram } from './tree-diagram';
 import { CompareSlider } from './compare-slider';
 import { Decisions } from './decisions';
+import { SurveyCards } from './survey-cards';
 
 export type OpenImage = (img: ProjectImage) => void;
 
@@ -125,9 +126,11 @@ export function BlockView({ block, open }: { block: Block; open: OpenImage }) {
           ))}
         </ul>
       );
+    case 'survey':
+      return <SurveyCards total={block.total} items={block.items} caption={block.caption} />;
     case 'numbers':
       return (
-        <dl className={'grid gap-px overflow-hidden rounded-[var(--radius)] border border-[var(--line)] bg-[var(--line)] sm:grid-cols-3 ' + (block.items.length === 3 ? 'grid-cols-1' : 'grid-cols-2')}>
+        <dl className={'grid gap-px overflow-hidden rounded-[var(--radius)] border border-[var(--line)] bg-[var(--line)] ' + (block.items.length === 3 ? 'grid-cols-1 sm:grid-cols-3' : block.items.length === 4 ? 'grid-cols-2 lg:grid-cols-4' : 'grid-cols-2 sm:grid-cols-3')}>
           {block.items.map((n, i) => (
             <div key={i} className="flex flex-col-reverse justify-end bg-[var(--bg)] p-6 md:p-8">
               {n.text && <dd className="mt-1 text-sm text-[var(--muted-c)]"><AddText text={n.text} /></dd>}

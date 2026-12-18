@@ -790,3 +790,14 @@ a.social-circle:hover { transform: translateY(-2px); }
 .decision-pager { position: static; margin: 1rem auto 0; inline-size: fit-content; }
 @keyframes decision-in { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: none; } }
 @media (prefers-reduced-motion: reduce) { .decision-card { animation: none; } .decision-tab { transition: none; } }
+
+/* Survey result cards */
+.survey-track { margin-top: var(--space-2); block-size: 0.5rem; border-radius: var(--r-pill); background: var(--line); overflow: hidden; }
+.survey-fill { block-size: 100%; inline-size: 100%; border-radius: inherit; background: color-mix(in srgb, var(--soft) 35%, transparent); }
+.survey-fill.is-top { background: var(--accent-c); }
+.survey-scale { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: var(--space-3); align-items: end; }
+.survey-col { display: grid; grid-template-rows: auto 6.5rem auto; justify-items: center; gap: var(--space-2); }
+.survey-col-value { font-weight: 600; }
+.survey-col-bar { inline-size: 100%; block-size: 100%; display: flex; align-items: flex-end; border-radius: var(--r-sm) var(--r-sm) 0 0; background: color-mix(in srgb, var(--line) 45%, transparent); overflow: hidden; }
+.survey-col-bar .survey-fill { inline-size: 100%; border-radius: var(--r-sm) var(--r-sm) 0 0; min-block-size: 0; }
+.survey-col-label { color: var(--muted-c); font-size: var(--fs-caption); }
