@@ -473,10 +473,11 @@ a.social-circle:hover { transform: translateY(-2px); }
 /* Level switch: stacked in the side space next to the image on wider screens */
 .decision-media.has-side { --switch-h: 3.5rem; }
 @media (min-width: 768px) {
-  .decision-media.has-side { --switch-h: 0rem; --side: 10.5rem; }
-  .decision-levels { display: grid; grid-template-columns: 9rem minmax(0, 1fr); column-gap: var(--space-6); align-items: start; }
-  .decision-levels .level-switch { flex-direction: column; flex-wrap: nowrap; margin-bottom: 0; }
-  .decision-levels .decision-tab { text-align: center; }
+  /* The mockup stays centred in the card; the pills hang in the free space to its left. */
+  .decision-media.has-side { --switch-h: 0rem; max-width: min(max(32rem, calc((var(--stage-h) - var(--extra, 0px)) * var(--ar, 1.78))), calc(100% - 17rem)); }
+  .decision-levels { position: relative; }
+  .decision-levels .level-switch { position: absolute; top: 0; right: calc(100% + var(--space-4)); width: 7.5rem; flex-direction: column; flex-wrap: nowrap; margin-bottom: 0; }
+  .decision-levels .decision-tab { text-align: center; padding-inline: var(--space-2); }
 }
 .figure-btn.tone-navy { background: var(--tone-navy); padding: 0; } /* artwork with its own backdrop fills the frame edge to edge */
 .tone-accent { background: var(--accent-surface); }
