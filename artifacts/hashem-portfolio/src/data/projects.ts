@@ -504,7 +504,7 @@ export const projects: Project[] = [
     summary: 'Redesigning a mobile attendance app for a Saudi software company, guided by user feedback.',
     description: 'How I made a staff attendance app clearer, faster and easier to trust',
     categories: ['Mobile app', 'UX research', 'HR tech'],
-    cover: { src: raseedCover, alt: 'Raseed app screens: home, attendance log and new request', fit: 'cover', tone: 'charcoal' },
+    cover: { src: raseedCover, alt: 'Three Raseed app screens: home, attendance log and new request', fit: 'cover', tone: 'charcoal' },
     meta: {
       company: 'World of System & Software',
       role: 'UX/UI Designer [ADD: confirm role]',
