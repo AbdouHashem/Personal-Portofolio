@@ -760,7 +760,8 @@ a.social-circle:hover { transform: translateY(-2px); }
 .compare-note-text { font-size: var(--fs-micro); opacity: .85; }
 .compare-notes-list { display: none; margin-top: var(--space-3); gap: var(--space-1); font-size: var(--fs-caption); color: var(--muted-c); }
 @keyframes compare-pulse { 0% { box-shadow: 0 0 0 0 rgb(105 188 204 / .6); } 100% { box-shadow: 0 0 0 12px rgb(105 188 204 / 0); } }
-@media (max-width: 640px) { .compare-note-card { display: none; } }
+/* Phones: pins hidden for now (their note cards don't fit); remove this rule to bring them back */
+@media (max-width: 640px) { .compare-note { display: none; } }
 @media (prefers-reduced-motion: reduce) { .compare-dot { animation: none; } .compare-note { transition: none; } }
 
 /* Design decisions: tabs, one card at a time, pager */
