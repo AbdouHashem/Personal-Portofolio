@@ -760,7 +760,7 @@ a.social-circle:hover { transform: translateY(-2px); }
 .compare-note-text { font-size: var(--fs-micro); opacity: .85; }
 .compare-notes-list { display: none; margin-top: var(--space-3); gap: var(--space-1); font-size: var(--fs-caption); color: var(--muted-c); }
 @keyframes compare-pulse { 0% { box-shadow: 0 0 0 0 rgb(105 188 204 / .6); } 100% { box-shadow: 0 0 0 12px rgb(105 188 204 / 0); } }
-@media (max-width: 640px) { .compare-note-card { display: none; } .compare-notes-list { display: grid; } }
+@media (max-width: 640px) { .compare-note-card { display: none; } }
 @media (prefers-reduced-motion: reduce) { .compare-dot { animation: none; } .compare-note { transition: none; } }
 
 /* Design decisions: tabs, one card at a time, pager */
@@ -777,6 +777,10 @@ a.social-circle:hover { transform: translateY(-2px); }
   .decision-text { display: grid; }
   .decision-text-slot { grid-area: 1 / 1; display: grid; }
   .decision-text-slot:not(.is-active) { display: grid; visibility: hidden; }
+}
+/* Phones: let the mockup run closer to the card edges so it reads larger */
+@media (max-width: 767px) {
+  .decision-media { margin-inline: calc(-1 * var(--space-4)); width: calc(100% + 2 * var(--space-4)); max-width: none; }
 }
 .decision-stage { display: grid; min-inline-size: 0; }
 .decision-slot { grid-area: 1 / 1; align-self: start; min-inline-size: 0; visibility: hidden; pointer-events: none; }
