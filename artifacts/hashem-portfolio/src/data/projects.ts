@@ -421,10 +421,10 @@ export const projects: Project[] = [
                 tone: 'charcoal',
               },
               {
-                title: 'Optional levels',
-                problem: 'A large catalogue could not fit one fixed path.',
-                decision: 'Use one structure where extra levels appear only when a product line needs them.',
-                why: 'Small lines stay short and large lines can go deeper, so nobody clicks through empty levels.',
+                title: 'Dynamic filtering',
+                problem: 'Product lines varied in complexity: some had categories and subcategories, while others had neither.',
+                decision: 'Introduce dynamic filtering with zero, one, or two levels based on each product line’s structure.',
+                why: 'Keep browsing simple, reuse the same UI components, and make product classification easy to manage from the dashboard.',
                 levels: [
                   { label: 'No filter', image: { src: levels0, width: 1370, height: 800, alt: 'Laptop showing the EPS Blocks page: the products are listed directly, with no filter', caption: 'EPS Blocks: a short line shows its products directly' } },
                   { label: 'One level', image: { src: levels1, width: 1370, height: 800, alt: 'Laptop showing the Thermal Insulation page with one row of filter tabs: All, XPS Sheets and EPS Sheets', caption: 'Thermal Insulation: one row of filters' } },

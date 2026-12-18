@@ -79,12 +79,14 @@ export function Decisions({ items, open }: Props) {
       </div>
 
       <div className="decision-card" role="tabpanel" onTouchStart={onTouchStart} onTouchEnd={onTouchEnd}>
-        <div className="decision-text" key={i}>
-          <dl className="grid gap-6 md:grid-cols-3 md:gap-8">
-            <div><dt className="kicker">Problem</dt><dd className="mt-1 text-[var(--soft)]"><AddText text={it.problem} /></dd></div>
-            <div><dt className="kicker">Decision</dt><dd className="mt-1 text-[var(--soft)]"><AddText text={it.decision} /></dd></div>
-            <div><dt className="kicker">Why</dt><dd className="mt-1 text-[var(--soft)]"><AddText text={it.why} /></dd></div>
-          </dl>
+        <div className="decision-text">
+          {items.map((d, n) => (
+            <dl key={d.title} className={'decision-text-slot grid gap-6 md:grid-cols-3 md:gap-8' + (n === i ? ' is-active' : '')} aria-hidden={n !== i}>
+              <div><dt className="kicker">Problem</dt><dd className="mt-1 text-[var(--soft)]"><AddText text={d.problem} /></dd></div>
+              <div><dt className="kicker">Decision</dt><dd className="mt-1 text-[var(--soft)]"><AddText text={d.decision} /></dd></div>
+              <div><dt className="kicker">Why</dt><dd className="mt-1 text-[var(--soft)]"><AddText text={d.why} /></dd></div>
+            </dl>
+          ))}
         </div>
         <div className="decision-stage">
           {items.map((d, n) => (
