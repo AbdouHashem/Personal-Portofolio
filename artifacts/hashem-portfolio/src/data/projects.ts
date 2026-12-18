@@ -467,11 +467,10 @@ export const projects: Project[] = [
           {
             type: 'cards',
             plain: true,
-            columns: 4,
+            columns: 3,
             contained: true,
             items: [
               { title: 'Earlier user validation', text: 'Validate the information architecture through card sorting, tree testing, and task-based testing.' },
-              { title: 'Product–solution relationships', text: 'Strengthen content relationships to enable contextual cross-navigation.' },
               { title: 'Success metrics', text: 'Define measurable success criteria before launch, focusing on navigation, product discovery, and enquiry conversion.' },
               { title: 'Product search', text: 'Direct product search was proposed but deferred due to database limitations and the current project scope.' },
             ],
