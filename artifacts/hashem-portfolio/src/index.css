@@ -758,9 +758,18 @@ a.social-circle:hover { transform: translateY(-2px); }
 .compare-pin:hover .compare-dot, .compare-pin[aria-expanded="true"] .compare-dot { animation-play-state: paused; }
 .compare-pin:focus-visible { outline: 2px solid var(--accent-c); outline-offset: 4px; border-radius: var(--r-pill); }
 .compare-note-text { font-size: var(--fs-micro); opacity: .85; }
-.compare-notes-list { display: none; margin-top: var(--space-3); gap: var(--space-1); font-size: var(--fs-caption); color: var(--muted-c); }
+.compare-note-panel { display: none; }
 @keyframes compare-pulse { 0% { box-shadow: 0 0 0 0 rgb(105 188 204 / .6); } 100% { box-shadow: 0 0 0 12px rgb(105 188 204 / 0); } }
-@media (max-width: 640px) { .compare-note-card { display: none; } }
+@media (max-width: 640px) {
+  .compare-note-card { display: none; }
+  /* Selected pin: solid white dot so it reads as the owner of the note below */
+  .compare-note.is-selected .compare-dot { background: #fff; border-color: var(--accent-c); animation: none; }
+  /* All notes share one grid cell so the panel keeps the height of the longest and nothing jumps */
+  .compare-note-panel { display: grid; margin-top: var(--space-3); }
+  .compare-note-panel-item { grid-area: 1 / 1; display: grid; align-content: start; gap: var(--space-1); padding: var(--space-3) var(--space-4); border: 1px solid var(--line); border-radius: var(--r-md); background: var(--bg); visibility: hidden; font-size: var(--fs-caption); color: var(--soft); }
+  .compare-note-panel-item.is-active { visibility: inherit; }
+  .compare-note-panel-item strong { color: var(--fg); font-weight: 600; font-size: var(--fs-body); }
+}
 @media (prefers-reduced-motion: reduce) { .compare-dot { animation: none; } .compare-note { transition: none; } }
 
 /* Design decisions: tabs, one card at a time, pager */

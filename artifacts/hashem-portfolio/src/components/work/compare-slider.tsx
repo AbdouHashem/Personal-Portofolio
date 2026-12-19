@@ -29,6 +29,8 @@ export function CompareSlider({ before, after, beforeLabel = 'Before', afterLabe
   const box = useRef<HTMLDivElement>(null);
   const [pos, setPos] = useState(50);
   const [openNote, setOpenNote] = useState<number | null>(null);
+  /** Phones show the selected note in a panel under the image instead of a card over it. Starts on the first note. */
+  const [sel, setSel] = useState(0);
 
   const moveTo = useCallback((clientX: number) => {
     const el = box.current;
@@ -58,10 +60,10 @@ export function CompareSlider({ before, after, beforeLabel = 'Before', afterLabe
         {notes.map((n, i) => {
           const visible = n.side === 'before' ? n.x < pos : n.x > pos;
           return (
-            <div key={i} className={'compare-note compare-note-' + n.side + (visible ? '' : ' is-hidden')} style={{ left: `${n.x}%`, top: `${n.y}%` }}
+            <div key={i} className={'compare-note compare-note-' + n.side + (visible ? '' : ' is-hidden') + (sel === i ? ' is-selected' : '')} style={{ left: `${n.x}%`, top: `${n.y}%` }}
               onPointerDown={(e) => e.stopPropagation()}>
               <button type="button" className="compare-pin" aria-expanded={openNote === i} tabIndex={visible ? 0 : -1}
-                onClick={() => setOpenNote(openNote === i ? null : i)}>
+                onClick={() => { setOpenNote(openNote === i ? null : i); setSel(i); }}>
                 <span className="compare-dot" aria-hidden />
                 <span className="compare-note-card">
                   <strong>{n.title}</strong>
@@ -82,11 +84,15 @@ export function CompareSlider({ before, after, beforeLabel = 'Before', afterLabe
         />
       </div>
       {notes.length > 0 && (
-        <ul className="compare-notes-list">
+        <div className="compare-note-panel" aria-live="polite">
           {notes.map((n, i) => (
-            <li key={i}><span className="kicker">{n.side === 'before' ? beforeLabel : afterLabel}</span> {n.title}{n.text ? `: ${n.text}` : ''}</li>
+            <div key={i} className={'compare-note-panel-item' + (sel === i ? ' is-active' : '')} aria-hidden={sel !== i}>
+              <span className="kicker">{n.side === 'before' ? beforeLabel : afterLabel}</span>
+              <strong>{n.title}</strong>
+              {n.text && <span>{n.text}</span>}
+            </div>
           ))}
-        </ul>
+        </div>
       )}
       {caption && <figcaption className="mt-3 text-center text-sm text-[var(--muted-c)]"><AddText text={caption} /></figcaption>}
     </figure>
