@@ -1,5 +1,6 @@
-import { useCallback, useRef, useState } from 'react';
-import { ChevronsLeftRight } from 'lucide-react';
+import { useCallback, useEffect, useRef, useState } from 'react';
+import { createPortal } from 'react-dom';
+import { ChevronsLeftRight, Maximize2, X } from 'lucide-react';
 import type { ProjectImage, Tone } from '@/data/project-types';
 import { AddText } from '@/lib/add-text';
 
@@ -22,15 +23,19 @@ interface Props {
   notes?: CompareNote[];
   /** CSS aspect-ratio for the frame, such as '16 / 9'. The images are cropped to fit. Defaults to the After image's shape. */
   aspect?: string;
+  /** Show the expand button. Off inside the expanded view itself. */
+  expandable?: boolean;
 }
 
 /** Before / after comparison. Drag the handle, click anywhere, or use the arrow keys on the slider. */
-export function CompareSlider({ before, after, beforeLabel = 'Before', afterLabel = 'After', caption, tone = 'paper', notes = [], aspect }: Props) {
+export function CompareSlider({ before, after, beforeLabel = 'Before', afterLabel = 'After', caption, tone = 'paper', notes = [], aspect, expandable = true }: Props) {
   const box = useRef<HTMLDivElement>(null);
   const [pos, setPos] = useState(50);
   const [openNote, setOpenNote] = useState<number | null>(null);
   /** Phones show the selected note in a panel under the image instead of a card over it. Starts on the first note. */
   const [sel, setSel] = useState(0);
+  const [expanded, setExpanded] = useState(false);
+  const expandBtn = useRef<HTMLButtonElement>(null);
 
   const moveTo = useCallback((clientX: number) => {
     const el = box.current;
@@ -73,6 +78,12 @@ export function CompareSlider({ before, after, beforeLabel = 'Before', afterLabe
             </div>
           );
         })}
+        {expandable && (
+          <button ref={expandBtn} type="button" className="compare-expand" aria-label={`Expand ${beforeLabel} and ${afterLabel} comparison`}
+            onPointerDown={(e) => e.stopPropagation()} onClick={() => setExpanded(true)}>
+            <Maximize2 size={16} aria-hidden />
+          </button>
+        )}
         <div className="compare-line" style={{ left: `${pos}%` }} aria-hidden>
           <span className="compare-knob"><ChevronsLeftRight size={18} /></span>
         </div>
@@ -95,6 +106,39 @@ export function CompareSlider({ before, after, beforeLabel = 'Before', afterLabe
         </div>
       )}
       {caption && <figcaption className="mt-3 text-center text-sm text-[var(--muted-c)]"><AddText text={caption} /></figcaption>}
+      {expanded && (
+        <CompareModal onClose={() => { setExpanded(false); expandBtn.current?.focus({ preventScroll: true }); }}
+          before={before} after={after} beforeLabel={beforeLabel} afterLabel={afterLabel} caption={caption} tone={tone} notes={notes} />
+      )}
     </figure>
+  );
+}
+
+/** Full-screen view of the same slider (uncropped, with its notes). Esc or the close button returns. */
+function CompareModal({ onClose, ...props }: Omit<Props, 'aspect' | 'expandable'> & { onClose: () => void }) {
+  const closeRef = useRef<HTMLButtonElement>(null);
+  const w = props.after.width ?? 1600;
+  const h = props.after.height ?? 900;
+  useEffect(() => {
+    const prevOverflow = document.body.style.overflow;
+    document.body.style.overflow = 'hidden';
+    closeRef.current?.focus();
+    const onKey = (e: KeyboardEvent) => { if (e.key === 'Escape') { e.preventDefault(); onClose(); } };
+    document.addEventListener('keydown', onKey);
+    return () => { document.removeEventListener('keydown', onKey); document.body.style.overflow = prevOverflow; };
+  }, [onClose]);
+  return createPortal(
+    <div role="dialog" aria-modal="true" aria-label="Before and after comparison" className="lightbox compare-modal"
+      onClick={(e) => { if (e.target === e.currentTarget) onClose(); }}>
+      <div className="flex items-center justify-end px-[clamp(1rem,3vw,2rem)] pt-4">
+        <button ref={closeRef} type="button" className="lb-btn" onClick={onClose} aria-label="Close"><X size={20} aria-hidden /></button>
+      </div>
+      <div className="compare-modal-body" onClick={(e) => { if (e.target === e.currentTarget) onClose(); }}>
+        <div className="compare-modal-frame" style={{ ['--ar' as string]: w / h }}>
+          <CompareSlider {...props} expandable={false} />
+        </div>
+      </div>
+    </div>,
+    document.body,
   );
 }
