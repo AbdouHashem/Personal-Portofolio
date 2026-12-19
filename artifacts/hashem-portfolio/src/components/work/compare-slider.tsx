@@ -81,7 +81,7 @@ export function CompareSlider({ before, after, beforeLabel = 'Before', afterLabe
         {expandable && (
           <button ref={expandBtn} type="button" className="compare-expand" aria-label={`Expand ${beforeLabel} and ${afterLabel} comparison`}
             onPointerDown={(e) => e.stopPropagation()} onClick={() => setExpanded(true)}>
-            <Maximize2 size={16} aria-hidden />
+            <Maximize2 size={14} aria-hidden />
           </button>
         )}
         <div className="compare-line" style={{ left: `${pos}%` }} aria-hidden>

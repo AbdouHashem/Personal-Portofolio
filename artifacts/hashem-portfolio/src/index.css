@@ -569,9 +569,8 @@ a.social-circle:hover { transform: translateY(-2px); }
   opacity: 0; transform: scale(.85); transition: opacity .3s var(--ease), transform .3s var(--ease);
 }
 .figure-btn:hover .figure-zoom, .figure-btn:focus-visible .figure-zoom, .case-cover:hover .figure-zoom, .case-cover:focus-visible .figure-zoom, .ql-card:hover .figure-zoom, .ql-card:focus-visible .figure-zoom { opacity: 1; transform: none; }
-/* Same expand affordance on every viewable image (and the before/after slider): always visible, bottom-right corner */
-.figure-btn .figure-zoom, .case-cover .figure-zoom { inset-block-start: auto; inset-block-end: .75rem; opacity: 1; transform: none; }
-.figure-btn:hover .figure-zoom, .case-cover:hover .figure-zoom { transform: scale(1.08); }
+/* Touch screens: the whole image is the tap target, so no expand icon (it only covered the content) */
+@media (hover: none) { .figure-btn .figure-zoom, .case-cover .figure-zoom { display: none; } }
 .figure-btn:focus-visible, .case-cover:focus-visible { border-radius: var(--r-lg); }
 .full-bleed { inline-size: var(--viewport-inline-size, 100%); margin-inline-start: calc(50% - var(--viewport-inline-size, 100%) / 2); }
 .callout { border-radius: var(--radius); border: 1px solid var(--line); background: var(--card-c); color: var(--text); padding: clamp(1.5rem, 4vw, 2.75rem); }
@@ -768,9 +767,12 @@ a.social-circle:hover { transform: translateY(-2px); }
 .compare-note-text { font-size: var(--fs-micro); opacity: .85; }
 .compare-expand {
   position: absolute; z-index: 3; inset-block-end: .75rem; inset-inline-end: .75rem; display: grid; place-items: center;
-  inline-size: 2.25rem; block-size: 2.25rem; border-radius: var(--r-pill); border: 0; cursor: pointer;
-  background: var(--accent-surface); color: var(--on-accent-surface); transition: transform .2s var(--ease);
+  inline-size: 1.75rem; block-size: 1.75rem; border-radius: var(--r-pill); border: 0; cursor: pointer; padding: 0;
+  background: color-mix(in srgb, var(--accent-surface) 82%, transparent); color: var(--on-accent-surface); transition: transform .2s var(--ease), opacity .2s var(--ease);
 }
+.compare-expand::after { content: ""; position: absolute; inset: -.5rem; } /* 44px touch target around the small icon */
+/* Mouse: shown on hover/focus. Touch: always visible, because tapping the image moves the slider */
+@media (hover: hover) { .compare-expand { opacity: 0; } .compare:hover .compare-expand, .compare-expand:focus-visible { opacity: 1; } }
 .compare-expand:hover { transform: scale(1.08); }
 .compare-expand:focus-visible { outline: 2px solid var(--accent-c); outline-offset: 3px; }
 .compare-modal-body { flex: 1; min-block-size: 0; overflow: auto; display: grid; place-items: center; padding: var(--space-4) clamp(1rem, 4vw, 3rem) var(--space-6); }
