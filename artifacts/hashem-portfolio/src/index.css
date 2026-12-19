@@ -829,3 +829,11 @@ a.social-circle:hover { transform: translateY(-2px); }
 .survey-col-bar { inline-size: 100%; block-size: 100%; display: flex; align-items: flex-end; border-radius: var(--r-sm) var(--r-sm) 0 0; background: color-mix(in srgb, var(--line) 45%, transparent); overflow: hidden; }
 .survey-col-bar .survey-fill { inline-size: 100%; border-radius: var(--r-sm) var(--r-sm) 0 0; min-block-size: 0; }
 .survey-col-label { color: var(--muted-c); font-size: var(--fs-caption); }
+
+/* Keep Rasd subheadings close to their copy while preserving space around figures. */
+[data-testid="page-project-raseed-attendance-app-redesign"] section > .grid:has(> h3) {
+  row-gap: 1rem;
+  & > :not(h3) + :not(p) {
+    margin-block-start: 1.5rem;
+  }
+}

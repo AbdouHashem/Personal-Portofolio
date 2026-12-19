@@ -519,9 +519,8 @@ export const projects: Project[] = [
         id: 'context',
         label: 'Context',
         question: 'Revisiting Rasd after launch',
-        intro: 'Rasd lets employees in Saudi Arabia clock in and out on their phones.',
+        intro: 'We redesigned Rasd to make mobile check-ins clearer for employees in Saudi Arabia.',
         blocks: [
-          { type: 'paragraph', text: 'We set out to make daily check-ins clearer as customer needs evolved.' },
           { type: 'image', image: { src: rasdSlot0, width: 1600, height: 740, alt: 'Placeholder for Sign-in, home and requests with navigation issues marked' }, tone: 'surface' },
         ],
       },
@@ -529,42 +528,37 @@ export const projects: Project[] = [
         id: 'role',
         label: 'My role',
         question: 'How we split the work',
-        intro: 'Nermin, our senior designer, and I documented the original screens together.',
+        intro: 'Nermin and I mapped the old screens. I planned the research, survey and interview questions.',
         blocks: [
-          { type: 'paragraph', text: 'I planned the research, designed the survey and wrote the interview questions.' },
-          { type: 'paragraph', text: 'Nermin led the analysis and design system setup. We co-designed the UI. I prepared the final deck.' },
           { type: 'image', image: { src: rasdSlot1, width: 1600, height: 740, alt: 'Placeholder for Research plan, survey and interview guide with private details removed' }, tone: 'surface' },
+          { type: 'paragraph', text: 'Nermin led the analysis and design system setup. We co-designed the UI. I prepared the final deck.' },
         ],
       },
       {
         id: 'research',
         label: 'Discovery',
         question: 'What the ease ratings missed',
-        intro: 'Seven people from our HR team took the survey. All seven used Rasd.',
+        intro: 'We surveyed seven HR colleagues, reviewed Hotjar data and interviewed HR and developers.',
         blocks: [
-          { type: 'paragraph', text: 'We also reviewed Hotjar data and interviewed HR and development teams.' },
-          { type: 'paragraph', text: 'Six gave attendance the top ease rating. Yet four said they’d never clocked in with the app.' },
           { type: 'survey', total: 7, caption: 'Two questions about the original attendance flow, answered by seven members of our internal HR team.', items: [
             { question: 'How easy is it to use the attendance feature (check-in, check-out)?', kind: 'scale', options: [
               { label: '1', count: 0 }, { label: '2', count: 1 }, { label: '3', count: 0 }, { label: '4', count: 0 }, { label: '5', count: 6 } ] },
             { question: 'Did you face any challenges using the attendance feature (clock in)?', kind: 'choice', options: [
               { label: 'I have not used the feature before', count: 4 }, { label: 'No', count: 2 }, { label: 'Yes', count: 1 } ] },
           ] },
-          { type: 'paragraph', text: 'Written responses described incorrect locations and failed check-ins.' },
+          { type: 'paragraph', text: 'Six gave check-in the top rating, yet four had never used it.' },
         ],
       },
       {
         id: 'approach',
         label: 'Design decisions',
         question: 'Challenges and design trade-offs',
-        intro: 'Sign-out was hard to find. Request forms left required fields unclear.',
+        intro: 'Our review flagged a hidden sign-out option and unclear required fields in request forms.',
         blocks: [
-          { type: 'paragraph', text: 'We grouped the work into visual fixes, changes based on research and new ideas to review.' },
           { type: 'heading', text: 'Working with feedback from one team' },
-          { type: 'paragraph', text: 'We couldn’t survey clients, so we couldn’t tell how widely these issues affected them.' },
+          { type: 'paragraph', text: 'HR reported failed check-ins and wrong locations. We couldn’t survey clients to compare.' },
           { type: 'heading', text: 'Why we postponed custom work schedules' },
-          { type: 'paragraph', text: 'We explored letting each company set its own working days and hours.' },
-          { type: 'paragraph', text: 'Engineering flagged major database changes, so we agreed to defer custom schedules.' },
+          { type: 'paragraph', text: 'Custom days and hours per company required major database changes, so we deferred them.' },
         ],
       },
       {
@@ -594,8 +588,7 @@ export const projects: Project[] = [
         intro: 'After launch, our operations team told us they were receiving fewer complaints from customers.',
         blocks: [
           { type: 'image', image: { src: rasdSlot3, width: 1600, height: 740, alt: 'Placeholder for Released check-in and attendance log in a paired device mockup' }, tone: 'surface' },
-          { type: 'paragraph', text: 'We had no figures to compare complaint volumes before and after launch.' },
-          { type: 'paragraph', text: 'I’d next observe employees at client companies clocking in and compare their experience with our HR team’s.' },
+          { type: 'paragraph', text: 'We lacked before-and-after counts. I’d follow up by observing check-ins at client companies.' },
         ],
       },
     ],
