@@ -2,7 +2,7 @@
 
 I planned the research and worked with a senior designer to redesign how employees sign in, check their hours and record attendance. The update is now live.
 
-World of System & Software · Mid-level Designer · 2 designers · February 2025
+WOSS · UI/UX Designer · 2025 · HR&attendance
 
 ## Revisiting Rasd after launch
 

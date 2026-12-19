@@ -508,11 +508,10 @@ export const projects: Project[] = [
     categories: ['Mobile app', 'UX research', 'HR tech'],
     cover: { src: raseedCover, alt: 'Three Rasd app screens: home, attendance log and new request', fit: 'cover', tone: 'charcoal' },
     meta: {
-      company: 'World of System & Software',
-      role: 'Mid-level Designer',
-      team: '2 designers',
-      timeline: 'February 2025',
-      domain: 'HR tech, attendance management',
+      company: 'WOSS',
+      role: 'UI/UX Designer',
+      timeline: '2025',
+      domain: 'HR&attendance',
       tools: ['Figma', 'Google Forms', 'Hotjar'],
     },
     sections: [
