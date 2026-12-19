@@ -594,8 +594,8 @@ export const projects: Project[] = [
         label: 'Impact',
         question: 'Operations reported fewer customer complaints after launch',
         intro: 'The changes shipped in the mobile app. After the release, our operations team, who work directly with customers, told us they were receiving fewer complaints.',
-          { type: 'image', image: { src: rasdSlot3, width: 1600, height: 740, alt: 'Placeholder for Released check-in and attendance log in a paired device mockup' }, tone: 'surface' },
         blocks: [
+          { type: 'image', image: { src: rasdSlot3, width: 1600, height: 740, alt: 'Placeholder for Released check-in and attendance log in a paired device mockup' }, tone: 'surface' },
           { type: 'paragraph', text: 'We didn’t have complaint counts from before and after the release, so we couldn’t quantify the change or tell which issues had become less frequent.' },
           { type: 'paragraph', text: 'For a follow-up, I’d ask employees at client companies to walk me through a typical check-in. I’d compare where they get stuck with the issues our HR team reported.' },
         ],
