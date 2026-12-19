@@ -80,7 +80,7 @@ function CaseStudy({ project }: { project: Project }) {
             <AddText text={title} />
           </h2>
           <h3 className="mt-5 max-w-[56ch] text-lg font-normal text-[var(--soft)]" data-testid="text-project-subtitle"><AddText text={subtitle} /></h3>
-          <dl className="mt-10 flex flex-wrap gap-2">
+          <dl className="meta-chips mt-10 flex gap-2">
             {meta.filter(([, value]) => value.trim()).map(([k, v]) => (
               <div key={k} className="chip chip-meta" data-testid={'meta-' + k.toLowerCase()}>
                 <dt className="text-[var(--muted-c)]">{k}</dt><dd className="font-semibold"><AddText text={v} /></dd>

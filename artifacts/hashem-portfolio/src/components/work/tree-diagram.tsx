@@ -56,7 +56,7 @@ function StaticBranch({ node, depth = 0 }: { node: ProjectTreeNode; depth?: numb
 }
 
 /**
- * Semantic nested lists. Static by default; set `interactive` on the tree to open it one level at a time. The root and its first level start open;
+ * Semantic nested lists. Static by default; set `interactive` on the tree to open it one level at a time. The root and its first level start open (collapsed on phones);
  * every node with children is a button that reveals the level below it.
  */
 export function TreeDiagram({ tree }: { tree: ProjectTree }) {
@@ -68,7 +68,11 @@ export function TreeDiagram({ tree }: { tree: ProjectTree }) {
       </figure>
     );
   }
-  const [openSet, setOpenSet] = useState<Set<string>>(() => new Set(tree.openFirstLevel ? (tree.root.children ?? []).map((k) => k.label) : []));
+  const [openSet, setOpenSet] = useState<Set<string>>(() => {
+    // Phones start fully collapsed to keep the page short; larger screens open the first level.
+    const phone = typeof window !== 'undefined' && window.matchMedia('(max-width: 767px)').matches;
+    return new Set(tree.openFirstLevel && !phone ? (tree.root.children ?? []).map((k) => k.label) : []);
+  });
   const toggle = (label: string) => setOpenSet((prev) => { const next = new Set(prev); if (next.has(label)) next.delete(label); else next.add(label); return next; });
   const kids = tree.root.children ?? [];
   return (

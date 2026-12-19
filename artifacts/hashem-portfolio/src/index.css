@@ -525,6 +525,11 @@ a.social-circle:hover { transform: translateY(-2px); }
 .chip-meta { gap: var(--space-2); cursor: default; max-inline-size: 100%; white-space: normal; padding-block: var(--space-2); }
 .chip-meta dd { min-inline-size: 0; overflow-wrap: anywhere; }
 .chip-meta dt { flex: none; }
+/* Case-study facts: one scrolling row on phones (less vertical space), wrapping from 640px */
+.meta-chips { flex-wrap: nowrap; overflow-x: auto; scroll-snap-type: x proximity; scrollbar-width: none; -webkit-overflow-scrolling: touch; margin-inline: calc(-1 * clamp(1.25rem, 4vw, 2rem)); padding-inline: clamp(1.25rem, 4vw, 2rem); }
+.meta-chips::-webkit-scrollbar { display: none; }
+.meta-chips .chip-meta { flex: none; white-space: nowrap; scroll-snap-align: start; }
+@media (min-width: 640px) { .meta-chips { flex-wrap: wrap; overflow: visible; margin-inline: 0; padding-inline: 0; } .meta-chips .chip-meta { flex: initial; white-space: normal; } }
 .case-cover {
   position: relative; display: block; inline-size: 100%; aspect-ratio: 16 / 9; overflow: hidden;
   border-radius: clamp(1.25rem, 2.5vw, 2rem); border: 1px solid var(--line);
