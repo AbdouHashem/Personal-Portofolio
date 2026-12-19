@@ -1,36 +1,34 @@
 # Redesigning Rasd Attendance around everyday employee tasks
 
-I planned the research and worked with a senior designer to redesign how employees sign in, check their hours and record attendance. The update is now live.
+I planned the research and co-designed Rasd’s new attendance experience.
 
 WOSS · UI/UX Designer · 2025 · HR&attendance
 
 ## Revisiting Rasd after launch
 
-Rasd is a mobile attendance app for organisations in Saudi Arabia. It allows employees to clock in and out from their phones instead of using a fingerprint scanner at the workplace.
+Rasd lets employees in Saudi Arabia clock in and out on their phones.
 
-As customer requirements evolved, Rasd needed to keep pace. The team wanted to understand where the existing app was getting in the way of everyday tasks and what needed to change to keep the product competitive.
-
-The brief covered usability, performance and visual design. We also needed a shared set of components for developers that followed Saudi Arabia’s unified platforms code while retaining Rasd’s visual identity.
+We set out to make daily check-ins clearer as customer needs evolved.
 
 ![Placeholder for Sign-in, home and requests with navigation issues marked](../src/assets/raseed/slots/audit.svg)
 
 ## How we split the work
 
-Nermin, the senior designer, and I started by documenting the existing app screen by screen.
+Nermin, our senior designer, and I documented the original screens together.
 
-I put together the research plan, designed the employee survey and wrote the interview questions for HR and development. Nermin identified the key findings, and we reviewed them together to decide what to change.
+I planned the research, designed the survey and wrote the interview questions.
 
-Nermin built the foundations of the design system. We designed the screens together, and I prepared the final presentation connecting the research findings to the proposed changes.
+Nermin led the analysis and design system setup. We co-designed the UI. I prepared the final deck.
 
 ![Placeholder for Research plan, survey and interview guide with private details removed](../src/assets/raseed/slots/research.svg)
 
 ## What the ease ratings missed
 
-Seven members of our internal HR team responded to the survey. They used Rasd themselves. We couldn’t reach external customers for the survey, so we couldn’t tell how common these issues were across other organisations.
+Seven people from our HR team took the survey. All seven used Rasd.
 
-We reviewed the responses alongside Hotjar data and interviews with HR and development.
+We also reviewed Hotjar data and interviewed HR and development teams.
 
-Six of the seven respondents gave check-in and check-out the highest ease rating. Yet when asked about challenges with clocking in, four said they had never used the feature. That made it difficult to judge the experience from the rating alone.
+Six gave attendance the top ease rating. Yet four said they’d never clocked in with the app.
 
 **How easy is it to use the attendance feature (check-in, check-out)?**
 
@@ -46,58 +44,58 @@ Six of the seven respondents gave check-in and check-out the highest ease rating
 - No — 2
 - Yes — 1
 
-In their written responses, HR team members described seeing the wrong city or having to try again to clock in. On a weak connection, the app could appear unresponsive.
+Written responses described incorrect locations and failed check-ins.
 
 ## Challenges and design trade-offs
 
-The review also uncovered issues beyond attendance. Employees had trouble finding sign-out in the side menu. In request forms, required fields were unclear and the confirmation was easy to miss.
+Sign-out was hard to find. Request forms left required fields unclear.
 
-We grouped the work into three areas. The visual update covered spacing, repeated headings and unclear icons. Research findings guided changes to specific tasks, including sign-in and location confirmation. New ideas went into a separate list for review with business and development.
+We grouped the work into visual fixes, changes based on research and new ideas to review.
 
 ### Working with feedback from one team
 
-The survey gave us specific problems to investigate, including failed check-ins. With responses from one internal team, we couldn’t rank those problems by how often they affected customers. I’d want to check whether employees at client companies run into the same issues before setting broader priorities.
+We couldn’t survey clients, so we couldn’t tell how widely these issues affected them.
 
 ### Why we postponed custom work schedules
 
-We considered letting each company set its own working days and hours. The engineering team explained that supporting different schedules across companies would require substantial changes to the database.
+We explored letting each company set its own working days and hours.
 
-We agreed to defer custom schedules. The release focused on how employees view their existing hours and record attendance.
+Engineering flagged major database changes, so we agreed to defer custom schedules.
 
 ## From signing in to confirming a branch
 
-The redesigned flow starts with a choice of sign-in methods. Once inside, employees can review their hours and start a check-in from the same screen.
+Employees can check their hours and clock in from the same screen.
 
 ### Finding the right way in
 
-The quick login icon was difficult to recognise. We brought the three entry points together on the opening screen and labelled each one. Employees can sign in through Nafath or their organisation, and visitors have a separate option.
+The quick login icon was unclear. We labelled all three ways in on the first screen.
 
 ![Opening screen with three labelled routes and their sign-in screens](../src/assets/raseed/ui-login.webp)
 
 ### Checking today’s hours
 
-The home screen shows shift hours and the check-in button above today’s attendance record. We moved frequently used destinations from the side menu to the bottom navigation.
+We placed shift hours and check-in above the daily record and moved key links to the bottom bar.
 
 ![Placeholder for Original and redesigned home screens at the same scale](../src/assets/raseed/slots/comparison.svg)
 
 ### Confirming the branch
 
-While Rasd is locating the employee, a message explains that a slow connection may cause a delay and offers the option to cancel. Once the location is available, the map shows the branch name and street address so the employee can check both before confirming.
+Rasd explains delays and lets users cancel or check the branch on a map before confirming.
 
 ![Branch map and address alongside the locating message and Cancel action](../src/assets/raseed/ui-location.webp)
 
 ### Preparing the components for handoff
 
-We adapted the Saudi unified platforms code to Rasd’s visual identity and documented button and input states. One example is password setup, where the checklist updates as each requirement is met.
+We adapted Saudi Arabia’s unified platforms code to Rasd’s visual identity.
 
 ![Button and input states in the Rasd design system](../src/assets/raseed/design-system.webp)
 
 ## Operations reported fewer customer complaints after launch
 
-The changes shipped in the mobile app. After the release, our operations team, who work directly with customers, told us they were receiving fewer complaints.
+After launch, our operations team told us they were receiving fewer complaints from customers.
 
 ![Placeholder for Released check-in and attendance log in a paired device mockup](../src/assets/raseed/slots/release.svg)
 
-We didn’t have complaint counts from before and after the release, so we couldn’t quantify the change or tell which issues had become less frequent.
+We had no figures to compare complaint volumes before and after launch.
 
-For a follow-up, I’d ask employees at client companies to walk me through a typical check-in. I’d compare where they get stuck with the issues our HR team reported.
+I’d next observe employees at client companies clocking in and compare their experience with our HR team’s.
