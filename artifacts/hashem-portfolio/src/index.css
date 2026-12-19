@@ -569,6 +569,9 @@ a.social-circle:hover { transform: translateY(-2px); }
   opacity: 0; transform: scale(.85); transition: opacity .3s var(--ease), transform .3s var(--ease);
 }
 .figure-btn:hover .figure-zoom, .figure-btn:focus-visible .figure-zoom, .case-cover:hover .figure-zoom, .case-cover:focus-visible .figure-zoom, .ql-card:hover .figure-zoom, .ql-card:focus-visible .figure-zoom { opacity: 1; transform: none; }
+/* Same expand affordance on every viewable image (and the before/after slider): always visible, bottom-right corner */
+.figure-btn .figure-zoom, .case-cover .figure-zoom { inset-block-start: auto; inset-block-end: .75rem; opacity: 1; transform: none; }
+.figure-btn:hover .figure-zoom, .case-cover:hover .figure-zoom { transform: scale(1.08); }
 .figure-btn:focus-visible, .case-cover:focus-visible { border-radius: var(--r-lg); }
 .full-bleed { inline-size: var(--viewport-inline-size, 100%); margin-inline-start: calc(50% - var(--viewport-inline-size, 100%) / 2); }
 .callout { border-radius: var(--radius); border: 1px solid var(--line); background: var(--card-c); color: var(--text); padding: clamp(1.5rem, 4vw, 2.75rem); }
