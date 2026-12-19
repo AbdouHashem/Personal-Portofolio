@@ -1,3 +1,7 @@
+import rasdSlot3 from '@/assets/raseed/slots/release.svg';
+import rasdSlot2 from '@/assets/raseed/slots/comparison.svg';
+import rasdSlot1 from '@/assets/raseed/slots/research.svg';
+import rasdSlot0 from '@/assets/raseed/slots/audit.svg';
 import type { Project } from './project-types';
 import insutechHero from '@/assets/insutech/cover-laptop.webp';
 import insutechTemplates from '@/assets/insutech/page-templates.webp';
@@ -483,11 +487,11 @@ export const projects: Project[] = [
   },
   {
     slug: 'raseed-attendance-app-redesign',
-    title: 'Raseed Attendance App Redesign',
+    title: 'Rasd Attendance App Redesign',
     caseStudy: {
       kicker: '',
-      title: 'How I made a staff attendance app clearer, faster and easier to trust',
-      subtitle: 'I used survey and usage feedback to redesign Raseed, a mobile attendance app, around a unified login, a clearer home screen and honest system feedback.',
+      title: 'Redesigning Rasd Attendance around everyday employee tasks',
+      subtitle: 'I planned the research and worked with a senior designer to redesign how employees sign in, check their hours and record attendance. The update is now live.',
       hideTools: true,
       hideSectionLines: true,
     },
@@ -500,14 +504,14 @@ export const projects: Project[] = [
       ],
     },
     summary: 'Redesigning a mobile attendance app for a Saudi software company, guided by user feedback.',
-    description: 'How I made a staff attendance app clearer, faster and easier to trust',
+    description: 'Redesigning Rasd Attendance around everyday employee tasks',
     categories: ['Mobile app', 'UX research', 'HR tech'],
-    cover: { src: raseedCover, alt: 'Three Raseed app screens: home, attendance log and new request', fit: 'cover', tone: 'charcoal' },
+    cover: { src: raseedCover, alt: 'Three Rasd app screens: home, attendance log and new request', fit: 'cover', tone: 'charcoal' },
     meta: {
       company: 'World of System & Software',
-      role: 'UX/UI Designer [ADD: confirm role]',
+      role: 'Mid-level Designer',
+      team: '2 designers',
       timeline: 'February 2025',
-      team: 'Design team [ADD: team size]',
       domain: 'HR tech, attendance management',
       tools: ['Figma', 'Google Forms', 'Hotjar'],
     },
@@ -515,110 +519,85 @@ export const projects: Project[] = [
       {
         id: 'context',
         label: 'Context',
-        question: 'Why redesign an app that was already working?',
-        intro: 'Raseed replaced traditional fingerprint attendance systems and earned the trust of many companies. Growing customer needs made it harder to stay competitive, so the team stopped to evaluate what was working.',
+        question: 'Revisiting Rasd after launch',
+        intro: 'Rasd is a mobile attendance app for organisations in Saudi Arabia. It allows employees to clock in and out from their phones instead of using a fingerprint scanner at the workplace.',
         blocks: [
-          { type: 'paragraph', text: 'After launch, the product needed an honest look at its achievements, its challenges and where to improve. The brief was to redesign the app’s experience across usability, performance efficiency and visual design, using usage data and the current app’s performance as the starting point.' },
-          { type: 'cards', columns: 2, items: [
-            { title: 'Align with the platforms code', text: 'An updated design that follows the Saudi unified platforms code.' },
-            { title: 'Fix usability problems', text: 'Resolve the issues surfaced by users and stakeholders.' },
-            { title: 'Raise satisfaction and engagement', text: 'Make daily check-in and check-out feel effortless.' },
-            { title: 'Hand off cleanly', text: 'Build a design system strong enough for a smooth handoff to development.' },
-          ] },
+          { type: 'paragraph', text: 'As customer requirements evolved, Rasd needed to keep pace. The team wanted to understand where the existing app was getting in the way of everyday tasks and what needed to change to keep the product competitive.' },
+          { type: 'paragraph', text: 'The brief covered usability, performance and visual design. We also needed a shared set of components for developers that followed Saudi Arabia’s unified platforms code while retaining Rasd’s visual identity.' },
+          { type: 'image', image: { src: rasdSlot0, width: 1600, height: 740, alt: 'Placeholder for Sign-in, home and requests with navigation issues marked' }, tone: 'surface' },
+        ],
+      },
+      {
+        id: 'role',
+        label: 'My role',
+        question: 'How we split the work',
+        intro: 'Nermin, the senior designer, and I started by documenting the existing app screen by screen.',
+        blocks: [
+          { type: 'paragraph', text: 'I put together the research plan, designed the employee survey and wrote the interview questions for HR and development. Nermin identified the key findings, and we reviewed them together to decide what to change.' },
+          { type: 'paragraph', text: 'Nermin built the foundations of the design system. We designed the screens together, and I prepared the final presentation connecting the research findings to the proposed changes.' },
+          { type: 'image', image: { src: rasdSlot1, width: 1600, height: 740, alt: 'Placeholder for Research plan, survey and interview guide with private details removed' }, tone: 'surface' },
         ],
       },
       {
         id: 'research',
-        label: 'Research',
-        question: 'What did users actually say?',
-        intro: 'I combined a survey of employees across departments with behaviour data from Hotjar and interviews with the development and HR teams.',
+        label: 'Discovery',
+        question: 'What the ease ratings missed',
+        intro: 'Seven members of our internal HR team responded to the survey. They used Rasd themselves. We couldn’t reach external customers for the survey, so we couldn’t tell how common these issues were across other organisations.',
         blocks: [
-          { type: 'callout', compact: true, label: 'Read with care', text: 'The survey had 7 responses. It is a directional signal, not statistical proof, so I treated it as a prompt for the stakeholder interviews and usage data rather than a verdict.' },
-          { type: 'numbers', items: [
-            { value: '71%', label: 'prefer fingerprint quick login' },
-            { value: '86%', label: 'find check-in and check-out easy (5 of 5)' },
-            { value: '86%', label: 'say the daily and monthly calendar makes tracking easy' },
-            { value: '43%', label: 'say notifications do not appear at the right time' },
-          ] },
-          { type: 'survey', total: 7, caption: 'Login method, challenges with attendance and requests, calendar usefulness (7 responses).', items: [
-            { question: 'Which method do you rely on most to log in to the app?', kind: 'choice', options: [
-              { label: 'Fingerprint (quick login)', count: 5 }, { label: 'Email and password', count: 1 }, { label: 'Both', count: 1 } ] },
-            { question: 'Did you face any challenges using the attendance feature (clock in)?', kind: 'choice', options: [
-              { label: 'I have not used the feature before', count: 4 }, { label: 'No', count: 2 }, { label: 'Yes', count: 1 } ] },
-            { question: 'Did you face any challenges when submitting requests?', kind: 'choice', options: [
-              { label: 'No', count: 5 }, { label: 'Yes', count: 1 }, { label: 'The feature is disabled (creating requests)', count: 1 } ] },
-            { question: 'Does the daily and monthly calendar let you track your status easily?', kind: 'choice', options: [
-              { label: 'Yes', count: 6 }, { label: 'No', count: 1 } ] },
-          ] },
-          { type: 'survey', total: 7, caption: 'Check-in ease, notification timing and effectiveness, login ease (7 responses).', items: [
+          { type: 'paragraph', text: 'We reviewed the responses alongside Hotjar data and interviews with HR and development.' },
+          { type: 'paragraph', text: 'Six of the seven respondents gave check-in and check-out the highest ease rating. Yet when asked about challenges with clocking in, four said they had never used the feature. That made it difficult to judge the experience from the rating alone.' },
+          { type: 'survey', total: 7, caption: 'Two questions about the original attendance flow, answered by seven members of our internal HR team.', items: [
             { question: 'How easy is it to use the attendance feature (check-in, check-out)?', kind: 'scale', options: [
               { label: '1', count: 0 }, { label: '2', count: 1 }, { label: '3', count: 0 }, { label: '4', count: 0 }, { label: '5', count: 6 } ] },
-            { question: 'Do notifications appear at the right time?', kind: 'choice', options: [
-              { label: 'Yes', count: 4 }, { label: 'No', count: 3 } ] },
-            { question: 'How effective is the notification system in alerting you?', kind: 'scale', options: [
-              { label: '1', count: 1 }, { label: '2', count: 1 }, { label: '3', count: 2 }, { label: '4', count: 0 }, { label: '5', count: 3 } ] },
-            { question: 'How easy is it to log in with your preferred method?', kind: 'scale', options: [
-              { label: '1', count: 0 }, { label: '2', count: 0 }, { label: '3', count: 0 }, { label: '4', count: 1 }, { label: '5', count: 6 } ] },
+            { question: 'Did you face any challenges using the attendance feature (clock in)?', kind: 'choice', options: [
+              { label: 'I have not used the feature before', count: 4 }, { label: 'No', count: 2 }, { label: 'Yes', count: 1 } ] },
           ] },
-          { type: 'paragraph', text: 'Open answers added detail the charts could not: the location sometimes showed a different city from where the user was, the process occasionally failed on the first try, leave requests were missing from the app, and people wanted landscape mode on tablets.' },
-        ],
-      },
-      {
-        id: 'findings',
-        label: 'Findings',
-        question: 'What needed fixing first?',
-        intro: 'Survey answers, Hotjar and the interviews pointed to the same three areas.',
-        blocks: [
-          { type: 'cards', columns: 2, items: [
-            { title: 'Experience', text: 'Texts needed to explain the process more clearly. The side menu was hard to navigate, especially logging out, and tablets had no landscape support.' },
-            { title: 'Performance and design', text: 'The app did not respond on weak connections. Spacing needed adjusting, sub-screens repeated headings, and some icons, like quick login, were unclear.' },
-            { title: 'Requests and notifications', text: 'Required fields were unclear, success confirmations were easy to miss, and the order of Save and Back made them hard to reach.' },
-          ] },
+          { type: 'paragraph', text: 'In their written responses, HR team members described seeing the wrong city or having to try again to clock in. On a weak connection, the app could appear unresponsive.' },
         ],
       },
       {
         id: 'approach',
-        label: 'Approach',
-        question: 'How did I scope the work?',
-        intro: 'I layered the work so each level built on the one below it.',
+        label: 'Design decisions',
+        question: 'Challenges and design trade-offs',
+        intro: 'The review also uncovered issues beyond attendance. Employees had trouble finding sign-out in the side menu. In request forms, required fields were unclear and the confirmation was easy to miss.',
         blocks: [
-          { type: 'list', ordered: true, items: [
-            'Visual design improvements: refresh the current experience.',
-            'Research-based improvements: UX value propositions drawn from the findings.',
-            'Ideas: opportunities to explore with the business and development teams.',
-          ] },
-          { type: 'paragraph', text: 'I built the design system to follow the Saudi platforms code, the national reference for government platform interfaces, so the app feels familiar to users. I customised it to Raseed’s own visual identity.' },
-          { type: 'image', image: { src: raseedDesignSystem, width: 1457, height: 365, alt: 'Raseed design system board with buttons and form inputs in every state', caption: 'Buttons and form inputs, each in every state.' }, tone: 'surface' },
+          { type: 'paragraph', text: 'We grouped the work into three areas. The visual update covered spacing, repeated headings and unclear icons. Research findings guided changes to specific tasks, including sign-in and location confirmation. New ideas went into a separate list for review with business and development.' },
+          { type: 'heading', text: 'Working with feedback from one team' },
+          { type: 'paragraph', text: 'The survey gave us specific problems to investigate, including failed check-ins. With responses from one internal team, we couldn’t rank those problems by how often they affected customers. I’d want to check whether employees at client companies run into the same issues before setting broader priorities.' },
+          { type: 'heading', text: 'Why we postponed custom work schedules' },
+          { type: 'paragraph', text: 'We considered letting each company set its own working days and hours. The engineering team explained that supporting different schedules across companies would require substantial changes to the database.' },
+          { type: 'paragraph', text: 'We agreed to defer custom schedules. The release focused on how employees view their existing hours and record attendance.' },
         ],
       },
       {
         id: 'solution',
         label: 'Solution',
-        question: 'What changed in the app?',
-        intro: 'Three research-based improvements shaped the new experience.',
+        question: 'From signing in to confirming a branch',
+        intro: 'The redesigned flow starts with a choice of sign-in methods. Once inside, employees can review their hours and start a check-in from the same screen.',
         blocks: [
-          { type: 'cards', columns: 2, items: [
-            { title: 'One login journey', text: 'The splash screen is now the start of login. It offers three routes: sign in with Nafath, sign in with an organisation account, or continue as a visitor. Fewer decisions up front lowers cognitive load, and an organisation-branded variant keeps the experience familiar.', image: { src: raseedLogin, width: 1600, height: 1000, alt: 'Splash screen leading to three login screens' } },
-            { title: 'A clearer home and a safer password step', text: 'The home screen now surfaces key information, a working-hours summary and a clearer time display. Navigation is easier because the most-used items sit in the bottom bar. Setting a new password shows a criteria checklist as you type.', image: { src: raseedHome, width: 1600, height: 1000, alt: 'New home screen and set-password screen' } },
-            { title: 'Honest feedback while locating', text: 'A location step confirms the branch name and address. While locating, a message says it may take longer because of internet issues and offers a Cancel action, so users always know the system’s state.', image: { src: raseedLocation, width: 1600, height: 1000, alt: 'Location confirmation sheet and locating state' } },
-          ] },
+          { type: 'heading', text: 'Finding the right way in' },
+          { type: 'paragraph', text: 'The quick login icon was difficult to recognise. We brought the three entry points together on the opening screen and labelled each one. Employees can sign in through Nafath or their organisation, and visitors have a separate option.' },
+          { type: 'image', image: { src: raseedLogin, width: 1600, height: 1000, alt: 'Opening screen with three labelled routes and their sign-in screens' }, tone: 'surface' },
+          { type: 'heading', text: 'Checking today’s hours' },
+          { type: 'paragraph', text: 'The home screen shows shift hours and the check-in button above today’s attendance record. We moved frequently used destinations from the side menu to the bottom navigation.' },
+          { type: 'image', image: { src: rasdSlot2, width: 1600, height: 740, alt: 'Placeholder for Original and redesigned home screens at the same scale' }, tone: 'surface' },
+          { type: 'heading', text: 'Confirming the branch' },
+          { type: 'paragraph', text: 'While Rasd is locating the employee, a message explains that a slow connection may cause a delay and offers the option to cancel. Once the location is available, the map shows the branch name and street address so the employee can check both before confirming.' },
+          { type: 'image', image: { src: raseedLocation, width: 1600, height: 1000, alt: 'Branch map and address alongside the locating message and Cancel action' }, tone: 'surface' },
+          { type: 'heading', text: 'Preparing the components for handoff' },
+          { type: 'paragraph', text: 'We adapted the Saudi unified platforms code to Rasd’s visual identity and documented button and input states. One example is password setup, where the checklist updates as each requirement is met.' },
+          { type: 'image', image: { src: raseedDesignSystem, width: 1457, height: 365, alt: 'Button and input states in the Rasd design system' }, tone: 'surface' },
         ],
       },
       {
         id: 'next',
-        label: 'Next steps',
-        question: 'What comes next?',
-        intro: 'The redesign sets a base. These are the steps I recommended.',
+        label: 'Impact',
+        question: 'Operations reported fewer customer complaints after launch',
+        intro: 'The changes shipped in the mobile app. After the release, our operations team, who work directly with customers, told us they were receiving fewer complaints.',
+          { type: 'image', image: { src: rasdSlot3, width: 1600, height: 740, alt: 'Placeholder for Released check-in and attendance log in a paired device mockup' }, tone: 'surface' },
         blocks: [
-          { type: 'list', items: [
-            'Discuss the new ideas with the business and development teams.',
-            'Prioritise by value and time.',
-            'Run usability tests on the new flows.',
-            'Expand the user research beyond the first seven respondents.',
-            'Add Dark Mode.',
-            'Design tablet layouts, including landscape.',
-          ] },
-          { type: 'callout', compact: true, label: 'Outcome', text: '[ADD: results after launch, e.g. adoption or support-ticket changes, if available]' },
+          { type: 'paragraph', text: 'We didn’t have complaint counts from before and after the release, so we couldn’t quantify the change or tell which issues had become less frequent.' },
+          { type: 'paragraph', text: 'For a follow-up, I’d ask employees at client companies to walk me through a typical check-in. I’d compare where they get stuck with the issues our HR team reported.' },
         ],
       },
     ],
