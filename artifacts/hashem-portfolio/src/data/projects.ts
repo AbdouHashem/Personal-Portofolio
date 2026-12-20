@@ -536,9 +536,9 @@ export const projects: Project[] = [
           { type: 'image', image: { src: rasdSlot0, width: 1600, height: 740, alt: 'Placeholder for Sign-in, home and requests with navigation issues marked' }, tone: 'surface' },
           { type: 'heading', text: 'What triggered the redesign?' },
           { type: 'cards', columns: 3, items: [
-            { title: 'An ageing interface', text: 'Rasd had no design system. Spacing, icons and prompts varied across screens.' },
-            { title: 'Unclear loading states', text: 'Operations relayed complaints about loading screens that appeared stuck.' },
-            { title: 'Saudi design standards', text: 'WOSS wanted to follow the Unified Platforms Code while keeping Rasd recognisable.' },
+            { title: 'An outdated interface', text: 'The existing visual design needed an update, and there was no established design system to maintain consistency across the app.' },
+            { title: 'Customer complaints', text: 'Our operations team reported usability issues, particularly around loading states and the lack of feedback during certain actions.' },
+            { title: 'Saudi design standards', text: 'WOSS aimed to align the app with Saudi Arabia’s Unified Platforms Code while maintaining Rasd’s visual identity.' },
           ] },
           { type: 'heading', text: 'Project objectives' },
           { type: 'paragraph', text: 'We aimed to make daily tasks easier, improve satisfaction and give developers reusable components.' },

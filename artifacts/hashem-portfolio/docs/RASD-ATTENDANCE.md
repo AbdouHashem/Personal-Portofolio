@@ -14,14 +14,14 @@ As customer needs evolved, we revisited the existing experience to identify oppo
 
 ### What triggered the redesign?
 
-**An ageing interface**
-Rasd had no design system. Spacing, icons and prompts varied across screens.
+**An outdated interface**
+The existing visual design needed an update, and there was no established design system to maintain consistency across the app.
 
-**Unclear loading states**
-Operations relayed complaints about loading screens that appeared stuck.
+**Customer complaints**
+Our operations team reported usability issues, particularly around loading states and the lack of feedback during certain actions.
 
 **Saudi design standards**
-WOSS wanted to follow the Unified Platforms Code while keeping Rasd recognisable.
+WOSS aimed to align the app with Saudi Arabia’s Unified Platforms Code while maintaining Rasd’s visual identity.
 
 ### Project objectives
 
