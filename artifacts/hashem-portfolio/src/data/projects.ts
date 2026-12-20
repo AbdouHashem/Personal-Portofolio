@@ -1,3 +1,10 @@
+import gallery_login from '@/assets/raseed/gallery/login.webp';
+import gallery_password from '@/assets/raseed/gallery/password.webp';
+import gallery_attendance from '@/assets/raseed/gallery/attendance.webp';
+import gallery_history from '@/assets/raseed/gallery/history.webp';
+import gallery_submit from '@/assets/raseed/gallery/submit.webp';
+import gallery_requests from '@/assets/raseed/gallery/requests.webp';
+import gallery_settings from '@/assets/raseed/gallery/settings.webp';
 import rasdSlot3 from '@/assets/raseed/slots/release.svg';
 import rasdSlot2 from '@/assets/raseed/slots/comparison.svg';
 import rasdSlot1 from '@/assets/raseed/slots/research.svg';
@@ -36,7 +43,6 @@ import logoRockal from '@/assets/insutech/competitors/rockal.webp';
 import logoChemaFoam from '@/assets/insutech/competitors/chema-foam.webp';
 import raseedCover from '@/assets/raseed/cover-phones.webp';
 import raseedLogin from '@/assets/raseed/ui-login.webp';
-import raseedHome from '@/assets/raseed/ui-home-password.webp';
 import raseedLocation from '@/assets/raseed/ui-location.webp';
 import raseedDesignSystem from '@/assets/raseed/design-system.webp';
 import placeholderCover from '@/assets/covers/placeholder.svg';
@@ -492,15 +498,20 @@ export const projects: Project[] = [
       kicker: '',
       title: 'Redesigning Rasd Attendance around everyday employee tasks',
       subtitle: 'I planned the research and co-designed Rasd’s new attendance experience.',
+      hideCover: true,
       hideTools: true,
       hideSectionLines: true,
     },
     quickLook: {
       label: 'The redesign at a glance',
       images: [
-        { src: raseedLogin, width: 1600, height: 1000, alt: 'Unified login: splash screen with three sign-in routes', caption: 'Unified login' },
-        { src: raseedHome, width: 1600, height: 1000, alt: 'New home screen and password setup with criteria checklist', caption: 'Home and password setup' },
-        { src: raseedLocation, width: 1600, height: 1000, alt: 'Location confirmation and locating-in-progress states', caption: 'Location feedback' },
+        { src: gallery_login, width: 1440, height: 1024, alt: 'Rasd welcome screen, unified login and Nafath verification', caption: 'Signing in with Rasd or Nafath' },
+        { src: gallery_password, width: 1440, height: 1024, alt: 'Password recovery, verification code and password rules', caption: 'Recovering an account and setting a new password' },
+        { src: gallery_attendance, width: 1440, height: 1024, alt: 'Home screen showing check-in, presence confirmation and check-out', caption: 'Checking in, confirming presence and checking out' },
+        { src: gallery_history, width: 1440, height: 1024, alt: 'Empty and completed daily attendance records alongside alerts', caption: 'Attendance history and notifications' },
+        { src: gallery_submit, width: 1440, height: 1024, alt: 'Request categories, form fields and submission confirmation', caption: 'Submitting a new request' },
+        { src: gallery_requests, width: 1440, height: 1024, alt: 'Incoming and outgoing requests with approval status', caption: 'Reviewing requests and tracking approvals' },
+        { src: gallery_settings, width: 1440, height: 1024, alt: 'Account menu, weekly hours and notification settings', caption: 'Work schedules and attendance reminders' },
       ],
     },
     summary: 'Redesigning a mobile attendance app for a Saudi software company, guided by user feedback.',

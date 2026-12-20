@@ -44,7 +44,7 @@ export function QuickLook({ label, images, open }: Props) {
         <ul ref={track} className="ql-track" tabIndex={0} aria-label={title}>
           {images.map((im, i) => (
             <li key={i} className="ql-slide" aria-roledescription="slide" aria-label={t('lightbox.count', { current: i + 1, total: images.length })}>
-              <button type="button" className="ql-card tone-surface" onClick={() => open(im)} aria-label={t('lightbox.open', { alt: im.alt })} data-testid={'button-quicklook-' + i}>
+              <button type="button" className="ql-card tone-surface" style={im.width && im.height ? { aspectRatio: `${im.width} / ${im.height}` } : undefined} onClick={() => open(im)} aria-label={t('lightbox.open', { alt: im.alt })} data-testid={'button-quicklook-' + i}>
                 <img src={im.src} alt={im.alt} loading={i === 0 ? 'eager' : 'lazy'} draggable={false} />
                 <span className="figure-zoom" aria-hidden><Maximize2 size={16} /></span>
               </button>
