@@ -8,7 +8,7 @@ import gallery_settings from '@/assets/raseed/gallery/settings.webp';
 import rasdSlot3 from '@/assets/raseed/slots/release.svg';
 import rasdSlot2 from '@/assets/raseed/slots/comparison.svg';
 import rasdSlot1 from '@/assets/raseed/slots/research.svg';
-import rasdSlot0 from '@/assets/raseed/slots/audit.svg';
+import rasdOriginalApp from '@/assets/raseed/original-app.webp';
 import type { Project } from './project-types';
 import insutechHero from '@/assets/insutech/cover-laptop.webp';
 import insutechTemplates from '@/assets/insutech/page-templates.webp';
@@ -533,7 +533,7 @@ export const projects: Project[] = [
         intro: 'Rasd Attendance is a mobile attendance management app by WOSS that provides organisations across Saudi Arabia with an alternative to traditional fingerprint attendance systems.',
         blocks: [
           { type: 'paragraph', text: 'As customer needs evolved, we revisited the existing experience to identify opportunities for improvement and maintain the product’s competitiveness.' },
-          { type: 'image', image: { src: rasdSlot0, width: 1600, height: 740, alt: 'Placeholder for Sign-in, home and requests with navigation issues marked' }, tone: 'surface' },
+          { type: 'image', image: { src: rasdOriginalApp, width: 1600, height: 740, alt: 'Original Rasd screens showing onboarding, sign-in, daily attendance, request types and a request form' }, tone: 'surface' },
           { type: 'heading', text: 'What triggered the redesign?' },
           { type: 'cards', columns: 3, items: [
             { title: 'An outdated interface', text: 'The existing visual design needed an update, and there was no established design system to maintain consistency across the app.' },

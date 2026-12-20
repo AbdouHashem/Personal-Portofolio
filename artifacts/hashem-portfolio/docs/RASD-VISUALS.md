@@ -2,9 +2,9 @@
 
 Keep the current cover and solution artwork until replacements are ready. Use anonymised screens. Export new images at 1600 × 740 px and update the matching import in src/data/projects.ts. Keep the import name. Remove the temporary SVG after switching to WebP.
 
-## audit.svg
+## original-app.webp
 
-Sign-in, home and requests with navigation issues marked.
+Original screens 1, 12, 31, 36 and 38 from Old UI.zip, arranged in task order.
 
 ## research.svg
 

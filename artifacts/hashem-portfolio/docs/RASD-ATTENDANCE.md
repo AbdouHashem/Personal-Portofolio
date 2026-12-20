@@ -10,7 +10,7 @@ Rasd Attendance is a mobile attendance management app by WOSS that provides orga
 
 As customer needs evolved, we revisited the existing experience to identify opportunities for improvement and maintain the product’s competitiveness.
 
-![Placeholder for Sign-in, home and requests with navigation issues marked](../src/assets/raseed/slots/audit.svg)
+![Original Rasd screens showing onboarding, sign-in, daily attendance, request types and a request form](../src/assets/raseed/original-app.webp)
 
 ### What triggered the redesign?
 
