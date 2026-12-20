@@ -21,22 +21,18 @@ Our operations team reported usability issues, particularly around loading state
 **Saudi design standards**
 WOSS aimed to align the app with Saudi Arabia’s Unified Platforms Code while maintaining Rasd’s visual identity.
 
-### Project objectives
+## From research planning to UI design
 
-We aimed to make daily tasks easier, improve satisfaction and give developers reusable components.
-
-## Working within a two-designer team
-
-Nermin, our senior designer, and I started by documenting the existing screens and flows.
+I planned the research and co-designed the screens to simplify daily check-ins, improve employee satisfaction and give developers reusable components.
 
 **Research planning**
-I wrote the research plan, employee survey and stakeholder interview questions.
+After we documented the existing screens and flows, I wrote the research plan, survey and stakeholder interview questions.
 
 **Making sense of the findings**
-Nermin identified the themes. We reviewed them together.
+I worked with Nermin to review the themes she identified and decide which issues to address.
 
 **Screen design**
-Nermin built the design system foundations. We designed the screens together.
+We designed the new screens together using the design system foundations she established.
 
 **Final presentation**
 I prepared the presentation linking research findings to our design decisions.
