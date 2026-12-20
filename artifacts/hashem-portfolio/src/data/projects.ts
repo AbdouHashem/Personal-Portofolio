@@ -544,13 +544,13 @@ export const projects: Project[] = [
       {
         id: 'role',
         label: 'My role',
-        question: 'From research planning to UI design',
-        intro: 'I planned the research and co-designed the screens to simplify daily check-ins, improve employee satisfaction and give developers reusable components.',
+        question: 'My contribution to the redesign',
+        intro: 'We set out to simplify daily check-ins, improve employee satisfaction and give developers reusable components across Rasd.',
         blocks: [
           { type: 'cards', columns: 2, items: [
-            { title: 'Research planning', text: 'After we documented the existing screens and flows, I wrote the research plan, survey and stakeholder interview questions.' },
-            { title: 'Making sense of the findings', text: 'I worked with Nermin to review the themes she identified and decide which issues to address.' },
-            { title: 'Screen design', text: 'We designed the new screens together using the design system foundations she established.' },
+            { title: 'Research planning', text: 'I prepared the research plan, employee survey and stakeholder interview questions. Eng. Nermin, the senior UI/UX designer supervising my work, reviewed them.' },
+            { title: 'Research synthesis', text: 'We reviewed the themes she identified and decided which issues to address.' },
+            { title: 'UI design', text: 'We documented the existing flows and co-designed the new screens using the design system foundations she established.' },
             { title: 'Final presentation', text: 'I prepared the presentation linking research findings to our design decisions.' },
           ] },
           { type: 'image', image: { src: rasdSlot1, width: 1600, height: 740, alt: 'Placeholder for Research plan, survey and interview guide with private details removed' }, tone: 'surface' },
