@@ -837,3 +837,8 @@ a.social-circle:hover { transform: translateY(-2px); }
     margin-block-start: 1.5rem;
   }
 }
+
+[data-testid="page-project-raseed-attendance-app-redesign"] #context > .grid:has(> p:first-child) {
+  margin-block-start: 0.5rem;
+  & > p:first-child { max-width: 58ch; }
+}

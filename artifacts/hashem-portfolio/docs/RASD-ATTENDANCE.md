@@ -6,7 +6,9 @@ WOSS · UI/UX Designer · 2025 · HR&attendance
 
 ## An established product with evolving needs
 
-Rasd lets employees in Saudi Arabia clock in by phone instead of using a fingerprint scanner.
+Rasd Attendance is a mobile attendance management app by WOSS that provides organisations across Saudi Arabia with an alternative to traditional fingerprint attendance systems.
+
+As customer needs evolved, we revisited the existing experience to identify opportunities for improvement and maintain the product’s competitiveness.
 
 ![Placeholder for Sign-in, home and requests with navigation issues marked](../src/assets/raseed/slots/audit.svg)
 

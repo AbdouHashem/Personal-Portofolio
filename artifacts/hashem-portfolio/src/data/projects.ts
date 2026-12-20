@@ -530,8 +530,9 @@ export const projects: Project[] = [
         id: 'context',
         label: 'Context',
         question: 'An established product with evolving needs',
-        intro: 'Rasd lets employees in Saudi Arabia clock in by phone instead of using a fingerprint scanner.',
+        intro: 'Rasd Attendance is a mobile attendance management app by WOSS that provides organisations across Saudi Arabia with an alternative to traditional fingerprint attendance systems.',
         blocks: [
+          { type: 'paragraph', text: 'As customer needs evolved, we revisited the existing experience to identify opportunities for improvement and maintain the product’s competitiveness.' },
           { type: 'image', image: { src: rasdSlot0, width: 1600, height: 740, alt: 'Placeholder for Sign-in, home and requests with navigation issues marked' }, tone: 'surface' },
           { type: 'heading', text: 'What triggered the redesign?' },
           { type: 'cards', columns: 3, items: [
