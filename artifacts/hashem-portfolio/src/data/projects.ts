@@ -7,7 +7,7 @@ import gallery_requests from '@/assets/raseed/gallery/requests.webp';
 import gallery_settings from '@/assets/raseed/gallery/settings.webp';
 import rasdSlot3 from '@/assets/raseed/slots/release.svg';
 import rasdSlot2 from '@/assets/raseed/slots/comparison.svg';
-import rasdSlot1 from '@/assets/raseed/slots/research.svg';
+import rasdResearchPlan from '@/assets/raseed/research-plan.webp';
 import rasdOriginalApp from '@/assets/raseed/original-app.webp';
 import type { Project } from './project-types';
 import insutechHero from '@/assets/insutech/cover-laptop.webp';
@@ -553,7 +553,7 @@ export const projects: Project[] = [
             { title: 'UI design', text: 'We documented the existing flows and co-designed the new screens using the design system foundations she established.' },
             { title: 'Final presentation', text: 'I prepared the presentation linking research findings to our design decisions.' },
           ] },
-          { type: 'image', image: { src: rasdSlot1, width: 1600, height: 740, alt: 'Placeholder for Research plan, survey and interview guide with private details removed' }, tone: 'surface' },
+          { type: 'image', image: { src: rasdResearchPlan, width: 1600, height: 740, alt: 'Seven internal HR employees rated check-in and check-out ease on a five-point scale. Interview topics include attendance requests and location checks.' }, tone: 'surface' },
         ],
       },
       {

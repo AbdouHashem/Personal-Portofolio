@@ -37,7 +37,7 @@ We documented the existing flows and co-designed the new screens using the desig
 **Final presentation**
 I prepared the presentation linking research findings to our design decisions.
 
-![Placeholder for Research plan, survey and interview guide with private details removed](../src/assets/raseed/slots/research.svg)
+![Seven internal HR employees rated check-in and check-out ease on a five-point scale. Interview topics include attendance requests and location checks.](../src/assets/raseed/research-plan.webp)
 
 ## What the survey ratings missed
 

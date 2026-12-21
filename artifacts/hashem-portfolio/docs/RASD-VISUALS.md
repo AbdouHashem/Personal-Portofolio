@@ -6,9 +6,9 @@ Keep the current cover and solution artwork until replacements are ready. Use an
 
 Original screens 1, 12, 31, 36 and 38 from Old UI.zip, arranged in task order.
 
-## research.svg
+## research-plan.webp
 
-Research plan, survey and interview guide with private details removed.
+Research plan showing the internal HR survey and illustrative stakeholder interview topics.
 
 ## comparison.svg
 
