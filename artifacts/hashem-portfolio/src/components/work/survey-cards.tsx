@@ -1,3 +1,4 @@
+import { useEffect, useRef } from 'react';
 import { SnapRail } from '../story/snap-rail';
 import type { SurveyItem } from '@/data/project-types';
 import { AddText } from '@/lib/add-text';
@@ -7,8 +8,25 @@ const fmt = (n: number) => (Number.isInteger(n) ? String(n) : n.toFixed(1)) + '%
 
 /** Survey results drawn in code with the site's own card style and colours (replaces screenshots of the form charts). */
 export function SurveyCards({ title, total, items, caption }: { title: string; total: number; items: SurveyItem[]; caption?: string }) {
+  const container = useRef<HTMLDivElement>(null);
+
+  useEffect(() => {
+    if (!container.current || !('IntersectionObserver' in window)) return;
+    container.current.classList.add('survey-ready');
+    const observer = new IntersectionObserver(entries => {
+      for (const entry of entries) {
+        if (entry.intersectionRatio < 0.35) continue;
+        entry.target.classList.add('is-revealed');
+        observer.unobserve(entry.target);
+      }
+    }, { threshold: 0.35 });
+
+    container.current.querySelectorAll('.survey-card').forEach(card => observer.observe(card));
+    return () => observer.disconnect();
+  }, [items]);
+
   return (
-    <div className="min-w-0">
+    <div ref={container} className="min-w-0">
       <SnapRail id="rail-survey" label={title} stackHeadingOnMobile
         heading={<h3 className="display fs-block">{title}</h3>}>
         {items.map((it, index) => {

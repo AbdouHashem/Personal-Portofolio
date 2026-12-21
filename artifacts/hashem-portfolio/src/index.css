@@ -822,6 +822,23 @@ a.social-circle:hover { transform: translateY(-2px); }
 /* Survey result cards */
 .survey-track { margin-top: var(--space-2); block-size: 0.5rem; border-radius: var(--r-pill); background: var(--line); overflow: hidden; }
 .survey-fill { block-size: 100%; inline-size: 100%; border-radius: inherit; background: color-mix(in srgb, var(--soft) 35%, transparent); }
+@media screen and (prefers-reduced-motion: no-preference) {
+  .survey-ready .survey-card:not(.is-revealed) .survey-fill { visibility: hidden; }
+  .survey-card.is-revealed .survey-fill {
+    animation: survey-grow 700ms cubic-bezier(.22, 1, .36, 1) both;
+    transform-origin: left center;
+    --survey-start: scaleX(0);
+  }
+  .survey-card.is-revealed .survey-fill:dir(rtl) { transform-origin: right center; }
+  .survey-card.is-revealed .survey-col-bar .survey-fill {
+    transform-origin: center bottom;
+    --survey-start: scaleY(0);
+  }
+}
+@keyframes survey-grow {
+  from { transform: var(--survey-start); }
+  to { transform: none; }
+}
 .survey-fill.is-top { background: var(--accent-c); }
 .survey-scale { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: var(--space-3); align-items: end; }
 .survey-col { display: grid; grid-template-rows: auto 6.5rem auto; justify-items: center; gap: var(--space-2); }
