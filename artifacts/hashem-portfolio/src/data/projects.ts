@@ -1,3 +1,4 @@
+import raseedFeedback from '@/assets/raseed/feedback-messages.gif';
 import gallery_login from '@/assets/raseed/gallery/login.webp';
 import gallery_password from '@/assets/raseed/gallery/password.webp';
 import gallery_attendance from '@/assets/raseed/gallery/attendance.webp';
@@ -687,7 +688,7 @@ export const projects: Project[] = [
           ] },
           { type: 'heading', text: 'Feedback messages' },
           { type: 'paragraph', text: 'We used bottom sheets to explain what happened and what employees could do next.' },
-          { type: 'image', image: { src: gallery_submit, width: 1440, height: 1024, alt: 'Request types, form and confirmation after submission', caption: 'A success message confirms that the request was sent.' }, tone: 'surface' },
+          { type: 'image', image: { src: raseedFeedback, width: 1904, height: 964, alt: 'Animated examples of feedback messages in the Rasd app' }, tone: 'surface' },
           { type: 'cards', columns: 2, items: [
             { title: 'Sign-in errors', text: 'An error explains when the username or password is incorrect.' },
             { title: 'Account warnings', text: 'A warning flags a different account before quick login is enabled.' },

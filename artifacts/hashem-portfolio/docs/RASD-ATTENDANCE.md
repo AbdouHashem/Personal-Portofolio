@@ -200,7 +200,7 @@ The map shows the branch name and address so employees can spot a mismatch.
 
 We used bottom sheets to explain what happened and what employees could do next.
 
-![Request types, form and confirmation after submission](../src/assets/raseed/gallery/submit.webp)
+![Animated examples of feedback messages in the Rasd app](../src/assets/raseed/feedback-messages.gif)
 
 **Sign-in errors**
 An error explains when the username or password is incorrect.
