@@ -32,7 +32,7 @@ I prepared the research plan, employee survey and stakeholder interview question
 We reviewed the themes she identified and decided which issues to address.
 
 **UI design**
-We documented the existing flows and co-designed the new screens using the design system foundations she established.
+We documented the existing flows and co-designed the screens using the style guide and component library Eng. Nermin started.
 
 **Final presentation**
 I prepared the presentation linking research findings to our design decisions.
@@ -150,13 +150,13 @@ The quick login icon was unclear. Employees struggled to find sign-out in the si
 **Requests and alerts**
 Required fields were unclear, confirmations easy to miss and some reminders poorly timed.
 
-## Adapting Saudi standards to Rasd
+## A shared style guide and component library
 
-We applied Saudi Arabia’s Unified Platforms Code to Rasd’s own colours and interface patterns.
+We used Saudi Arabia’s Unified Platforms Code as a reference for colours, typography and icons while keeping Rasd’s visual identity.
 
-![Button and input states in the Rasd design system](../src/assets/raseed/design-system.webp)
+![Rasd’s Figma style guide with colour palettes, typography, icons and reusable UI components](../src/assets/raseed/style-guide.webp)
 
-We documented button and input states so developers could reuse the same patterns across flows.
+We documented how buttons and input fields look in different states so designers and developers could reuse them across screens.
 
 ## From customer complaints to clearer feedback
 

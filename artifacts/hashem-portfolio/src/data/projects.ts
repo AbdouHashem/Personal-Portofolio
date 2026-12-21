@@ -44,7 +44,7 @@ import logoChemaFoam from '@/assets/insutech/competitors/chema-foam.webp';
 import raseedCover from '@/assets/raseed/cover-phones.webp';
 import raseedLogin from '@/assets/raseed/ui-login.webp';
 import raseedLocation from '@/assets/raseed/ui-location.webp';
-import raseedDesignSystem from '@/assets/raseed/design-system.webp';
+import rasdStyleGuide from '@/assets/raseed/style-guide.webp';
 import placeholderCover from '@/assets/covers/placeholder.svg';
 
 /**
@@ -550,7 +550,7 @@ export const projects: Project[] = [
           { type: 'cards', columns: 2, items: [
             { title: 'Research planning', text: 'I prepared the research plan, employee survey and stakeholder interview questions. Eng. Nermin, the senior UI/UX designer supervising my work, reviewed them.' },
             { title: 'Research synthesis', text: 'We reviewed the themes she identified and decided which issues to address.' },
-            { title: 'UI design', text: 'We documented the existing flows and co-designed the new screens using the design system foundations she established.' },
+            { title: 'UI design', text: 'We documented the existing flows and co-designed the screens using the style guide and component library Eng. Nermin started.' },
             { title: 'Final presentation', text: 'I prepared the presentation linking research findings to our design decisions.' },
           ] },
         ],
@@ -640,12 +640,12 @@ export const projects: Project[] = [
       },
       {
         id: 'system',
-        label: 'Design system',
-        question: 'Adapting Saudi standards to Rasd',
-        intro: 'We applied Saudi Arabia’s Unified Platforms Code to Rasd’s own colours and interface patterns.',
+        label: 'Style guide',
+        question: 'A shared style guide and component library',
+        intro: 'We used Saudi Arabia’s Unified Platforms Code as a reference for colours, typography and icons while keeping Rasd’s visual identity.',
         blocks: [
-          { type: 'image', image: { src: raseedDesignSystem, width: 1457, height: 365, alt: 'Button and input states in the Rasd design system' }, tone: 'surface' },
-          { type: 'paragraph', text: 'We documented button and input states so developers could reuse the same patterns across flows.' },
+          { type: 'image', image: { src: rasdStyleGuide, width: 3000, height: 2379, alt: 'Rasd’s Figma style guide with colour palettes, typography, icons and reusable UI components' }, tone: 'surface' },
+          { type: 'paragraph', text: 'We documented how buttons and input fields look in different states so designers and developers could reuse them across screens.' },
         ],
       },
       {
