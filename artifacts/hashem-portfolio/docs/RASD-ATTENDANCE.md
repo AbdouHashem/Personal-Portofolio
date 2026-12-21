@@ -37,7 +37,7 @@ We documented the existing flows and co-designed the new screens using the desig
 **Final presentation**
 I prepared the presentation linking research findings to our design decisions.
 
-## What the survey ratings missed
+## What employees told us about Rasd
 
 Seven members of our internal HR team answered the survey. All seven used Rasd.
 
@@ -49,27 +49,22 @@ We spoke with HR and development about day-to-day issues and technical constrain
 
 ![Seven internal HR employees rated check-in and check-out ease on a five-point scale. Interview topics include attendance requests and location checks.](../src/assets/raseed/research-plan.webp)
 
+### From the survey, translated from Arabic
+
+**Location**
+“I’m in Mecca, but the app shows my location as Buraydah.”
+
+**Confirming presence**
+“Sometimes it doesn’t work on the first try.”
+
+**Leave requests**
+“I can’t request permission to step out or take leave through the app.”
+
 **5 of 7** Relied on fingerprint login
 
 **6 of 7** Found the calendar easy to use
 
 **3 of 7** Reported poorly timed notifications
-
-Six of seven rated check-in and check-out 5 out of 5 for ease. Only three had tried confirming their presence during a shift.
-
-**How easy is it to use the attendance feature (check-in, check-out)?**
-
-- 1 — 0
-- 2 — 1
-- 3 — 0
-- 4 — 0
-- 5 — 6
-
-**Did you have trouble confirming your presence during a shift?**
-
-- I have not used the feature before — 4
-- No — 2
-- Yes — 1
 
 We couldn’t survey external clients. These responses reflect one internal HR team.
 
@@ -77,9 +72,6 @@ We couldn’t survey external clients. These responses reflect one internal HR t
 
 **Navigation**
 The quick login icon was unclear. Employees struggled to find sign-out in the side menu.
-
-**Presence checks**
-One respondent saw the wrong city in Rasd. Another sometimes needed more than one attempt to confirm their presence.
 
 **Requests and alerts**
 Required fields were unclear, confirmations easy to miss and some reminders poorly timed.

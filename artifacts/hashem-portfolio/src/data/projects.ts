@@ -558,7 +558,7 @@ export const projects: Project[] = [
       {
         id: 'research',
         label: 'Discovery',
-        question: 'What the survey ratings missed',
+        question: 'What employees told us about Rasd',
         intro: 'Seven members of our internal HR team answered the survey. All seven used Rasd.',
         blocks: [
           { type: 'cards', columns: 2, items: [
@@ -566,23 +566,21 @@ export const projects: Project[] = [
             { title: 'Stakeholder interviews', text: 'We spoke with HR and development about day-to-day issues and technical constraints.' },
           ] },
           { type: 'image', image: { src: rasdResearchPlan, width: 1600, height: 740, alt: 'Seven internal HR employees rated check-in and check-out ease on a five-point scale. Interview topics include attendance requests and location checks.' }, tone: 'surface' },
+          { type: 'heading', text: 'From the survey, translated from Arabic' },
+          { type: 'cards', columns: 3, items: [
+            { title: 'Location', text: '“I’m in Mecca, but the app shows my location as Buraydah.”' },
+            { title: 'Confirming presence', text: '“Sometimes it doesn’t work on the first try.”' },
+            { title: 'Leave requests', text: '“I can’t request permission to step out or take leave through the app.”' },
+          ] },
           { type: 'numbers', items: [
             { value: '5 of 7', label: 'Relied on fingerprint login' },
             { value: '6 of 7', label: 'Found the calendar easy to use' },
             { value: '3 of 7', label: 'Reported poorly timed notifications' },
           ] },
-          { type: 'paragraph', text: 'Six of seven rated check-in and check-out 5 out of 5 for ease. Only three had tried confirming their presence during a shift.' },
-          { type: 'survey', total: 7, caption: 'Check-in and check-out were separate from the mid-shift presence check.', items: [
-            { question: 'How easy is it to use the attendance feature (check-in, check-out)?', kind: 'scale', options: [
-              { label: '1', count: 0 }, { label: '2', count: 1 }, { label: '3', count: 0 }, { label: '4', count: 0 }, { label: '5', count: 6 } ] },
-            { question: 'Did you have trouble confirming your presence during a shift?', kind: 'choice', options: [
-              { label: 'I have not used the feature before', count: 4 }, { label: 'No', count: 2 }, { label: 'Yes', count: 1 } ] },
-          ] },
           { type: 'callout', compact: true, label: 'Research limits', text: 'We couldn’t survey external clients. These responses reflect one internal HR team.' },
           { type: 'heading', text: 'Where the experience fell short' },
-          { type: 'cards', columns: 3, items: [
+          { type: 'cards', columns: 2, items: [
             { title: 'Navigation', text: 'The quick login icon was unclear. Employees struggled to find sign-out in the side menu.' },
-            { title: 'Presence checks', text: 'One respondent saw the wrong city in Rasd. Another sometimes needed more than one attempt to confirm their presence.' },
             { title: 'Requests and alerts', text: 'Required fields were unclear, confirmations easy to miss and some reminders poorly timed.' },
           ] },
         ],
