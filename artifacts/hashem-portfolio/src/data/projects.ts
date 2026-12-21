@@ -645,7 +645,7 @@ export const projects: Project[] = [
         intro: 'We used Saudi Arabia’s Unified Platforms Code as a reference for colours, typography and icons while keeping Rasd’s visual identity.',
         blocks: [
           { type: 'image', showcase: 'rasd', image: { src: rasdStyleGuide, width: 3000, height: 2379, alt: 'Rasd’s Figma style guide with colour palettes, typography, icons and reusable UI components' }, tone: 'surface' },
-          { type: 'paragraph', text: 'We documented how buttons and input fields look in different states so designers and developers could reuse them across screens.' },
+          { type: 'paragraph', text: 'On the home screen, the same card shows when to check in, confirm presence or check out. We kept the shift and break times visible as the action changed.' },
         ],
       },
       {

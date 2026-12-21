@@ -1,3 +1,12 @@
+import failed from '@/assets/raseed/guide/failed.webp';
+import verified from '@/assets/raseed/guide/verified.webp';
+import scan from '@/assets/raseed/guide/scan.webp';
+import error from '@/assets/raseed/guide/error.webp';
+import success from '@/assets/raseed/guide/success.webp';
+import loading from '@/assets/raseed/guide/loading.webp';
+import checkOut from '@/assets/raseed/guide/checkOut.webp';
+import presence from '@/assets/raseed/guide/presence.webp';
+import checkIn from '@/assets/raseed/guide/checkIn.webp';
 import * as Tabs from '@radix-ui/react-tabs';
 import { CalendarDays, CheckCircle2, CircleAlert, Maximize2, Plus } from 'lucide-react';
 import './rasd.css';
@@ -132,11 +141,14 @@ function Inputs() {
           <div key={lang} lang={lang} dir={ar ? 'rtl' : 'ltr'} className="grid gap-5">
             {['#D2D6DB', '#175CD3', '#D92D20', '#D2D6DB'].map((borderColor, i) => (
               <div key={i} className="text-sm">
-                {ar ? 'تاريخ الطلب' : 'Request date'} <span className="text-red-700 dark:text-red-400">*</span>
+                {ar ? 'تاريخ الطلب' : 'Request date'}{' '}
+                <span className="text-red-700 dark:text-red-400">*</span>
                 <div className="my-2 flex items-center gap-2 rounded-lg border p-3" style={{ borderColor }}>
                   <CalendarDays size={18} />
                   {i === 3 ? '05/02/2025' : ar ? 'يوم/شهر/سنة' : 'DD/MM/YYYY'}
-                  {i === 3 && <CheckCircle2 size={18} className="ms-auto text-green-700 dark:text-green-400" />}
+                  {i === 3 && (
+                    <CheckCircle2 size={18} className="ms-auto text-green-700 dark:text-green-400" />
+                  )}
                 </div>
                 {i === 2 && (
                   <span className="flex items-center gap-1 text-red-700 dark:text-red-400">
@@ -163,7 +175,10 @@ function Badges() {
         ['#FEF0C7', '#B54708'],
         ['#FEE4E2', '#B42318'],
       ].map(([background, color]) => (
-        <div key={color} className="flex items-center justify-around gap-1 border-b border-[var(--line)] pb-4">
+        <div
+          key={color}
+          className="flex items-center justify-around gap-1 border-b border-[var(--line)] pb-4"
+        >
           {['Status', 'Status', 'حالة', 'حالة'].map((label, i) => (
             <span
               key={i}
@@ -180,7 +195,47 @@ function Badges() {
   );
 }
 
+function Variants({ items }: { items: [string, string][] }) {
+  return (
+    <div className="grid gap-6 md:grid-cols-3 md:items-end">
+      {items.map(([src, label]) => (
+        <figure key={src} className="mx-auto w-full max-w-[340px]">
+          <img src={src} alt={label + ' component in Arabic'} className="w-full" />
+          <figcaption className="mt-3 text-center text-sm text-[var(--soft)]">{label}</figcaption>
+        </figure>
+      ))}
+    </div>
+  );
+}
+
 const panels = {
+  Attendance: (
+    <Variants
+      items={[
+        [checkIn, 'Check in'],
+        [presence, 'Confirm presence'],
+        [checkOut, 'Check out'],
+      ]}
+    />
+  ),
+  Feedback: (
+    <Variants
+      items={[
+        [loading, 'In progress'],
+        [success, 'Success'],
+        [error, 'Error'],
+      ]}
+    />
+  ),
+  'Face scan': (
+    <Variants
+      items={[
+        [scan, 'Scanning'],
+        [verified, 'Face verified'],
+        [failed, 'Verification failed'],
+      ]}
+    />
+  ),
   Colours: <Colours brand />,
   'UI colours': <Colours brand={false} />,
   Typography: <Typography />,
@@ -191,7 +246,7 @@ const panels = {
 
 export function RasdGuide({ onOpen }: { onOpen: () => void }) {
   return (
-    <Tabs.Root defaultValue="Colours" className="rasd-guide min-w-0">
+    <Tabs.Root defaultValue="Attendance" className="rasd-guide min-w-0">
       <Tabs.List aria-label="Rasd style guide" className="mb-4 grid grid-cols-3 gap-2 md:flex md:flex-wrap">
         {Object.keys(panels).map((name) => (
           <Tabs.Trigger
