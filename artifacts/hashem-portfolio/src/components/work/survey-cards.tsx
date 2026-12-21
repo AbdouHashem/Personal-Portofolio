@@ -47,6 +47,9 @@ export function SurveyCards({ total, items, caption }: { total: number; items: S
                   <p className="mt-3 text-sm text-[var(--muted-c)]">Rating from 1 (lowest) to 5 (highest). Bars show the number of people.</p>
                 </div>
               )}
+              {it.comments?.map(comment => (
+                <blockquote key={comment} className="border-l-2 border-current pl-4 text-[var(--soft)]">“{comment}”</blockquote>
+              ))}
             </li>
           );
         })}

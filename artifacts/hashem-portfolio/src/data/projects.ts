@@ -566,16 +566,72 @@ export const projects: Project[] = [
             { title: 'Stakeholder interviews', text: 'We spoke with HR and development about day-to-day issues and technical constraints.' },
           ] },
           { type: 'image', image: { src: rasdResearchPlan, width: 1600, height: 740, alt: 'Seven internal HR employees rated check-in and check-out ease on a five-point scale. Interview topics include attendance requests and location checks.' }, tone: 'surface' },
-          { type: 'heading', text: 'From the survey, translated from Arabic' },
-          { type: 'cards', columns: 3, items: [
-            { title: 'Location', text: '“I’m in Mecca, but the app shows my location as Buraydah.”' },
-            { title: 'Confirming presence', text: '“Sometimes it doesn’t work on the first try.”' },
-            { title: 'Leave requests', text: '“I can’t request permission to step out or take leave through the app.”' },
-          ] },
-          { type: 'numbers', items: [
-            { value: '5 of 7', label: 'Relied on fingerprint login' },
-            { value: '6 of 7', label: 'Found the calendar easy to use' },
-            { value: '3 of 7', label: 'Reported poorly timed notifications' },
+          { type: 'heading', text: 'Survey responses translated from Arabic' },
+          { type: 'survey', total: 7, items: [
+            { question: 'Which sign-in method do you use most?', kind: 'choice', options: [
+              { label: 'Fingerprint (quick sign-in)', count: 5 },
+              { label: 'Email and password', count: 1 },
+              { label: 'Both', count: 1 },
+            ] },
+            { question: 'How easy is it to sign in using your preferred method?', kind: 'scale', options: [
+              { label: '1', count: 0 },
+              { label: '2', count: 0 },
+              { label: '3', count: 0 },
+              { label: '4', count: 1 },
+              { label: '5', count: 6 },
+            ] },
+            { question: 'What difficulties did you have signing in?', kind: 'choice', options: [
+              { label: 'Left a comment', count: 1 },
+              { label: 'Left blank', count: 6 },
+            ], comments: ['I haven’t had any trouble since the latest update.'] },
+            { question: 'How easy is it to check in and out?', kind: 'scale', options: [
+              { label: '1', count: 0 },
+              { label: '2', count: 1 },
+              { label: '3', count: 0 },
+              { label: '4', count: 0 },
+              { label: '5', count: 6 },
+            ] },
+            { question: 'Did you have trouble confirming your presence during a shift?', kind: 'choice', options: [
+              { label: 'Yes', count: 1 },
+              { label: 'No', count: 2 },
+              { label: 'I haven’t used this feature', count: 4 },
+            ] },
+            { question: 'What happened when you tried to confirm your presence?', kind: 'choice', options: [
+              { label: 'Left a comment', count: 2 },
+              { label: 'Left blank', count: 5 },
+            ], comments: ['I had no trouble, but the app showed Buraydah while I was in Mecca.', 'Sometimes it doesn’t work on the first try.'] },
+            { question: 'Do the daily and monthly calendars make it easy to track your attendance status?', kind: 'choice', options: [
+              { label: 'Yes', count: 6 },
+              { label: 'No', count: 1 },
+            ] },
+            { question: 'Did you have trouble submitting requests?', kind: 'choice', options: [
+              { label: 'Yes', count: 1 },
+              { label: 'No', count: 5 },
+              { label: 'Request creation was disabled', count: 1 },
+            ] },
+            { question: 'What difficulties did you have creating or reviewing requests?', kind: 'choice', options: [
+              { label: 'Left a comment', count: 1 },
+              { label: 'Left blank', count: 6 },
+            ], comments: ['I can’t request permission to step out or take leave through the app.'] },
+            { question: 'How effective are alerts and notifications at keeping you informed?', kind: 'scale', options: [
+              { label: '1', count: 1 },
+              { label: '2', count: 1 },
+              { label: '3', count: 2 },
+              { label: '4', count: 0 },
+              { label: '5', count: 3 },
+            ] },
+            { question: 'Do alerts arrive at the right time?', kind: 'choice', options: [
+              { label: 'Yes', count: 4 },
+              { label: 'No', count: 3 },
+            ] },
+            { question: 'What would you add or improve?', kind: 'choice', options: [
+              { label: 'Left a comment', count: 1 },
+              { label: 'Left blank', count: 6 },
+            ], comments: ['I’d like landscape mode. Some parts of the app don’t display properly on my tablet.'] },
+            { question: 'Would you like to leave contact details for a 15-minute interview?', kind: 'choice', options: [
+              { label: 'Provided contact details', count: 2 },
+              { label: 'Left blank', count: 5 },
+            ] },
           ] },
           { type: 'callout', compact: true, label: 'Research limits', text: 'We couldn’t survey external clients. These responses reflect one internal HR team.' },
           { type: 'heading', text: 'Where the experience fell short' },

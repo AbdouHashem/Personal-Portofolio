@@ -43,6 +43,7 @@ export type SurveyItem = {
   question: string;
   /** 'choice': labelled answers as horizontal bars. 'scale': a 1–5 rating as columns. */
   kind: 'choice' | 'scale';
+  comments?: string[];
   /** Response counts, not percentages. */
   options: { label: string; count: number }[];
 };

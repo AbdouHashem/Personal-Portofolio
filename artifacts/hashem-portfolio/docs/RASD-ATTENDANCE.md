@@ -49,22 +49,94 @@ We spoke with HR and development about day-to-day issues and technical constrain
 
 ![Seven internal HR employees rated check-in and check-out ease on a five-point scale. Interview topics include attendance requests and location checks.](../src/assets/raseed/research-plan.webp)
 
-### From the survey, translated from Arabic
+### Survey responses translated from Arabic
 
-**Location**
-“I’m in Mecca, but the app shows my location as Buraydah.”
+**Which sign-in method do you use most?**
 
-**Confirming presence**
+- Fingerprint (quick sign-in) — 5
+- Email and password — 1
+- Both — 1
+
+**How easy is it to sign in using your preferred method?**
+
+- 1 — 0
+- 2 — 0
+- 3 — 0
+- 4 — 1
+- 5 — 6
+
+**What difficulties did you have signing in?**
+
+- Left a comment — 1
+- Left blank — 6
+
+“I haven’t had any trouble since the latest update.”
+
+**How easy is it to check in and out?**
+
+- 1 — 0
+- 2 — 1
+- 3 — 0
+- 4 — 0
+- 5 — 6
+
+**Did you have trouble confirming your presence during a shift?**
+
+- Yes — 1
+- No — 2
+- I haven’t used this feature — 4
+
+**What happened when you tried to confirm your presence?**
+
+- Left a comment — 2
+- Left blank — 5
+
+“I had no trouble, but the app showed Buraydah while I was in Mecca.”
+
 “Sometimes it doesn’t work on the first try.”
 
-**Leave requests**
+**Do the daily and monthly calendars make it easy to track your attendance status?**
+
+- Yes — 6
+- No — 1
+
+**Did you have trouble submitting requests?**
+
+- Yes — 1
+- No — 5
+- Request creation was disabled — 1
+
+**What difficulties did you have creating or reviewing requests?**
+
+- Left a comment — 1
+- Left blank — 6
+
 “I can’t request permission to step out or take leave through the app.”
 
-**5 of 7** Relied on fingerprint login
+**How effective are alerts and notifications at keeping you informed?**
 
-**6 of 7** Found the calendar easy to use
+- 1 — 1
+- 2 — 1
+- 3 — 2
+- 4 — 0
+- 5 — 3
 
-**3 of 7** Reported poorly timed notifications
+**Do alerts arrive at the right time?**
+
+- Yes — 4
+- No — 3
+
+**What would you add or improve?**
+
+- Left a comment — 1
+- Left blank — 6
+
+“I’d like landscape mode. Some parts of the app don’t display properly on my tablet.”
+
+**Would you like to leave contact details for a 15-minute interview?**
+
+- Provided contact details — 2
+- Left blank — 5
 
 We couldn’t survey external clients. These responses reflect one internal HR team.
 
