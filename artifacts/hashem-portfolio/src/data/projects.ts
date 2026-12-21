@@ -586,7 +586,7 @@ export const projects: Project[] = [
             { label: 'Stakeholder interviews', text: 'We shaped the interview questions with Operations because they heard directly from customers. Reports of slow loading helped us focus on what employees saw while waiting.' },
             { label: 'Question design', text: 'We asked about habits before ratings. For sign-in, we asked which method employees used most, how easy it was and what difficulties they encountered.' },
           ] },
-          { type: 'survey', title: 'Survey responses translated from Arabic', total: 7, items: [
+          { type: 'survey', title: 'Survey results', total: 7, items: [
             { question: 'Which sign-in method do you use most?', kind: 'choice', options: [
               { label: 'Fingerprint (quick sign-in)', count: 5 },
               { label: 'Email and password', count: 1 },
@@ -660,7 +660,7 @@ export const projects: Project[] = [
       {
         id: 'system',
         label: 'Style guide',
-        question: 'A shared style guide and component library',
+        question: 'Style guide and components',
         intro: 'We used Saudi Arabia’s Unified Platforms Code as a reference for colours, typography and icons while keeping Rasd’s visual identity.',
         blocks: [
           { type: 'image', showcase: 'rasd', image: { src: rasdStyleGuide, width: 3000, height: 2379, alt: 'Rasd’s Figma style guide with colour palettes, typography, icons and reusable UI components' }, tone: 'surface' },
@@ -670,7 +670,7 @@ export const projects: Project[] = [
       {
         id: 'solution',
         label: 'Design decisions',
-        question: 'From customer complaints to clearer feedback',
+        question: 'Design decisions',
         intro: 'We split the redesign into interface updates, research-led changes and ideas for review.',
         blocks: [
           { type: 'cards', columns: 3, items: [
@@ -685,7 +685,7 @@ export const projects: Project[] = [
             { title: 'While locating', text: 'A message explains the possible delay and gives employees a way to cancel.' },
             { title: 'Before confirming', text: 'The map shows the branch name and address so employees can spot a mismatch.' },
           ] },
-          { type: 'heading', text: 'Giving each message a clear next step' },
+          { type: 'heading', text: 'Feedback messages' },
           { type: 'paragraph', text: 'We used bottom sheets to explain what happened and what employees could do next.' },
           { type: 'image', image: { src: gallery_submit, width: 1440, height: 1024, alt: 'Request types, form and confirmation after submission', caption: 'A success message confirms that the request was sent.' }, tone: 'surface' },
           { type: 'cards', columns: 2, items: [

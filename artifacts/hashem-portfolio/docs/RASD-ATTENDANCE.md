@@ -58,7 +58,7 @@ We shaped the interview questions with Operations because they heard directly fr
 **Question design**
 We asked about habits before ratings. For sign-in, we asked which method employees used most, how easy it was and what difficulties they encountered.
 
-### Survey responses translated from Arabic
+### Survey results
 
 **Which sign-in method do you use most?**
 
@@ -161,7 +161,7 @@ One employee saw the wrong city. Another sometimes needed a second attempt.
 
 Design direction — Show when Rasd is locating the employee, then display the branch and address for review.
 
-## A shared style guide and component library
+## Style guide and components
 
 We used Saudi Arabia’s Unified Platforms Code as a reference for colours, typography and icons while keeping Rasd’s visual identity.
 
@@ -171,7 +171,7 @@ The Colours tab combines Rasd blue, secondary cyan (#00B7C8), neutrals and seman
 
 On the home screen, the same card shows when to check in, confirm presence or check out. We kept the shift and break times visible as the action changed.
 
-## From customer complaints to clearer feedback
+## Design decisions
 
 We split the redesign into interface updates, research-led changes and ideas for review.
 
@@ -196,7 +196,7 @@ A message explains the possible delay and gives employees a way to cancel.
 **Before confirming**
 The map shows the branch name and address so employees can spot a mismatch.
 
-### Giving each message a clear next step
+### Feedback messages
 
 We used bottom sheets to explain what happened and what employees could do next.
 
