@@ -126,8 +126,19 @@ export function BlockView({ block, open }: { block: Block; open: OpenImage }) {
           ))}
         </ul>
       );
+    case 'researchPlan':
+      return (
+        <dl className="divide-y divide-[var(--line)] rounded-[var(--radius)] border border-[var(--line)] bg-[var(--card-c)] px-5 md:px-8">
+          {block.rows.map(({ label, text }) => (
+            <div key={label} className="grid items-baseline gap-2 py-5 md:grid-cols-[minmax(0,1fr)_3fr] md:gap-8">
+              <dt className="display font-bold text-[var(--accent-c)]">{label}</dt>
+              <dd className="max-w-[68ch] text-[var(--soft)]">{text}</dd>
+            </div>
+          ))}
+        </dl>
+      );
     case 'survey':
-      return <SurveyCards total={block.total} items={block.items} caption={block.caption} />;
+      return <SurveyCards title={block.title} total={block.total} items={block.items} caption={block.caption} />;
     case 'numbers':
       return (
         <dl className={'grid gap-px overflow-hidden rounded-[var(--radius)] border border-[var(--line)] bg-[var(--line)] ' + (block.items.length === 3 ? 'grid-cols-1 sm:grid-cols-3' : block.items.length === 4 ? 'grid-cols-2 lg:grid-cols-4' : 'grid-cols-2 sm:grid-cols-3')}>

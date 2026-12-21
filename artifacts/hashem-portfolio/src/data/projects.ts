@@ -558,16 +558,18 @@ export const projects: Project[] = [
       {
         id: 'research',
         label: 'Discovery',
-        question: 'What employees told us about Rasd',
-        intro: 'Seven members of our internal HR team answered the survey. All seven used Rasd.',
+        question: 'Planning the research',
+        intro: 'Operations had heard from customers who were left waiting while Rasd loaded. We wanted to know where employees got stuck, what happened next and what they would change.',
         blocks: [
-          { type: 'cards', columns: 2, items: [
-            { title: 'Employee survey', text: 'I asked about login habits, attendance, requests and notifications.' },
-            { title: 'Stakeholder interviews', text: 'We spoke with HR and development about day-to-day issues and technical constraints.' },
+          { type: 'researchPlan', rows: [
+            { label: 'Research scope', text: 'We mapped the questions to daily tasks, from signing in and recording attendance to checking the calendar, submitting requests and receiving alerts.' },
+            { label: 'Participant selection', text: 'We couldn’t reach external clients for the survey, so we invited colleagues who already used Rasd. Seven people from our internal HR team responded. Their answers reflect one team’s experience.' },
+            { label: 'Employee survey', text: 'We used the same questions across the team to compare how employees rated each task. Open questions gave them room to describe problems in their own words.' },
+            { label: 'Stakeholder interviews', text: 'We asked HR about day-to-day attendance issues and the development team about technical constraints. This helped us understand which changes were feasible.' },
+            { label: 'Question design', text: 'We asked about habits before ratings. For sign-in, we asked which method employees used most, how easy it was and what difficulties they encountered.' },
           ] },
           { type: 'image', image: { src: rasdResearchPlan, width: 1600, height: 740, alt: 'Seven internal HR employees rated check-in and check-out ease on a five-point scale. Interview topics include attendance requests and location checks.' }, tone: 'surface' },
-          { type: 'heading', text: 'Survey responses translated from Arabic' },
-          { type: 'survey', total: 7, items: [
+          { type: 'survey', title: 'Survey responses translated from Arabic', total: 7, items: [
             { question: 'Which sign-in method do you use most?', kind: 'choice', options: [
               { label: 'Fingerprint (quick sign-in)', count: 5 },
               { label: 'Email and password', count: 1 },
@@ -629,7 +631,6 @@ export const projects: Project[] = [
               { label: 'Left blank', count: 6 },
             ], comments: ['I’d like landscape mode. Some parts of the app don’t display properly on my tablet.'] },
           ] },
-          { type: 'callout', compact: true, label: 'Research limits', text: 'We couldn’t survey external clients. These responses reflect one internal HR team.' },
           { type: 'heading', text: 'Where the experience fell short' },
           { type: 'cards', columns: 2, items: [
             { title: 'Navigation', text: 'The quick login icon was unclear. Employees struggled to find sign-out in the side menu.' },
