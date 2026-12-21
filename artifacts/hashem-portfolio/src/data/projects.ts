@@ -43,7 +43,7 @@ import logoRockal from '@/assets/insutech/competitors/rockal.webp';
 import logoChemaFoam from '@/assets/insutech/competitors/chema-foam.webp';
 import raseedCover from '@/assets/raseed/cover-phones.webp';
 import raseedLogin from '@/assets/raseed/ui-login.webp';
-import raseedLocation from '@/assets/raseed/ui-location.webp';
+import raseedLocation from '@/assets/raseed/check-in.gif';
 import rasdStyleGuide from '@/assets/raseed/style-guide.webp';
 import placeholderCover from '@/assets/covers/placeholder.svg';
 
@@ -680,7 +680,7 @@ export const projects: Project[] = [
           ] },
           { type: 'heading', text: 'Explaining the wait during check-in' },
           { type: 'paragraph', text: 'On weak connections, employees couldn’t tell if Rasd was still finding their location.' },
-          { type: 'image', image: { src: raseedLocation, width: 1600, height: 1000, alt: 'Branch map and address alongside the locating message and Cancel action' }, tone: 'surface' },
+          { type: 'image', image: { src: raseedLocation, width: 1708, height: 927, alt: 'Rasd home screen showing the check-in action' }, tone: 'surface' },
           { type: 'cards', columns: 2, items: [
             { title: 'While locating', text: 'A message explains the possible delay and gives employees a way to cancel.' },
             { title: 'Before confirming', text: 'The map shows the branch name and address so employees can spot a mismatch.' },

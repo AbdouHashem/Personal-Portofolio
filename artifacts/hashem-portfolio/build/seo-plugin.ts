@@ -38,7 +38,7 @@ export function portfolioSeo(root: string, base: string): Plugin {
       const result = await build({
         entryPoints: [path.join(root, 'src/data/projects.ts')],
         absWorkingDir: root, platform: 'node', format: 'esm', bundle: true,
-        write: false, loader: { '.svg': 'dataurl', '.webp': 'dataurl', '.png': 'dataurl', '.jpg': 'dataurl' },
+        write: false, loader: { '.gif': 'dataurl', '.svg': 'dataurl', '.webp': 'dataurl', '.png': 'dataurl', '.jpg': 'dataurl' },
         alias: { '@': path.join(root, 'src') },
       });
       const { projects } = await import('data:text/javascript;base64,' + Buffer.from(result.outputFiles[0].text).toString('base64')) as {

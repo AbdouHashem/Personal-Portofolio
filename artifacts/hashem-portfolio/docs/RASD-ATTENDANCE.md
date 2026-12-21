@@ -188,7 +188,7 @@ Custom schedules, dark mode and tablet layouts needed further discussion.
 
 On weak connections, employees couldn’t tell if Rasd was still finding their location.
 
-![Branch map and address alongside the locating message and Cancel action](../src/assets/raseed/ui-location.webp)
+![Rasd home screen showing the check-in action](../src/assets/raseed/check-in.gif)
 
 **While locating**
 A message explains the possible delay and gives employees a way to cancel.
