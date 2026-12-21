@@ -55,7 +55,7 @@ We spoke with HR and development about day-to-day issues and technical constrain
 
 **3 of 7** Reported poorly timed notifications
 
-Six gave attendance the highest ease rating, yet four said they had never used clock-in.
+Six of seven rated check-in and check-out 5 out of 5 for ease. Only three had tried confirming their presence during a shift.
 
 **How easy is it to use the attendance feature (check-in, check-out)?**
 
@@ -65,21 +65,21 @@ Six gave attendance the highest ease rating, yet four said they had never used c
 - 4 — 0
 - 5 — 6
 
-**Did you face any challenges using the attendance feature (clock in)?**
+**Did you have trouble confirming your presence during a shift?**
 
 - I have not used the feature before — 4
 - No — 2
 - Yes — 1
 
-We couldn’t survey clients, so these ratings reflect one internal team.
+We couldn’t survey external clients. These responses reflect one internal HR team.
 
 ### Where the experience fell short
 
 **Navigation**
 The quick login icon was unclear. Employees struggled to find sign-out in the side menu.
 
-**Location and connectivity**
-HR reported wrong locations and failed check-ins on the original app.
+**Presence checks**
+One respondent saw the wrong city in Rasd. Another sometimes needed more than one attempt to confirm their presence.
 
 **Requests and alerts**
 Required fields were unclear, confirmations easy to miss and some reminders poorly timed.

@@ -571,18 +571,18 @@ export const projects: Project[] = [
             { value: '6 of 7', label: 'Found the calendar easy to use' },
             { value: '3 of 7', label: 'Reported poorly timed notifications' },
           ] },
-          { type: 'paragraph', text: 'Six gave attendance the highest ease rating, yet four said they had never used clock-in.' },
-          { type: 'survey', total: 7, caption: 'Two questions about the original attendance flow, answered by seven members of our internal HR team.', items: [
+          { type: 'paragraph', text: 'Six of seven rated check-in and check-out 5 out of 5 for ease. Only three had tried confirming their presence during a shift.' },
+          { type: 'survey', total: 7, caption: 'Check-in and check-out were separate from the mid-shift presence check.', items: [
             { question: 'How easy is it to use the attendance feature (check-in, check-out)?', kind: 'scale', options: [
               { label: '1', count: 0 }, { label: '2', count: 1 }, { label: '3', count: 0 }, { label: '4', count: 0 }, { label: '5', count: 6 } ] },
-            { question: 'Did you face any challenges using the attendance feature (clock in)?', kind: 'choice', options: [
+            { question: 'Did you have trouble confirming your presence during a shift?', kind: 'choice', options: [
               { label: 'I have not used the feature before', count: 4 }, { label: 'No', count: 2 }, { label: 'Yes', count: 1 } ] },
           ] },
-          { type: 'callout', compact: true, label: 'Research limits', text: 'We couldn’t survey clients, so these ratings reflect one internal team.' },
+          { type: 'callout', compact: true, label: 'Research limits', text: 'We couldn’t survey external clients. These responses reflect one internal HR team.' },
           { type: 'heading', text: 'Where the experience fell short' },
           { type: 'cards', columns: 3, items: [
             { title: 'Navigation', text: 'The quick login icon was unclear. Employees struggled to find sign-out in the side menu.' },
-            { title: 'Location and connectivity', text: 'HR reported wrong locations and failed check-ins on the original app.' },
+            { title: 'Presence checks', text: 'One respondent saw the wrong city in Rasd. Another sometimes needed more than one attempt to confirm their presence.' },
             { title: 'Requests and alerts', text: 'Required fields were unclear, confirmations easy to miss and some reminders poorly timed.' },
           ] },
         ],
