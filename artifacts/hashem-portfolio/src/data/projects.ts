@@ -691,7 +691,7 @@ export const projects: Project[] = [
           { type: 'image', image: { src: raseedFeedback, width: 1904, height: 964, alt: 'Animated examples of feedback messages in the Rasd app', caption: 'Examples of feedback messages in Rasd.' }, tone: 'surface' },
           { type: 'heading', text: 'One starting point for sign-in' },
           { type: 'paragraph', text: 'We labelled the sign-in options on the opening screen, including Nafath and unified login.' },
-          { type: 'image', image: { src: raseedLogin, width: 1600, height: 1000, alt: 'Opening screen with three labelled routes and their sign-in screens' }, tone: 'surface' },
+          { type: 'image', image: { src: raseedLogin, width: 1440, height: 1024, alt: 'Rasd welcome screen with routes to unified sign-in, Holy Makkah Municipality sign-in and Nafath' }, tone: 'surface' },
           { type: 'heading', text: 'Checking password requirements as you type' },
           { type: 'paragraph', text: 'During a reset, the checklist shows which rules the new password meets and what’s missing.' },
           { type: 'image', image: { src: gallery_password, width: 1440, height: 1024, alt: 'Recovery email, verification code and live password checklist' }, tone: 'surface' },
