@@ -680,7 +680,7 @@ export const projects: Project[] = [
           ] },
           { type: 'heading', text: 'Explaining the wait during check-in' },
           { type: 'paragraph', text: 'On weak connections, employees couldn’t tell if Rasd was still finding their location.' },
-          { type: 'image', image: { src: raseedLocation, width: 1708, height: 927, alt: 'Rasd home screen showing the check-in action' }, tone: 'surface' },
+          { type: 'image', image: { src: raseedLocation, width: 1920, height: 972, alt: 'Rasd home screen showing the check-in action' }, tone: 'surface' },
           { type: 'cards', columns: 2, items: [
             { title: 'While locating', text: 'A message explains the possible delay and gives employees a way to cancel.' },
             { title: 'Before confirming', text: 'The map shows the branch name and address so employees can spot a mismatch.' },
