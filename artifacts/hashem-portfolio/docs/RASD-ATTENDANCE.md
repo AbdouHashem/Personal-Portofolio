@@ -161,7 +161,7 @@ One employee saw the wrong city. Another sometimes needed a second attempt.
 
 Design direction — Show when Rasd is locating the employee, then display the branch and address for review.
 
-## Style guide and components
+## A consistent look across Rasd
 
 We used Saudi Arabia’s Unified Platforms Code as a reference for colours, typography and icons while keeping Rasd’s visual identity.
 
@@ -171,7 +171,7 @@ The Colours tab combines Rasd blue, secondary cyan (#00B7C8), neutrals and seman
 
 On the home screen, the same card shows when to check in, confirm presence or check out. We kept the shift and break times visible as the action changed.
 
-## Design decisions
+## Clearer check-ins and feedback
 
 We split the redesign into interface updates, research-led changes and ideas for review.
 

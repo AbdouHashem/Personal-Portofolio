@@ -660,7 +660,7 @@ export const projects: Project[] = [
       {
         id: 'system',
         label: 'Style guide',
-        question: 'Style guide and components',
+        question: 'A consistent look across Rasd',
         intro: 'We used Saudi Arabia’s Unified Platforms Code as a reference for colours, typography and icons while keeping Rasd’s visual identity.',
         blocks: [
           { type: 'image', showcase: 'rasd', image: { src: rasdStyleGuide, width: 3000, height: 2379, alt: 'Rasd’s Figma style guide with colour palettes, typography, icons and reusable UI components' }, tone: 'surface' },
@@ -670,7 +670,7 @@ export const projects: Project[] = [
       {
         id: 'solution',
         label: 'Design decisions',
-        question: 'Design decisions',
+        question: 'Clearer check-ins and feedback',
         intro: 'We split the redesign into interface updates, research-led changes and ideas for review.',
         blocks: [
           { type: 'cards', columns: 3, items: [
