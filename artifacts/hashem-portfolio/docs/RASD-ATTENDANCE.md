@@ -26,7 +26,7 @@ WOSS aimed to align the app with Saudi Arabia’s Unified Platforms Code while m
 We set out to simplify daily check-ins, improve employee satisfaction and give developers reusable components across Rasd.
 
 **Research planning**
-I prepared the research plan, employee survey and stakeholder interview questions. Eng. Nermin, the senior UI/UX designer supervising my work, reviewed them.
+I prepared the research plan and survey, then worked with Operations on the interview questions. Eng. Nermin, my senior designer, reviewed the materials.
 
 **Research synthesis**
 We reviewed the themes she identified and decided which issues to address.
@@ -51,12 +51,12 @@ We couldn’t reach external clients for the survey, so we invited colleagues wh
 We used the same questions across the team to compare how employees rated each task. Open questions gave them room to describe problems in their own words.
 
 **Stakeholder interviews**
-We asked HR about day-to-day attendance issues and the development team about technical constraints. This helped us understand which changes were feasible.
+We shaped the interview questions with Operations because they heard directly from customers. Reports of slow loading helped us focus on what employees saw while waiting.
 
 **Question design**
 We asked about habits before ratings. For sign-in, we asked which method employees used most, how easy it was and what difficulties they encountered.
 
-![Seven internal HR employees rated check-in and check-out ease on a five-point scale. Interview topics include attendance requests and location checks.](../src/assets/raseed/research-plan.webp)
+![Seven internal HR employees rated check-in and check-out ease on a five-point scale. We developed interview questions with Operations based on customer feedback about loading delays.](../src/assets/raseed/research-plan.webp)
 
 ### Survey responses translated from Arabic
 

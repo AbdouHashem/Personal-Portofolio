@@ -548,7 +548,7 @@ export const projects: Project[] = [
         intro: 'We set out to simplify daily check-ins, improve employee satisfaction and give developers reusable components across Rasd.',
         blocks: [
           { type: 'cards', columns: 2, items: [
-            { title: 'Research planning', text: 'I prepared the research plan, employee survey and stakeholder interview questions. Eng. Nermin, the senior UI/UX designer supervising my work, reviewed them.' },
+            { title: 'Research planning', text: 'I prepared the research plan and survey, then worked with Operations on the interview questions. Eng. Nermin, my senior designer, reviewed the materials.' },
             { title: 'Research synthesis', text: 'We reviewed the themes she identified and decided which issues to address.' },
             { title: 'UI design', text: 'We documented the existing flows and co-designed the screens using the style guide and component library Eng. Nermin started.' },
             { title: 'Final presentation', text: 'I prepared the presentation linking research findings to our design decisions.' },
@@ -565,10 +565,10 @@ export const projects: Project[] = [
             { label: 'Research scope', text: 'We mapped the questions to daily tasks, from signing in and recording attendance to checking the calendar, submitting requests and receiving alerts.' },
             { label: 'Participant selection', text: 'We couldn’t reach external clients for the survey, so we invited colleagues who already used Rasd. Seven people from our internal HR team responded. Their answers reflect one team’s experience.' },
             { label: 'Employee survey', text: 'We used the same questions across the team to compare how employees rated each task. Open questions gave them room to describe problems in their own words.' },
-            { label: 'Stakeholder interviews', text: 'We asked HR about day-to-day attendance issues and the development team about technical constraints. This helped us understand which changes were feasible.' },
+            { label: 'Stakeholder interviews', text: 'We shaped the interview questions with Operations because they heard directly from customers. Reports of slow loading helped us focus on what employees saw while waiting.' },
             { label: 'Question design', text: 'We asked about habits before ratings. For sign-in, we asked which method employees used most, how easy it was and what difficulties they encountered.' },
           ] },
-          { type: 'image', image: { src: rasdResearchPlan, width: 1600, height: 740, alt: 'Seven internal HR employees rated check-in and check-out ease on a five-point scale. Interview topics include attendance requests and location checks.' }, tone: 'surface' },
+          { type: 'image', image: { src: rasdResearchPlan, width: 1600, height: 740, alt: 'Seven internal HR employees rated check-in and check-out ease on a five-point scale. We developed interview questions with Operations based on customer feedback about loading delays.' }, tone: 'surface' },
           { type: 'survey', title: 'Survey responses translated from Arabic', total: 7, items: [
             { question: 'Which sign-in method do you use most?', kind: 'choice', options: [
               { label: 'Fingerprint (quick sign-in)', count: 5 },
