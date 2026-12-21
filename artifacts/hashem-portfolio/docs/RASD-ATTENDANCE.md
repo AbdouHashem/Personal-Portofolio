@@ -210,12 +210,6 @@ We labelled the sign-in options on the opening screen, including Nafath and unif
 
 ![Opening screen with three labelled routes and their sign-in screens](../src/assets/raseed/ui-login.webp)
 
-### Checking password requirements as you type
-
-During a reset, the checklist shows which rules the new password meets and what’s missing.
-
-![Recovery email, verification code and live password checklist](../src/assets/raseed/gallery/password.webp)
-
 ### One home screen for the working day
 
 The main action changes from check-in to presence confirmation and then check-out.
