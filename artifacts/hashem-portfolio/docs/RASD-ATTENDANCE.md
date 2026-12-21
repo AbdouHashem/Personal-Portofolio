@@ -202,20 +202,17 @@ We used bottom sheets to explain what happened and what employees could do next.
 
 ![Animated examples of feedback messages in the Rasd app](../src/assets/raseed/feedback-messages.gif)
 
-**Sign-in errors**
-An error explains when the username or password is incorrect.
+**Face verification**
+A confirmation lets employees continue after a successful face scan.
 
-**Account warnings**
-A warning flags a different account before quick login is enabled.
+**Incorrect password**
+An error explains that the previous password is incorrect and asks the employee to try again.
 
-**Request confirmations**
+**Request submitted**
 A success message confirms that the request was sent.
 
-**App updates**
-An update notice links directly to the update action.
-
-**Attendance reminders**
-A prompt takes employees to their reminder settings.
+**Invalid attendance time**
+A warning explains that the entered time falls outside the allowed period.
 
 ### One starting point for sign-in
 
