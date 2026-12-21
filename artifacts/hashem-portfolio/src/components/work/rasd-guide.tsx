@@ -65,7 +65,7 @@ function Typography() {
       ].map(([size, line]) => (
         <div
           key={size}
-          className="grid items-center gap-2 border-t border-gray-200 py-3 sm:grid-cols-[7rem_1fr]"
+          className="grid items-center gap-2 border-t border-[var(--line)] py-3 sm:grid-cols-[7rem_1fr]"
         >
           <span className="font-mono text-xs">
             {size} / {line} px
@@ -96,7 +96,7 @@ function Buttons() {
       {actions.map((bg, i) => (
         <div
           key={bg}
-          className="flex flex-wrap items-center gap-2 rounded-xl bg-[#f3f4f6] p-3"
+          className="flex flex-wrap items-center gap-2 rounded-xl border border-[var(--line)] p-3"
           lang="ar"
           dir="rtl"
         >
@@ -132,14 +132,14 @@ function Inputs() {
           <div key={lang} lang={lang} dir={ar ? 'rtl' : 'ltr'} className="grid gap-5">
             {['#D2D6DB', '#175CD3', '#D92D20', '#D2D6DB'].map((borderColor, i) => (
               <div key={i} className="text-sm">
-                {ar ? 'تاريخ الطلب' : 'Request date'} <span className="text-red-700">*</span>
+                {ar ? 'تاريخ الطلب' : 'Request date'} <span className="text-red-700 dark:text-red-400">*</span>
                 <div className="my-2 flex items-center gap-2 rounded-lg border p-3" style={{ borderColor }}>
                   <CalendarDays size={18} />
                   {i === 3 ? '05/02/2025' : ar ? 'يوم/شهر/سنة' : 'DD/MM/YYYY'}
-                  {i === 3 && <CheckCircle2 size={18} className="ms-auto text-green-600" />}
+                  {i === 3 && <CheckCircle2 size={18} className="ms-auto text-green-700 dark:text-green-400" />}
                 </div>
                 {i === 2 && (
-                  <span className="flex items-center gap-1 text-red-700">
+                  <span className="flex items-center gap-1 text-red-700 dark:text-red-400">
                     <CircleAlert size={15} />
                     {ar ? 'اختر تاريخًا' : 'Select a date'}
                   </span>
@@ -163,7 +163,7 @@ function Badges() {
         ['#FEF0C7', '#B54708'],
         ['#FEE4E2', '#B42318'],
       ].map(([background, color]) => (
-        <div key={color} className="flex items-center justify-around gap-1 border-b border-gray-100 pb-4">
+        <div key={color} className="flex items-center justify-around gap-1 border-b border-[var(--line)] pb-4">
           {['Status', 'Status', 'حالة', 'حالة'].map((label, i) => (
             <span
               key={i}
@@ -207,7 +207,7 @@ export function RasdGuide({ onOpen }: { onOpen: () => void }) {
         <Tabs.Content
           key={name}
           value={name}
-          className="rounded-[var(--radius)] bg-white p-3 text-[#111927] sm:p-8"
+          className="rounded-[var(--radius)] border border-[var(--line)] bg-transparent p-3 text-inherit sm:p-8"
         >
           {panel}
         </Tabs.Content>
