@@ -53,7 +53,7 @@ export type Block =
   | { type: 'paragraph'; text: string }
   | { type: 'list'; label?: string; items: string[]; ordered?: boolean; /** Two columns, no markers: for short takeaways. */ columns?: 2 }
   | { type: 'chips'; label?: string; items: string[] }
-  | { type: 'image'; image: ProjectImage; tone?: Tone }
+  | { type: 'image'; image: ProjectImage; showcase?: 'rasd'; tone?: Tone }
   | { type: 'decisions'; items: DecisionItem[] }
   | { type: 'compare'; before: ProjectImage; after: ProjectImage; beforeLabel?: string; afterLabel?: string; caption?: string; tone?: Tone; notes?: { side: 'before' | 'after'; x: number; y: number; title: string; text?: string }[] }
   | { type: 'twoUp'; images: [ProjectImage, ProjectImage]; tone?: Tone }

@@ -644,7 +644,7 @@ export const projects: Project[] = [
         question: 'A shared style guide and component library',
         intro: 'We used Saudi Arabia’s Unified Platforms Code as a reference for colours, typography and icons while keeping Rasd’s visual identity.',
         blocks: [
-          { type: 'image', image: { src: rasdStyleGuide, width: 3000, height: 2379, alt: 'Rasd’s Figma style guide with colour palettes, typography, icons and reusable UI components' }, tone: 'surface' },
+          { type: 'image', showcase: 'rasd', image: { src: rasdStyleGuide, width: 3000, height: 2379, alt: 'Rasd’s Figma style guide with colour palettes, typography, icons and reusable UI components' }, tone: 'surface' },
           { type: 'paragraph', text: 'We documented how buttons and input fields look in different states so designers and developers could reuse them across screens.' },
         ],
       },

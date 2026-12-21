@@ -1,3 +1,4 @@
+import { RasdGuide } from './rasd-guide';
 import { useTranslation } from 'react-i18next';
 import { Maximize2, PlayCircle } from 'lucide-react';
 import type { Block, ProjectImage, Tone } from '@/data/project-types';
@@ -67,6 +68,7 @@ export function BlockView({ block, open }: { block: Block; open: OpenImage }) {
         </div>
       );
     case 'image':
+      if (block.showcase === 'rasd') return <RasdGuide onOpen={() => open(block.image)} />;
       return <Figure image={block.image} open={open} tone={block.tone} ratio="max-h-[70vh]" />;
     case 'decisions':
       return <Decisions items={block.items} open={open} />;

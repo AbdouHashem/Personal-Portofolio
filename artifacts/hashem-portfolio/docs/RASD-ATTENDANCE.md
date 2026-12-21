@@ -154,6 +154,8 @@ Required fields were unclear, confirmations easy to miss and some reminders poor
 
 We used Saudi Arabia’s Unified Platforms Code as a reference for colours, typography and icons while keeping Rasd’s visual identity.
 
+The interactive guide shows Rasd colours, UI colours, Arabic typography, buttons, input fields and status badges. The full Figma board opens separately.
+
 ![Rasd’s Figma style guide with colour palettes, typography, icons and reusable UI components](../src/assets/raseed/style-guide.webp)
 
 We documented how buttons and input fields look in different states so designers and developers could reuse them across screens.
