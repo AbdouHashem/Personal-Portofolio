@@ -23,9 +23,9 @@ export function ProjectCard({ project, index }: Props) {
             <p className="card-title" title={project.title}>
               <AddText text={project.title} />
             </p>
-            <ul className="mt-3 flex flex-wrap gap-1.5" aria-label={t('work.categories')}>
+            {project.comingSoon ? <p className="mt-3 text-[var(--muted-c)]">Coming soon</p> : <ul className="mt-3 flex flex-wrap gap-1.5" aria-label={t('work.categories')}>
               {project.categories.map((c) => <li key={c} className="chip chip-quiet card-chip">{c}</li>)}
-            </ul>
+            </ul>}
           </div>
           <span className="circle-btn size-12 shrink-0 sm:size-14" aria-hidden><ArrowUpRight className="arrow size-[45%]" strokeWidth={2.25} /></span>
         </div>

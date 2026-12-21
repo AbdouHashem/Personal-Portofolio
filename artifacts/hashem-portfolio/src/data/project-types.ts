@@ -129,4 +129,5 @@ export interface Project {
   sections: ProjectSection[];
   /** True while the entry is a labelled placeholder. */
   placeholder?: boolean;
+  comingSoon?: boolean;
 }

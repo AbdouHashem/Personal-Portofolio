@@ -2,7 +2,7 @@ import { useMemo, useState } from 'react';
 import { useTranslation } from 'react-i18next';
 import { Link } from 'react-router-dom';
 import { ArrowRight } from 'lucide-react';
-import { projects, projectCategories } from '@/data/projects';
+import { mentorshipProjects, projects, projectCategories } from '@/data/projects';
 import { ProjectCard } from './project-card';
 
 const ALL = '__all__';
@@ -12,7 +12,7 @@ const SHOW_PROJECT_FILTERS = false;
 export function WorkSection({ featuredOnly = false }: { featuredOnly?: boolean }) {
   const { t } = useTranslation();
   const Heading = featuredOnly ? 'h2' : 'h1';
-  const collection = useMemo(() => featuredOnly ? projects.slice(0, 4) : projects, [featuredOnly]);
+  const collection = useMemo(() => featuredOnly ? mentorshipProjects : projects, [featuredOnly]);
   const [active, setActive] = useState<string>(ALL);
   const visible = useMemo(
     () => (!SHOW_PROJECT_FILTERS || active === ALL ? collection : collection.filter((p) => p.categories.includes(active))),

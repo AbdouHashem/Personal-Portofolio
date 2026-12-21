@@ -100,7 +100,7 @@ function CaseStudy({ project }: { project: Project }) {
 
       {project.quickLook && <div><QuickLook label={project.quickLook.label} images={project.quickLook.images} open={open} /></div>}
 
-      {project.sections.length === 0 ? (
+      {project.comingSoon ? null : project.sections.length === 0 ? (
         <section className="container-site py-24">
           <div className="callout max-w-3xl">
             <p className="display fs-block">{t('case.writingTitle')}</p>

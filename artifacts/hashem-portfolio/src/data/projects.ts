@@ -52,7 +52,24 @@ import placeholderCover from '@/assets/covers/placeholder.svg';
  * the card, the filters, the /work/:slug page and "Other projects" all derive from it.
  * Guide: docs/AUTHORING-PROJECTS.md
  */
+export const mentorshipProjects: Project[] = [
+  { slug: 'bosta-dashboard-redesign-challenge', title: 'Bosta Dashboard Redesign Challenge' },
+  { slug: 'domain-design-system', title: 'Domain Design System' },
+].map(({ slug, title }): Project => ({
+  slug,
+  title,
+  summary: 'Coming soon',
+  description: 'Coming soon',
+  categories: [],
+  cover: { src: placeholderCover, alt: '', fit: 'cover', tone: 'surface' },
+  meta: { role: '', timeline: '', domain: '', tools: [] },
+  caseStudy: { kicker: '', title, subtitle: 'Coming soon', hideCover: true },
+  sections: [],
+  comingSoon: true,
+}));
+
 export const projects: Project[] = [
+  ...mentorshipProjects,
   {
     slug: 'insutech-website-revamping',
     title: 'Insutech Website Revamping',
