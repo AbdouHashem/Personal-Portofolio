@@ -209,15 +209,12 @@ function Variants({ items }: { items: [string, string][] }) {
 }
 
 const panels = {
-  Attendance: (
-    <Variants
-      items={[
-        [checkIn, 'Check in'],
-        [presence, 'Confirm presence'],
-        [checkOut, 'Check out'],
-      ]}
-    />
-  ),
+  Colours: <Colours brand />,
+  'UI colours': <Colours brand={false} />,
+  Typography: <Typography />,
+  Buttons: <Buttons />,
+  Badges: <Badges />,
+  Inputs: <Inputs />,
   Feedback: (
     <Variants
       items={[
@@ -236,17 +233,20 @@ const panels = {
       ]}
     />
   ),
-  Colours: <Colours brand />,
-  'UI colours': <Colours brand={false} />,
-  Typography: <Typography />,
-  Buttons: <Buttons />,
-  Inputs: <Inputs />,
-  Badges: <Badges />,
+  Attendance: (
+    <Variants
+      items={[
+        [checkIn, 'Check in'],
+        [presence, 'Confirm presence'],
+        [checkOut, 'Check out'],
+      ]}
+    />
+  ),
 };
 
 export function RasdGuide({ onOpen }: { onOpen: () => void }) {
   return (
-    <Tabs.Root defaultValue="Attendance" className="rasd-guide min-w-0">
+    <Tabs.Root defaultValue="Colours" className="rasd-guide min-w-0">
       <Tabs.List aria-label="Rasd style guide" className="mb-4 grid grid-cols-3 gap-2 md:flex md:flex-wrap">
         {Object.keys(panels).map((name) => (
           <Tabs.Trigger
