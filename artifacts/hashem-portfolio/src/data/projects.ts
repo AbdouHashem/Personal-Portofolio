@@ -628,10 +628,6 @@ export const projects: Project[] = [
               { label: 'Left a comment', count: 1 },
               { label: 'Left blank', count: 6 },
             ], comments: ['I’d like landscape mode. Some parts of the app don’t display properly on my tablet.'] },
-            { question: 'Would you like to leave contact details for a 15-minute interview?', kind: 'choice', options: [
-              { label: 'Provided contact details', count: 2 },
-              { label: 'Left blank', count: 5 },
-            ] },
           ] },
           { type: 'callout', compact: true, label: 'Research limits', text: 'We couldn’t survey external clients. These responses reflect one internal HR team.' },
           { type: 'heading', text: 'Where the experience fell short' },

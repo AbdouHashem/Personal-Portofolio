@@ -133,11 +133,6 @@ We spoke with HR and development about day-to-day issues and technical constrain
 
 “I’d like landscape mode. Some parts of the app don’t display properly on my tablet.”
 
-**Would you like to leave contact details for a 15-minute interview?**
-
-- Provided contact details — 2
-- Left blank — 5
-
 We couldn’t survey external clients. These responses reflect one internal HR team.
 
 ### Where the experience fell short
