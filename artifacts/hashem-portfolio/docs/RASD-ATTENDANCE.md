@@ -198,21 +198,11 @@ The map shows the branch name and address so employees can spot a mismatch.
 
 ### Feedback messages
 
-We used bottom sheets to explain what happened and what employees could do next.
+We used bottom sheets throughout Rasd to confirm success, explain errors and warn employees when something needed their attention.
 
 ![Animated examples of feedback messages in the Rasd app](../src/assets/raseed/feedback-messages.gif)
 
-**Face verification**
-A confirmation lets employees continue after a successful face scan.
-
-**Incorrect password**
-An error explains that the previous password is incorrect and asks the employee to try again.
-
-**Request submitted**
-A success message confirms that the request was sent.
-
-**Invalid attendance time**
-A warning explains that the entered time falls outside the allowed period.
+Examples of feedback messages in Rasd.
 
 ### One starting point for sign-in
 
