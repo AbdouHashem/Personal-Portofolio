@@ -13,7 +13,7 @@ import './rasd.css';
 
 const palettes = {
   'Primary · Blue': 'E8EFFB B7CCF1 94B4EB 6492E2 457DDC 175CD3 1554C0 104196 0D3374 0A2759',
-  'Secondary · Green': 'E6F8F5 B3EAE1 8EE0D2 5AD1BE 3AC9B1 09BB9E 08AA90 068570 056757 044F42',
+  'Secondary · Cyan': 'E6F8FA B0E9EE 8ADDE6 54CFDA 33C5D3 00B7C8 00A7B6 00828E 00656E 004D54',
   Neutral: 'FCFCFD F9FAFB F3F4F6 E5E7EB D2D6DB 9DA4AE 6C737F 4D5761 384250 1F2A37 111927 0D121C',
   Error: 'FFFBFA FEF3F2 FEE4E2 FECDCA FDA29B F97066 F04438 D92D20 B42318 912018 7A271A 55160C',
   Warning: 'FFFCF5 FFFAE8 FEF0C7 FEDF89 FEC84B FDB022 F79009 DC6803 B54708 93370D 7A2E0E 4E1D09',
@@ -21,40 +21,37 @@ const palettes = {
   Success: 'F6FEF9 ECFDF3 DCFCE7 ABEFC6 75E0A7 47CD89 17B26A 079455 067647 085D3A 074D31 053321',
 };
 
-function Colours({ brand }: { brand: boolean }) {
+function Colours() {
   return (
     <div className="grid gap-5">
-      {Object.entries(palettes)
-        .filter((_, i) => i < 2 === brand)
-        .map(([name, values]) => {
-          const colours = values.split(' ');
-          return (
-            <div key={name}>
-              <h4 className="mb-2 font-semibold">{name}</h4>
-              <div
-                className={
-                  brand
-                    ? 'grid grid-cols-5 xl:grid-cols-10'
-                    : 'grid grid-cols-4 md:grid-cols-6 xl:grid-cols-12'
-                }
-              >
-                {colours.map((hex, i) => (
-                  <div key={hex} className="min-w-0 pb-2 text-center font-mono text-[11px] lg:text-xs">
-                    <div className={brand ? 'h-16' : 'h-9'} style={{ backgroundColor: '#' + hex }} />
-                    <div className="mt-1 font-bold">
-                      {
-                        (brand
-                          ? [50, 100, 200, 300, 400, 500, 600, 700, 800, 900]
-                          : [25, 50, 100, 200, 300, 400, 500, 600, 700, 800, 900, 950])[i]
-                      }
-                    </div>
-                    #{hex}
+      {Object.entries(palettes).map(([name, values]) => {
+        const colours = values.split(' ');
+        const brand = colours.length === 10;
+        return (
+          <div key={name}>
+            <h4 className="mb-2 font-semibold">{name}</h4>
+            <div
+              className={
+                brand ? 'grid grid-cols-5 xl:grid-cols-10' : 'grid grid-cols-4 md:grid-cols-6 xl:grid-cols-12'
+              }
+            >
+              {colours.map((hex, i) => (
+                <div key={hex} className="min-w-0 pb-2 text-center font-mono text-[11px] lg:text-xs">
+                  <div className={brand ? 'h-16' : 'h-9'} style={{ backgroundColor: '#' + hex }} />
+                  <div className="mt-1 font-bold">
+                    {
+                      (brand
+                        ? [50, 100, 200, 300, 400, 500, 600, 700, 800, 900]
+                        : [25, 50, 100, 200, 300, 400, 500, 600, 700, 800, 900, 950])[i]
+                    }
                   </div>
-                ))}
-              </div>
+                  #{hex}
+                </div>
+              ))}
             </div>
-          );
-        })}
+          </div>
+        );
+      })}
     </div>
   );
 }
@@ -98,7 +95,7 @@ function Typography() {
   );
 }
 
-const actions = ['#175CD3', '#00B4C5', '#FFFFFF', '#F04438', '#F79009', '#17B26A', '#9DA4AE', '#D2D6DB'];
+const actions = ['#175CD3', '#00B7C8', '#FFFFFF', '#F04438', '#F79009', '#17B26A', '#9DA4AE', '#D2D6DB'];
 function Buttons() {
   return (
     <div className="grid gap-5 sm:grid-cols-2">
@@ -209,8 +206,7 @@ function Variants({ items }: { items: [string, string][] }) {
 }
 
 const panels = {
-  Colours: <Colours brand />,
-  'UI colours': <Colours brand={false} />,
+  Colours: <Colours />,
   Typography: <Typography />,
   Buttons: <Buttons />,
   Badges: <Badges />,
@@ -247,7 +243,10 @@ const panels = {
 export function RasdGuide({ onOpen }: { onOpen: () => void }) {
   return (
     <Tabs.Root defaultValue="Colours" className="rasd-guide min-w-0">
-      <Tabs.List aria-label="Rasd style guide" className="mb-4 grid grid-cols-3 gap-2 md:flex md:flex-wrap">
+      <Tabs.List
+        aria-label="Rasd style guide"
+        className="mb-4 grid grid-cols-2 gap-2 min-[380px]:grid-cols-4 md:flex md:flex-wrap"
+      >
         {Object.keys(panels).map((name) => (
           <Tabs.Trigger
             key={name}
