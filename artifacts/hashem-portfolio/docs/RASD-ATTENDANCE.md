@@ -142,13 +142,24 @@ We asked about habits before ratings. For sign-in, we asked which method employe
 
 “I’d like landscape mode. Some parts of the app don’t display properly on my tablet.”
 
-### Where the experience fell short
+### Research insights
 
-**Navigation**
-The quick login icon was unclear. Employees struggled to find sign-out in the side menu.
+We paired ratings with comments from seven internal HR users to decide what to keep and where employees needed more control.
 
-**Requests and alerts**
-Required fields were unclear, confirmations easy to miss and some reminders poorly timed.
+**5/7 · Fingerprint sign-in**
+Fingerprint was the most common sign-in method in our sample.
+
+Design direction — Keep fingerprint sign-in visible beside the password option.
+
+**3/7 · Reminder timing**
+Alerts arrived at the wrong time for some employees, even within the same team.
+
+Design direction — Let employees set separate reminders for check-in and check-out.
+
+**2/7 · Presence checks**
+One employee saw the wrong city. Another sometimes needed a second attempt.
+
+Design direction — Show when Rasd is locating the employee, then display the branch and address for review.
 
 ## A shared style guide and component library
 

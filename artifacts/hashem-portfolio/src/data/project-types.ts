@@ -49,6 +49,7 @@ export type SurveyItem = {
 };
 
 export type Block =
+  | { type: 'insights'; total: number; items: { count: number; title: string; finding: string; direction: string }[] }
   | { type: 'heading'; text: string }
   | { type: 'paragraph'; text: string }
   | { type: 'list'; label?: string; items: string[]; ordered?: boolean; /** Two columns, no markers: for short takeaways. */ columns?: 2 }

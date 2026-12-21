@@ -631,10 +631,12 @@ export const projects: Project[] = [
               { label: 'Left blank', count: 6 },
             ], comments: ['I’d like landscape mode. Some parts of the app don’t display properly on my tablet.'] },
           ] },
-          { type: 'heading', text: 'Where the experience fell short' },
-          { type: 'cards', columns: 2, items: [
-            { title: 'Navigation', text: 'The quick login icon was unclear. Employees struggled to find sign-out in the side menu.' },
-            { title: 'Requests and alerts', text: 'Required fields were unclear, confirmations easy to miss and some reminders poorly timed.' },
+          { type: 'heading', text: 'Research insights' },
+          { type: 'paragraph', text: 'We paired ratings with comments from seven internal HR users to decide what to keep and where employees needed more control.' },
+          { type: 'insights', total: 7, items: [
+            { count: 5, title: 'Fingerprint sign-in', finding: 'Fingerprint was the most common sign-in method in our sample.', direction: 'Keep fingerprint sign-in visible beside the password option.' },
+            { count: 3, title: 'Reminder timing', finding: 'Alerts arrived at the wrong time for some employees, even within the same team.', direction: 'Let employees set separate reminders for check-in and check-out.' },
+            { count: 2, title: 'Presence checks', finding: 'One employee saw the wrong city. Another sometimes needed a second attempt.', direction: 'Show when Rasd is locating the employee, then display the branch and address for review.' },
           ] },
         ],
       },

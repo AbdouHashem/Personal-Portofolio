@@ -1,6 +1,6 @@
 import { RasdGuide } from './rasd-guide';
 import { useTranslation } from 'react-i18next';
-import { Maximize2, PlayCircle } from 'lucide-react';
+import { Maximize2, PlayCircle, Paperclip } from 'lucide-react';
 import type { Block, ProjectImage, Tone } from '@/data/project-types';
 import { AddText } from '@/lib/add-text';
 import { TreeDiagram } from './tree-diagram';
@@ -124,6 +124,26 @@ export function BlockView({ block, open }: { block: Block; open: OpenImage }) {
                 <div><dt className="kicker">Wants</dt><dd className="mt-1 text-[var(--soft)]">{p.wants}</dd></div>
                 <div><dt className="kicker">Frustrated by</dt><dd className="mt-1 text-[var(--soft)]">{p.frustration}</dd></div>
               </dl>
+            </li>
+          ))}
+        </ul>
+      );
+    case 'insights':
+      return (
+        <ul className="grid min-w-0 gap-5 lg:grid-cols-3">
+          {block.items.map(item => (
+            <li key={item.title} className="flex flex-col gap-3 rounded-[var(--radius)] border border-[var(--line)] bg-[var(--card-c)] p-6">
+              <div className="flex items-center gap-2 text-[var(--accent-c)]">
+                <strong className="display text-3xl">{item.count}/{block.total}</strong>
+                <span className="text-sm">participants</span>
+                <Paperclip aria-hidden className="ms-auto -rotate-12" />
+              </div>
+              <h4 className="display text-xl">{item.title}</h4>
+              <p className="pb-2 text-[var(--soft)]">{item.finding}</p>
+              <div className="mt-auto lg:min-h-[6.5rem] border-t border-[var(--line)] pt-4">
+                <p className="kicker mb-2">Design direction</p>
+                <p>{item.direction}</p>
+              </div>
             </li>
           ))}
         </ul>
