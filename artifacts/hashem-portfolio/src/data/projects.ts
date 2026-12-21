@@ -54,7 +54,7 @@ import placeholderCover from '@/assets/covers/placeholder.svg';
  */
 export const mentorshipProjects: Project[] = [
   { slug: 'bosta-dashboard-redesign-challenge', title: 'Bosta Dashboard Redesign Challenge' },
-  { slug: 'domain-design-system', title: 'Domain Design System' },
+  { slug: 'domain-design-system', title: 'Damen Design System' },
 ].map(({ slug, title }): Project => ({
   slug,
   title,
