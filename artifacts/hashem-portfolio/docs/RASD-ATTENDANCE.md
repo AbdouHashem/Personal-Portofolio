@@ -41,6 +41,8 @@ I prepared the presentation linking research findings to our design decisions.
 
 Operations had heard from customers who were left waiting while Rasd loaded. We wanted to know where employees got stuck, what happened next and what they would change.
 
+![Seven internal HR employees rated check-in and check-out ease on a five-point scale. We developed interview questions with Operations based on customer feedback about loading delays.](../src/assets/raseed/research-plan.webp)
+
 **Research scope**
 We mapped the questions to daily tasks, from signing in and recording attendance to checking the calendar, submitting requests and receiving alerts.
 
@@ -55,8 +57,6 @@ We shaped the interview questions with Operations because they heard directly fr
 
 **Question design**
 We asked about habits before ratings. For sign-in, we asked which method employees used most, how easy it was and what difficulties they encountered.
-
-![Seven internal HR employees rated check-in and check-out ease on a five-point scale. We developed interview questions with Operations based on customer feedback about loading delays.](../src/assets/raseed/research-plan.webp)
 
 ### Survey responses translated from Arabic
 

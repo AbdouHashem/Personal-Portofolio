@@ -561,6 +561,7 @@ export const projects: Project[] = [
         question: 'Planning the research',
         intro: 'Operations had heard from customers who were left waiting while Rasd loaded. We wanted to know where employees got stuck, what happened next and what they would change.',
         blocks: [
+          { type: 'image', image: { src: rasdResearchPlan, width: 1600, height: 740, alt: 'Seven internal HR employees rated check-in and check-out ease on a five-point scale. We developed interview questions with Operations based on customer feedback about loading delays.' }, tone: 'surface' },
           { type: 'researchPlan', rows: [
             { label: 'Research scope', text: 'We mapped the questions to daily tasks, from signing in and recording attendance to checking the calendar, submitting requests and receiving alerts.' },
             { label: 'Participant selection', text: 'We couldn’t reach external clients for the survey, so we invited colleagues who already used Rasd. Seven people from our internal HR team responded. Their answers reflect one team’s experience.' },
@@ -568,7 +569,6 @@ export const projects: Project[] = [
             { label: 'Stakeholder interviews', text: 'We shaped the interview questions with Operations because they heard directly from customers. Reports of slow loading helped us focus on what employees saw while waiting.' },
             { label: 'Question design', text: 'We asked about habits before ratings. For sign-in, we asked which method employees used most, how easy it was and what difficulties they encountered.' },
           ] },
-          { type: 'image', image: { src: rasdResearchPlan, width: 1600, height: 740, alt: 'Seven internal HR employees rated check-in and check-out ease on a five-point scale. We developed interview questions with Operations based on customer feedback about loading delays.' }, tone: 'surface' },
           { type: 'survey', title: 'Survey responses translated from Arabic', total: 7, items: [
             { question: 'Which sign-in method do you use most?', kind: 'choice', options: [
               { label: 'Fingerprint (quick sign-in)', count: 5 },
