@@ -523,7 +523,7 @@ export const projects: Project[] = [
       role: 'UI/UX Designer',
       timeline: '2025',
       domain: 'HR&attendance',
-      tools: ['Figma', 'Google Forms', 'Hotjar'],
+      tools: ['Figma', 'Google Forms'],
     },
     sections: [
       {
@@ -553,7 +553,6 @@ export const projects: Project[] = [
             { title: 'UI design', text: 'We documented the existing flows and co-designed the new screens using the design system foundations she established.' },
             { title: 'Final presentation', text: 'I prepared the presentation linking research findings to our design decisions.' },
           ] },
-          { type: 'image', image: { src: rasdResearchPlan, width: 1600, height: 740, alt: 'Seven internal HR employees rated check-in and check-out ease on a five-point scale. Interview topics include attendance requests and location checks.' }, tone: 'surface' },
         ],
       },
       {
@@ -562,11 +561,11 @@ export const projects: Project[] = [
         question: 'What the survey ratings missed',
         intro: 'Seven members of our internal HR team answered the survey. All seven used Rasd.',
         blocks: [
-          { type: 'cards', columns: 3, items: [
+          { type: 'cards', columns: 2, items: [
             { title: 'Employee survey', text: 'I asked about login habits, attendance, requests and notifications.' },
-            { title: 'Hotjar', text: 'We reviewed how people used the existing app.' },
             { title: 'Stakeholder interviews', text: 'We spoke with HR and development about day-to-day issues and technical constraints.' },
           ] },
+          { type: 'image', image: { src: rasdResearchPlan, width: 1600, height: 740, alt: 'Seven internal HR employees rated check-in and check-out ease on a five-point scale. Interview topics include attendance requests and location checks.' }, tone: 'surface' },
           { type: 'numbers', items: [
             { value: '5 of 7', label: 'Relied on fingerprint login' },
             { value: '6 of 7', label: 'Found the calendar easy to use' },

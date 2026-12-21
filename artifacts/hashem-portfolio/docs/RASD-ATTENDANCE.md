@@ -37,8 +37,6 @@ We documented the existing flows and co-designed the new screens using the desig
 **Final presentation**
 I prepared the presentation linking research findings to our design decisions.
 
-![Seven internal HR employees rated check-in and check-out ease on a five-point scale. Interview topics include attendance requests and location checks.](../src/assets/raseed/research-plan.webp)
-
 ## What the survey ratings missed
 
 Seven members of our internal HR team answered the survey. All seven used Rasd.
@@ -46,11 +44,10 @@ Seven members of our internal HR team answered the survey. All seven used Rasd.
 **Employee survey**
 I asked about login habits, attendance, requests and notifications.
 
-**Hotjar**
-We reviewed how people used the existing app.
-
 **Stakeholder interviews**
 We spoke with HR and development about day-to-day issues and technical constraints.
+
+![Seven internal HR employees rated check-in and check-out ease on a five-point scale. Interview topics include attendance requests and location checks.](../src/assets/raseed/research-plan.webp)
 
 **5 of 7** Relied on fingerprint login
 
