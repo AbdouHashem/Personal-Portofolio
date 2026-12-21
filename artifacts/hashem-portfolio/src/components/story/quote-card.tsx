@@ -8,15 +8,17 @@ function initials(name: string) {
 
 export function QuoteCard({ item, index }: { item: Testimonial; index: number }) {
   const { t } = useTranslation();
-  const empty = !item.quote;
+  const empty = !item.quote && !item.summary;
   const paragraphs = item.quote?.split(/\n\s*\n/) ?? [];
   return (
     <figure className={'quote-card' + (empty ? ' is-empty' : '')} data-testid={'card-quote-' + item.id}>
       <div className="flex items-center justify-between">
-        <span className="quote-glyph" aria-hidden />
+        {item.summary ? <span className="kicker">Feedback summary</span> : <span className="quote-glyph" aria-hidden />}
         <span className="font-[family-name:var(--font-display)] text-sm font-extrabold tracking-[.12em] text-[var(--muted-c)]">{String(index + 1).padStart(2, '0')}</span>
       </div>
-      <blockquote className="mt-8 flex-1" cite={item.profileUrl}>
+      {item.summary ? (
+        <p className="mt-8 flex-1 text-xl leading-relaxed text-[var(--text)]">{item.summary}</p>
+      ) : <blockquote className="mt-8 flex-1" cite={item.profileUrl}>
         {empty ? (
           <p className="text-lg leading-relaxed text-[var(--muted-c)]">
             <span className="todo">{t('story.quoteMissing')}</span> {t('story.quoteMissingBody')}
@@ -36,7 +38,7 @@ export function QuoteCard({ item, index }: { item: Testimonial; index: number })
             )}
           </div>
         )}
-      </blockquote>
+      </blockquote>}
       <figcaption className="mt-8 flex items-center gap-4 border-t border-[var(--line)] pt-5">
         {item.photo ? (
           <img className="quote-avatar object-cover" src={item.photo} alt="" width={160} height={160} loading="lazy" decoding="async" />

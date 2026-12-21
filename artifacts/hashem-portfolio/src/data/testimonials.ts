@@ -5,6 +5,7 @@ export interface Testimonial {
   id: string;
   /** null until a real quote is supplied. Never invent one. */
   quote: string | null;
+  summary?: string;
   name: string;
   role: string;
   company: string;
@@ -17,7 +18,7 @@ export interface Testimonial {
   hidden?: boolean;
 }
 
-/** Supplied recommendations, preserved in the authors' own words. */
+/** Supplied recommendations and summaries of colleague feedback. */
 export const testimonials: Testimonial[] = [
   {
     id: 'hams-farouk',
@@ -43,8 +44,24 @@ He is a proactive and fast learner who is always willing to explore new skills, 
 
 I'm glad to be working alongside him and I'm looking forward to seeing how much further he continues to grow as a designer.`,
   },
-  { id: 'placeholder-3', quote: null, name: '[ADD] Name', role: '[ADD] Role', company: '[ADD] Company' },
-  { id: 'placeholder-4', quote: null, name: '[ADD] Name', role: '[ADD] Role', company: '[ADD] Company' },
+  {
+    id: 'ahmed-sharaf',
+    name: 'Ahmed Sharaf',
+    role: 'iOS Engineer',
+    company: 'Yassir',
+    profileUrl: 'https://www.linkedin.com/in/ahmedsharaf-ios/',
+    quote: null,
+    summary: 'Ahmed worked with Abdulrahman as an iOS developer and appreciated his attention to detail and how he accounted for technical constraints in his designs.',
+  },
+  {
+    id: 'ahmed-mohsen-shaban',
+    name: 'Ahmed Mohsen Shaban',
+    role: 'Senior Java Developer',
+    company: 'Vodafone',
+    profileUrl: 'https://www.linkedin.com/in/ahmedmohsenshaban/',
+    quote: null,
+    summary: 'Ahmed valued Abdulrahman’s ability to balance business requirements with customer needs and turn complex technical ideas into clear user experiences.',
+  },
 ];
 
 /** Supplied English translations. Named entries are shown; anonymous entries are retained for later. */
