@@ -719,12 +719,11 @@ export const projects: Project[] = [
         blocks: [
           { type: 'image', image: { src: rasdSupportFeedback, width: 1844, height: 853, alt: 'Illustration of a decline in customer support complaints', caption: 'Illustration of the trend reported by Operations. Complaint counts were unavailable.' }, tone: 'surface' },
           { type: 'heading', text: 'What I’d do differently' },
-          { type: 'cards', columns: 2, items: [
-            { title: 'Test with client teams', text: 'I’d watch employees at different companies clock in and compare their experience with HR’s.' },
-            { title: 'Measure before release', text: 'I’d work with operations to track complaint counts by task before and after each release.' },
+          { type: 'cards', columns: 3, items: [
+            { title: 'Broaden the research', text: 'I’d survey employees across client sites and shifts, asking about specific moments such as returning from approved time away or checking in at an assigned site.' },
+            { title: 'Establish a baseline', text: 'Before launch, I’d use app analytics and tagged support tickets to record check-in completion, location retries and complaints per 1,000 attempts.' },
+            { title: 'Test and measure the redesign', text: 'I’d run task-based usability tests on the new flows, then track the same metrics after launch. I’d review the results with Product and Engineering to prioritise fixes by user impact and effort.' },
           ] },
-          { type: 'heading', text: 'Further opportunities' },
-          { type: 'paragraph', text: 'I’d test the new flows, explore tablet layouts and dark mode, and revisit custom schedules.' },
         ],
       },
     ],

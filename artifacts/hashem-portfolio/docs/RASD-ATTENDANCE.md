@@ -247,12 +247,11 @@ Illustration of the trend reported by Operations. Complaint counts were unavaila
 
 ### What I’d do differently
 
-**Test with client teams**
-I’d watch employees at different companies clock in and compare their experience with HR’s.
+**Broaden the research**
+I’d survey employees across client sites and shifts, asking about specific moments such as returning from approved time away or checking in at an assigned site.
 
-**Measure before release**
-I’d work with operations to track complaint counts by task before and after each release.
+**Establish a baseline**
+Before launch, I’d use app analytics and tagged support tickets to record check-in completion, location retries and complaints per 1,000 attempts.
 
-### Further opportunities
-
-I’d test the new flows, explore tablet layouts and dark mode, and revisit custom schedules.
+**Test and measure the redesign**
+I’d run task-based usability tests on the new flows, then track the same metrics after launch. I’d review the results with Product and Engineering to prioritise fixes by user impact and effort.
