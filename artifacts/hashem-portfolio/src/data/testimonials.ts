@@ -53,8 +53,7 @@ I'm glad to be working alongside him and I'm looking forward to seeing how much 
     company: 'Yassir',
     photo: sharafPhoto,
     profileUrl: 'https://www.linkedin.com/in/ahmedsharaf-ios/',
-    quote: null,
-    summary: 'Ahmed worked with Abdulrahman as an iOS developer and appreciated his attention to detail and how he accounted for technical constraints in his designs.',
+    quote: 'I worked with Abdulrahman as an iOS developer. I appreciated his attention to detail and how he accounted for technical constraints in his designs.',
   },
   {
     id: 'ahmed-mohsen-shaban',
@@ -63,8 +62,7 @@ I'm glad to be working alongside him and I'm looking forward to seeing how much 
     company: 'Vodafone',
     photo: mohsenPhoto,
     profileUrl: 'https://www.linkedin.com/in/ahmedmohsenshaban/',
-    quote: null,
-    summary: 'Ahmed valued Abdulrahman’s ability to balance business requirements with customer needs and turn complex technical ideas into clear user experiences.',
+    quote: 'I valued Abdulrahman’s ability to balance business requirements with customer needs, and to turn complex technical ideas into clear user experiences.',
   },
 ];
 
