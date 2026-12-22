@@ -210,13 +210,13 @@ We labelled the sign-in options on the opening screen, including Nafath and unif
 
 ![Opening screen with three labelled routes and their sign-in screens](../src/assets/raseed/ui-login.webp)
 
-### One home screen for the working day
+### One home screen that adapts throughout the working day
 
-The main action changes from check-in to presence confirmation and then check-out.
+Instead of displaying the same actions throughout the day, the redesigned home screen adapts to the employee’s current attendance state, presenting the relevant action at the right time.
 
-![Placeholder for Original and redesigned home screens at the same scale](../src/assets/raseed/slots/comparison.svg)
+![Original Rasd home screen](../src/assets/raseed/home-before.webp)
 
-Shift hours sit above the daily record. The bottom bar links to attendance and requests.
+![Check-in, presence confirmation, check-out and workday completed](../src/assets/raseed/home-after.webp)
 
 ## Where we drew the line on custom schedules
 

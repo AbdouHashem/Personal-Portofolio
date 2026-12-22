@@ -1,3 +1,4 @@
+import { RasdHomeComparison } from './rasd-home-comparison';
 import { RasdGuide } from './rasd-guide';
 import { useTranslation } from 'react-i18next';
 import { Maximize2, PlayCircle, Paperclip } from 'lucide-react';
@@ -72,6 +73,8 @@ export function BlockView({ block, open }: { block: Block; open: OpenImage }) {
       return <Figure image={block.image} open={open} tone={block.tone} ratio="max-h-[70vh]" />;
     case 'decisions':
       return <Decisions items={block.items} open={open} />;
+    case 'rasdHomeComparison':
+      return <RasdHomeComparison />;
     case 'compare':
       return <CompareSlider before={block.before} after={block.after} beforeLabel={block.beforeLabel} afterLabel={block.afterLabel} caption={block.caption} tone={block.tone} notes={block.notes} />;
     case 'twoUp':

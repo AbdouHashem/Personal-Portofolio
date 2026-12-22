@@ -7,7 +7,6 @@ import gallery_submit from '@/assets/raseed/gallery/submit.webp';
 import gallery_requests from '@/assets/raseed/gallery/requests.webp';
 import gallery_settings from '@/assets/raseed/gallery/settings.webp';
 import rasdSlot3 from '@/assets/raseed/slots/release.svg';
-import rasdSlot2 from '@/assets/raseed/slots/comparison.svg';
 import rasdResearchPlan from '@/assets/raseed/research-plan.webp';
 import rasdOriginalApp from '@/assets/raseed/original-app.webp';
 import type { Project } from './project-types';
@@ -692,10 +691,9 @@ export const projects: Project[] = [
           { type: 'heading', text: 'One starting point for sign-in' },
           { type: 'paragraph', text: 'We labelled the sign-in options on the opening screen, including Nafath and unified login.' },
           { type: 'image', image: { src: raseedLogin, width: 1440, height: 1024, alt: 'Rasd welcome screen with routes to unified sign-in, Holy Makkah Municipality sign-in and Nafath' }, tone: 'surface' },
-          { type: 'heading', text: 'One home screen for the working day' },
-          { type: 'paragraph', text: 'The main action changes from check-in to presence confirmation and then check-out.' },
-          { type: 'image', image: { src: rasdSlot2, width: 1600, height: 740, alt: 'Placeholder for Original and redesigned home screens at the same scale' }, tone: 'surface' },
-          { type: 'paragraph', text: 'Shift hours sit above the daily record. The bottom bar links to attendance and requests.' },
+          { type: 'heading', text: 'One home screen that adapts throughout the working day' },
+          { type: 'paragraph', text: 'Instead of displaying the same actions throughout the day, the redesigned home screen adapts to the employee’s current attendance state, presenting the relevant action at the right time.' },
+          { type: 'rasdHomeComparison' },
         ],
       },
       {
