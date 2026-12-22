@@ -781,5 +781,5 @@ export const getProject = (slug: string): Project | undefined => projects.find((
 export function getOtherProjects(slug: string, count = 2): Project[] {
   const i = projects.findIndex((p) => p.slug === slug);
   const rest = [...projects.slice(i + 1), ...projects.slice(0, Math.max(i, 0))];
-  return rest.slice(0, count);
+  return rest.filter((p) => !p.placeholder && !p.comingSoon && p.sections.length > 0).slice(0, count);
 }
