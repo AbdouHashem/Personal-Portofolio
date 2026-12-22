@@ -707,8 +707,6 @@ export const projects: Project[] = [
             { title: 'Technical constraint', text: 'Engineering explained that this would require major database changes.' },
             { title: 'Decision', text: 'We deferred custom schedules. Employees can still view their assigned hours.' },
           ] },
-          { type: 'heading', text: 'Working with one internal team' },
-          { type: 'paragraph', text: 'Our HR team surfaced specific problems. We couldn’t tell how often clients faced them.' },
         ],
       },
       {

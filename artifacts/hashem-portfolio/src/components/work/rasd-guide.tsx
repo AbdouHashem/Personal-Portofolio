@@ -30,14 +30,10 @@ function Colours() {
         return (
           <div key={name}>
             <h4 className="mb-2 font-semibold">{name}</h4>
-            <div
-              className={
-                brand ? 'grid grid-cols-5 xl:grid-cols-10' : 'grid grid-cols-4 md:grid-cols-6 xl:grid-cols-12'
-              }
-            >
+            <div className="grid grid-cols-4 md:grid-cols-6 xl:grid-cols-12">
               {colours.map((hex, i) => (
                 <div key={hex} className="min-w-0 pb-2 text-center font-mono text-[11px] lg:text-xs">
-                  <div className={brand ? 'h-16' : 'h-9'} style={{ backgroundColor: '#' + hex }} />
+                  <div className="h-9" style={{ backgroundColor: '#' + hex }} />
                   <div className="mt-1 font-bold">
                     {
                       (brand
