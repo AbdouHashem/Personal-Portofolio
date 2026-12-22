@@ -718,8 +718,9 @@ export const projects: Project[] = [
         label: 'Impact',
         question: 'Rasd after launch',
         intro: 'After the mobile update went live, Operations reported fewer customer complaints. During Hajj, Holy Makkah Municipality employees used Rasd to register attendance near the Grand Mosque. The municipality shared positive feedback on how smoothly employees used the app during the season.',
+        logo: { src: rasdAmanaLogo, darkSrc: rasdAmanaLogoDark, alt: 'Holy Makkah Municipality' },
         blocks: [
-          { type: 'image', logo: { src: rasdAmanaLogo, darkSrc: rasdAmanaLogoDark, alt: 'Holy Makkah Municipality' }, image: { src: rasdSupportFeedback, width: 1844, height: 853, alt: 'Illustration of a decline in customer support complaints', caption: 'Illustration of the trend reported by Operations. Complaint counts were unavailable.' }, tone: 'surface' },
+          { type: 'image', image: { src: rasdSupportFeedback, width: 1844, height: 853, alt: 'Illustration of a decline in customer support complaints', caption: 'Illustration of the trend reported by Operations. Complaint counts were unavailable.' }, tone: 'surface' },
           { type: 'heading', text: 'What I’d do differently' },
           { type: 'cards', columns: 2, items: [
             { title: 'Test with client teams', text: 'I’d watch employees at different companies clock in and compare their experience with HR’s.' },

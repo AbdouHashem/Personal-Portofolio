@@ -137,6 +137,12 @@ function CaseStudy({ project }: { project: Project }) {
                 </p>
                 <h2 id={s.id + '-q'} className={'display mt-4 ' + (s.compact ? 'fs-block' : 'fs-subsection')}><AddText text={s.question} /></h2>
                 <p className={'max-w-[58ch] text-[var(--soft)] ' + (s.compact ? 'mt-3' : 'mt-5 text-lg')}><AddText text={s.intro} /></p>
+                {s.logo && (
+                  <div className="mt-3">
+                    <img src={s.logo.src} alt={s.logo.alt} width={112} height={21} className="block h-auto w-28 max-w-full dark:hidden" />
+                    <img src={s.logo.darkSrc} alt={s.logo.alt} width={112} height={21} className="hidden h-auto w-28 max-w-full dark:block" />
+                  </div>
+                )}
                 <div className={'grid ' + (s.compact ? 'mt-6 gap-6' : 'mt-10 gap-10')}>
                   {s.blocks.map((b, j) => <BlockView key={j} block={b} open={open} />)}
                 </div>

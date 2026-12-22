@@ -15,18 +15,12 @@ function assertNever(x: never): never {
   throw new Error('Unhandled block: ' + JSON.stringify(x));
 }
 
-function Figure({ image, open, tone = 'paper', className = '', ratio, logo }: { image: ProjectImage; open: OpenImage; tone?: Tone; className?: string; ratio?: string; logo?: { src: string; darkSrc: string; alt: string } }) {
+function Figure({ image, open, tone = 'paper', className = '', ratio }: { image: ProjectImage; open: OpenImage; tone?: Tone; className?: string; ratio?: string }) {
   const { t } = useTranslation();
   return (
     <figure className={className}>
       <button type="button" onClick={() => open(image)} className={'figure-btn tone-' + tone} aria-label={t('lightbox.open', { alt: image.alt })}
         data-testid={'button-image-' + image.src.split('/').pop()}>
-        {logo && (
-          <span className="mb-3 block">
-            <img src={logo.src} alt={logo.alt} width={112} height={21} className="mx-auto block h-auto w-28 max-w-full dark:hidden" />
-            <img src={logo.darkSrc} alt={logo.alt} width={112} height={21} className="mx-auto hidden h-auto w-28 max-w-full dark:block" />
-          </span>
-        )}
         <img src={image.src} alt={image.alt} width={image.width ?? 1600} height={image.height ?? 900}
           loading="lazy" decoding="async"
           style={ratio ? undefined : { aspectRatio: `${image.width ?? 1600} / ${image.height ?? 900}` }}
@@ -76,7 +70,7 @@ export function BlockView({ block, open }: { block: Block; open: OpenImage }) {
       );
     case 'image':
       if (block.showcase === 'rasd') return <RasdGuide onOpen={() => open(block.image)} />;
-      return <Figure image={block.image} open={open} tone={block.tone} logo={block.logo} ratio="max-h-[70vh]" />;
+      return <Figure image={block.image} open={open} tone={block.tone} ratio="max-h-[70vh]" />;
     case 'decisions':
       return <Decisions items={block.items} open={open} />;
     case 'rasdHomeComparison':
