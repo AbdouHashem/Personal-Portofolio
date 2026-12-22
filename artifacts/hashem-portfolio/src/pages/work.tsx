@@ -77,7 +77,7 @@ function CaseStudy({ project }: { project: Project }) {
               {project.placeholder && <span className="todo normal-case tracking-normal">{t('case.placeholder')}</span>}
             </p>
           )}
-          <h2 className="display mt-12 max-w-[24ch] fs-section leading-[1.08]" data-testid="text-project-title">
+          <h2 className={`display ${kicker ? 'mt-4' : 'mt-12'} max-w-[24ch] fs-section leading-[1.08]`} data-testid="text-project-title">
             <AddText text={title} />
           </h2>
           <h3 className="mt-5 max-w-[56ch] text-lg font-normal text-[var(--soft)]" data-testid="text-project-subtitle"><AddText text={subtitle} /></h3>
