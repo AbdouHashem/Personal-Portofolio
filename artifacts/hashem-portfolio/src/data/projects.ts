@@ -1,6 +1,4 @@
-import rasdAmanaLogoDark from '@/assets/raseed/amana-logo-dark.svg';
 import rasdSupportFeedback from '@/assets/raseed/support-feedback.webp';
-import rasdAmanaLogo from '@/assets/raseed/amana-logo.svg';
 import raseedFeedback from '@/assets/raseed/feedback-messages.gif';
 import gallery_login from '@/assets/raseed/gallery/login.webp';
 import gallery_password from '@/assets/raseed/gallery/password.webp';
@@ -718,7 +716,6 @@ export const projects: Project[] = [
         label: 'Impact',
         question: 'Rasd after launch',
         intro: 'After the mobile update went live, Operations reported fewer customer complaints. During Hajj, Holy Makkah Municipality employees used Rasd to register attendance near the Grand Mosque. The municipality shared positive feedback on how smoothly employees used the app during the season.',
-        logo: { src: rasdAmanaLogo, darkSrc: rasdAmanaLogoDark, alt: 'Holy Makkah Municipality' },
         blocks: [
           { type: 'image', image: { src: rasdSupportFeedback, width: 1844, height: 853, alt: 'Illustration of a decline in customer support complaints', caption: 'Illustration of the trend reported by Operations. Complaint counts were unavailable.' }, tone: 'surface' },
           { type: 'heading', text: 'What I’d do differently' },
