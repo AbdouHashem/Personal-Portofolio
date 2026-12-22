@@ -1,3 +1,5 @@
+import { useSearchParams } from 'react-router-dom';
+import { CompareSlider } from './compare-slider';
 import * as Tabs from '@radix-ui/react-tabs';
 import before from '@/assets/raseed/home-before.webp';
 import after from '@/assets/raseed/home-after.webp';
@@ -5,7 +7,37 @@ import after from '@/assets/raseed/home-after.webp';
 const states = ['Check-in', 'Presence confirmation', 'Check-out', 'Workday completed'];
 const panelClass = 'col-start-1 row-start-1 min-w-0 opacity-0 invisible transition-opacity duration-200 data-[state=active]:visible data-[state=active]:opacity-100 motion-reduce:transition-none';
 
+const decision = [
+  ['Problem', 'The home screen showed the same check-in and check-out actions throughout the day.'],
+  ['Decision', 'Show the action that matches the employee’s current attendance state.'],
+  ['Why', 'Employees can see what to do next and recognise when their workday is complete.'],
+];
+
 export function RasdHomeComparison() {
+  const [searchParams] = useSearchParams();
+
+  if (searchParams.get('home-comparison') === 'slider') {
+    return (
+      <div className="decision-card">
+        <dl className="grid gap-6 md:grid-cols-3 md:gap-8">
+          {decision.map(([label, description]) => (
+            <div key={label}>
+              <dt className="kicker">{label}</dt>
+              <dd className="mt-1 text-[var(--soft)]">{description}</dd>
+            </div>
+          ))}
+        </dl>
+        <div className="mt-8">
+          <CompareSlider
+            before={{ src: before, width: 1440, height: 1024, alt: 'Original Rasd home screen' }}
+            after={{ src: after, width: 1440, height: 1024, alt: 'Four attendance states in the redesigned Rasd home screen' }}
+            tone="surface"
+          />
+        </div>
+      </div>
+    );
+  }
+
   return (
     <Tabs.Root defaultValue="after" dir="ltr" className="min-w-0">
       <Tabs.List aria-label="Rasd home screen comparison" className="mb-4 inline-flex gap-1 rounded-full border border-[var(--line)] bg-[var(--surface)] p-1">
