@@ -54,11 +54,11 @@ export function RasdHomeComparison() {
       <div className="grid overflow-hidden rounded-[var(--radius)] border border-[var(--line)] bg-[#24272b] text-white">
         <Tabs.Content forceMount value="before" className={panelClass}>
           <div className="relative grid p-5 md:block md:p-0">
-            <img src={before} alt="Original Rasd home screen with check-in and check-out buttons side by side" width={1440} height={1024} loading="lazy" className="hidden w-full md:block" />
+            <img src={before} alt="Original Rasd home screen with check-in and check-out buttons side by side" width={1440} height={1024} loading="lazy" className="hidden w-full md:block md:translate-x-[6%]" />
             <div className="mx-auto w-36 overflow-hidden md:hidden">
               <img src={before} alt="Original Rasd home screen with check-in and check-out buttons side by side" width={1440} height={1024} loading="lazy" className="-ml-7 -mt-16 mb-[-4rem] w-[610px] max-w-none" />
             </div>
-            <div className="mt-5 grid content-center gap-3 md:absolute md:inset-y-0 md:start-[33%] md:end-[8%] md:mt-0">
+            <div className="mt-5 grid content-center gap-3 md:absolute md:inset-y-0 md:start-[37%] md:end-[8%] md:mt-0">
               <h4 className="display text-xl sm:text-2xl">One screen, limited context</h4>
               <p className="max-w-[46ch] text-sm sm:text-base">The same home screen displayed check-in and check-out actions without adapting to different stages of the working day.</p>
               <ul className="list-disc space-y-1 ps-5 text-sm sm:text-base">
