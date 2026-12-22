@@ -68,6 +68,8 @@ import damenSelection from '@/assets/damen/selection.webp';
 import damenAppSignIn from '@/assets/damen/app-sign-in.webp';
 import damenAppTopUp from '@/assets/damen/app-top-up.webp';
 import damenAppBills from '@/assets/damen/app-bills.webp';
+import damenAppReading from '@/assets/damen/app-reading.webp';
+import damenAppOffline from '@/assets/damen/app-offline.webp';
 import damenUiApp from '@/assets/damen/ui-app.webp';
 import damenUiColours from '@/assets/damen/ui-colours.webp';
 import damenUiTypography from '@/assets/damen/ui-typography.webp';
@@ -964,12 +966,14 @@ export const projects: Project[] = [
         id: 'product',
         label: 'In use',
         question: 'Putting the system to work',
-        intro: 'Collectors use this app on a payment terminal to charge prepaid cards and collect water bills. Its screens are built from the same colours, inputs, buttons and icons.',
+        intro: 'Collectors use this app on a payment terminal to charge prepaid cards, collect water bills and record meter readings. Its screens are built from the same colours, inputs, buttons and icons.',
         blocks: [
           { type: 'imageTabs', label: 'Collector app screens', tone: 'surface', items: [
             { label: 'Sign-in', image: { src: damenAppSignIn, width: 1600, height: 900, alt: 'Collector sign-in screen, empty and with the first field focused', caption: 'Input fields in their default and focus states' } },
             { label: 'Card top-up', image: { src: damenAppTopUp, width: 1600, height: 900, alt: 'Choosing a task, inserting a prepaid card and entering the amount', caption: 'Brand indigo in the header, brighter indigo for actions' } },
             { label: 'Bill collection', image: { src: damenAppBills, width: 1600, height: 900, alt: 'Client list and a client’s bills with full and partial collection buttons', caption: 'Primary and outline buttons separate full and partial collection' } },
+            { label: 'Meter reading', image: { src: damenAppReading, width: 1600, height: 900, alt: 'Meter reading form before a reading, after one is recorded, and with a meter problem reported', caption: 'Reporting a meter problem disables the reading field and opens a list of problem types' } },
+            { label: 'Offline', image: { src: damenAppOffline, width: 1600, height: 900, alt: 'Pending transactions screen with the upload button disabled while offline and enabled when connected', caption: 'Pending transactions are counted, and upload is available once the connection returns' } },
           ] },
         ],
       },
