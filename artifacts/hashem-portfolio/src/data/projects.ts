@@ -1,3 +1,4 @@
+import rasdAmanaLogoDark from '@/assets/raseed/amana-logo-dark.svg';
 import rasdSupportFeedback from '@/assets/raseed/support-feedback.webp';
 import rasdAmanaLogo from '@/assets/raseed/amana-logo.svg';
 import raseedFeedback from '@/assets/raseed/feedback-messages.gif';
@@ -716,12 +717,10 @@ export const projects: Project[] = [
         id: 'next',
         label: 'Impact',
         question: 'Rasd after launch',
-        intro: 'After the mobile update went live, Operations reported fewer customer complaints.',
+        intro: 'After the mobile update went live, Operations reported fewer customer complaints. During Hajj, Holy Makkah Municipality employees used Rasd to register attendance near the Grand Mosque. The municipality shared positive feedback on how smoothly employees used the app during the season.',
+        logo: { src: rasdAmanaLogo, darkSrc: rasdAmanaLogoDark, alt: 'Holy Makkah Municipality' },
         blocks: [
           { type: 'image', image: { src: rasdSupportFeedback, width: 1844, height: 853, alt: 'Illustration of a decline in customer support complaints', caption: 'Illustration of the trend reported by Operations. Complaint counts were unavailable.' }, tone: 'surface' },
-          { type: 'cards', items: [
-            { title: 'Rasd during Hajj', text: 'During Hajj, Holy Makkah Municipality employees used Rasd to register attendance at their assigned work location near the Grand Mosque. The municipality shared very positive feedback and reported that employees were able to use the app smoothly during the season.', logos: [{ name: 'Holy Makkah Municipality', src: rasdAmanaLogo }] },
-          ] },
           { type: 'heading', text: 'What I’d do differently' },
           { type: 'cards', columns: 2, items: [
             { title: 'Test with client teams', text: 'I’d watch employees at different companies clock in and compare their experience with HR’s.' },

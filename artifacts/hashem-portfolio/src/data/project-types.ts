@@ -89,6 +89,7 @@ export interface ProjectSection {
   intro: string;
   /** Supporting section: smaller heading, no big cards. */
   compact?: boolean;
+  logo?: { src: string; darkSrc: string; alt: string };
   blocks: Block[];
 }
 

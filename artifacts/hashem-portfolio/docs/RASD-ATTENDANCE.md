@@ -237,17 +237,13 @@ Our HR team surfaced specific problems. We couldn’t tell how often clients fac
 
 ## Rasd after launch
 
-After the mobile update went live, Operations reported fewer customer complaints.
+After the mobile update went live, Operations reported fewer customer complaints. During Hajj, Holy Makkah Municipality employees used Rasd to register attendance near the Grand Mosque. The municipality shared positive feedback on how smoothly employees used the app during the season.
+
+![Holy Makkah Municipality](../src/assets/raseed/amana-logo.svg)
 
 ![Illustration of a decline in customer support complaints](../src/assets/raseed/support-feedback.webp)
 
 Illustration of the trend reported by Operations. Complaint counts were unavailable.
-
-### Rasd during Hajj
-
-During Hajj, Holy Makkah Municipality employees used Rasd to register attendance at their assigned work location near the Grand Mosque. The municipality shared very positive feedback and reported that employees were able to use the app smoothly during the season.
-
-![Holy Makkah Municipality](../src/assets/raseed/amana-logo.svg)
 
 ### What I’d do differently
 
