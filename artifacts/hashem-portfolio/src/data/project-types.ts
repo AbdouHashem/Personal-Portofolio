@@ -74,7 +74,9 @@ export type Block =
   /** A stepped hierarchy, e.g. an information-architecture path. */
   | { type: 'path'; items: { label: string; optional?: boolean }[]; caption?: string }
   /** embedUrl must be a real embeddable URL. Use null until one exists — never a made-up link. */
-  | { type: 'video'; title: string; embedUrl: string | null; caption?: string };
+  | { type: 'video'; title: string; embedUrl: string | null; caption?: string }
+  /** A short, silent screen recording bundled with the site. Plays only when the reader presses play. */
+  | { type: 'clip'; title: string; src: string; poster: string; width: number; height: number; caption?: string };
 
 export type BlockType = Block['type'];
 
