@@ -90,6 +90,9 @@ when an item has an image, number or tree, or when each item is a title plus one
 role, the problem summary, or commentary under a table. Pair it with `compact: true` on the
 section (smaller heading, tighter spacing). Use both together, never one alone.
 
+"My role" always uses the same container: `compact: true` on the section, and four `cards` with
+`plain: true, contained: true, columns: 4`.
+
 Rule of thumb: if removing the item would break the story, use a large card; if the reader
 would carry on without it, use the light list. When unsure, start with a large card.
 Do not mix the two styles inside one section unless one group is clearly secondary

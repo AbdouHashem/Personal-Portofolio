@@ -573,8 +573,9 @@ export const projects: Project[] = [
         label: 'My role',
         question: 'My contribution to the redesign',
         intro: 'We set out to simplify daily check-ins, improve employee satisfaction and give developers reusable components across Rasd.',
+        compact: true,
         blocks: [
-          { type: 'cards', columns: 2, items: [
+          { type: 'cards', plain: true, contained: true, columns: 4, items: [
             { title: 'Research planning', text: 'I prepared the research plan and survey, then worked with Operations on the interview questions. Eng. Nermin, my senior designer, reviewed the materials.' },
             { title: 'Research synthesis', text: 'We reviewed the themes she identified and decided which issues to address.' },
             { title: 'UI design', text: 'We documented the existing flows and co-designed the screens using the style guide and component library Eng. Nermin started.' },
@@ -792,7 +793,7 @@ export const projects: Project[] = [
         intro: 'I took on the challenge alone, with one goal: make creating an order quick and easy.',
         compact: true,
         blocks: [
-          { type: 'cards', plain: true, columns: 2, items: [
+          { type: 'cards', plain: true, contained: true, columns: 4, items: [
             { title: 'Scoping', text: 'Defined the scope, the goal and the limitations before designing.' },
             { title: 'UX audit', text: 'Evaluated the existing order creation flow and matched the issues to customer complaints.' },
             { title: 'UI design', text: 'Rebuilt Bosta’s components in Figma, designed new ones and collected them in a style guide.' },
