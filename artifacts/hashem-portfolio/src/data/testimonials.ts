@@ -1,5 +1,7 @@
 import hamsPhoto from '@/assets/hams-farouk.webp';
 import sarahPhoto from '@/assets/sarah-samy.webp';
+import sharafPhoto from '@/assets/ahmed-sharaf.webp';
+import mohsenPhoto from '@/assets/ahmed-mohsen-shaban.webp';
 
 export interface Testimonial {
   id: string;
@@ -49,6 +51,7 @@ I'm glad to be working alongside him and I'm looking forward to seeing how much 
     name: 'Ahmed Sharaf',
     role: 'iOS Engineer',
     company: 'Yassir',
+    photo: sharafPhoto,
     profileUrl: 'https://www.linkedin.com/in/ahmedsharaf-ios/',
     quote: null,
     summary: 'Ahmed worked with Abdulrahman as an iOS developer and appreciated his attention to detail and how he accounted for technical constraints in his designs.',
@@ -58,6 +61,7 @@ I'm glad to be working alongside him and I'm looking forward to seeing how much 
     name: 'Ahmed Mohsen Shaban',
     role: 'Senior Java Developer',
     company: 'Vodafone',
+    photo: mohsenPhoto,
     profileUrl: 'https://www.linkedin.com/in/ahmedmohsenshaban/',
     quote: null,
     summary: 'Ahmed valued Abdulrahman’s ability to balance business requirements with customer needs and turn complex technical ideas into clear user experiences.',
