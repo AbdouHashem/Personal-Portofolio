@@ -852,8 +852,6 @@ export const projects: Project[] = [
             { title: 'Conversion rate', text: 'How many started orders are completed?' },
             { title: 'Retention rate', text: 'Do sellers keep creating orders on the dashboard?' },
           ] },
-          { type: 'heading', text: 'Ideas beyond this challenge' },
-          { type: 'list', columns: 2, items: ['Smart defaults and auto-fill', 'Bulk order creation', 'Keyboard shortcuts', 'Inline validation', 'Contextual help and guidance', 'User preferences'] },
           { type: 'callout', label: 'What I learned', text: 'Working within constraints taught me how much small details can improve an experience.' },
         ],
       },
