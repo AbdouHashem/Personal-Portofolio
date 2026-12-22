@@ -1,3 +1,5 @@
+import rasdSupportFeedback from '@/assets/raseed/support-feedback.webp';
+import rasdAmanaLogo from '@/assets/raseed/amana-logo.svg';
 import raseedFeedback from '@/assets/raseed/feedback-messages.gif';
 import gallery_login from '@/assets/raseed/gallery/login.webp';
 import gallery_password from '@/assets/raseed/gallery/password.webp';
@@ -6,7 +8,6 @@ import gallery_history from '@/assets/raseed/gallery/history.webp';
 import gallery_submit from '@/assets/raseed/gallery/submit.webp';
 import gallery_requests from '@/assets/raseed/gallery/requests.webp';
 import gallery_settings from '@/assets/raseed/gallery/settings.webp';
-import rasdSlot3 from '@/assets/raseed/slots/release.svg';
 import rasdResearchPlan from '@/assets/raseed/research-plan.webp';
 import rasdOriginalApp from '@/assets/raseed/original-app.webp';
 import type { Project } from './project-types';
@@ -714,11 +715,13 @@ export const projects: Project[] = [
       {
         id: 'next',
         label: 'Impact',
-        question: 'What operations heard after launch',
-        intro: 'After the mobile update went live, operations reported fewer customer complaints.',
+        question: 'Rasd after launch',
+        intro: 'After the mobile update went live, Operations reported fewer customer complaints.',
         blocks: [
-          { type: 'image', image: { src: rasdSlot3, width: 1600, height: 740, alt: 'Placeholder for Released check-in and attendance log in a paired device mockup' }, tone: 'surface' },
-          { type: 'paragraph', text: 'We had no before-and-after counts to measure the change or tie it to a specific feature.' },
+          { type: 'image', image: { src: rasdSupportFeedback, width: 1844, height: 853, alt: 'Illustration of a decline in customer support complaints', caption: 'Illustration of the trend reported by Operations. Complaint counts were unavailable.' }, tone: 'surface' },
+          { type: 'cards', items: [
+            { title: 'Rasd during Hajj', text: 'During Hajj, Holy Makkah Municipality employees used Rasd to register attendance at their assigned work location near the Grand Mosque. The municipality shared very positive feedback and reported that employees were able to use the app smoothly during the season.', logos: [{ name: 'Holy Makkah Municipality', src: rasdAmanaLogo }] },
+          ] },
           { type: 'heading', text: 'What I’d do differently' },
           { type: 'cards', columns: 2, items: [
             { title: 'Test with client teams', text: 'I’d watch employees at different companies clock in and compare their experience with HR’s.' },
