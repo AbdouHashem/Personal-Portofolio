@@ -23,7 +23,6 @@ export function ProjectCard({ project, index }: Props) {
             <p className="card-title" title={project.title}>
               <AddText text={project.title} />
             </p>
-            {project.caseStudy?.title && <p className="mt-2 text-[var(--soft)] text-pretty">{project.caseStudy.title}</p>}
             {project.comingSoon ? <p className="mt-3 text-[var(--muted-c)]">Coming soon</p> : <ul className="mt-3 flex flex-wrap gap-1.5" aria-label={t('work.categories')}>
               {project.categories.map((c) => <li key={c} className="chip chip-quiet card-chip">{c}</li>)}
             </ul>}

@@ -84,7 +84,7 @@ import placeholderCover from '@/assets/covers/placeholder.svg';
 export const projects: Project[] = [
   {
     slug: 'insutech-website-revamping',
-    title: 'Insutech Website Revamping',
+    title: 'Insutech: A website built around its buyers',
     caseStudy: {
       kicker: '',
       title: 'Simplifying Insutech’s complex digital experience',
@@ -522,7 +522,7 @@ export const projects: Project[] = [
   },
   {
     slug: 'raseed-attendance-app-redesign',
-    title: 'Rasd Attendance App Redesign',
+    title: 'Rasd: Simpler daily attendance',
     caseStudy: {
       kicker: '',
       title: 'Redesigning Rasd Attendance to address everyday usability challenges',
@@ -741,7 +741,7 @@ export const projects: Project[] = [
   },
   {
     slug: 'bosta-dashboard-redesign-challenge',
-    title: 'Bosta Dashboard Redesign Challenge',
+    title: 'Bosta: Order creation on one page',
     caseStudy: {
       kicker: '',
       title: 'Simplifying order creation on Bosta’s dashboard',
@@ -762,7 +762,7 @@ export const projects: Project[] = [
     },
     summary: 'A design challenge to make creating delivery orders quicker and easier for e-commerce sellers.',
     description: 'Simplifying order creation on Bosta’s dashboard',
-    categories: ['Dashboard', 'UX audit', 'Logistics'],
+    categories: ['Design challenge', 'UX audit', 'Logistics'],
     cover: { src: bostaCover, alt: 'The redesigned Bosta Create New Order page on a laptop', fit: 'cover', tone: 'ink' },
     meta: {
       role: 'UX/UI Designer',
@@ -861,7 +861,7 @@ export const projects: Project[] = [
   },
   {
     slug: 'damen-design-system',
-    title: 'Damen Design System',
+    title: 'Damen: One design system across products',
     caseStudy: {
       kicker: '',
       title: 'Building one design system for Damen’s payment products',
