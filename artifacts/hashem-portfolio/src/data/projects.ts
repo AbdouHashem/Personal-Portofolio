@@ -70,6 +70,7 @@ import damenAppTopUp from '@/assets/damen/app-top-up.webp';
 import damenAppBills from '@/assets/damen/app-bills.webp';
 import damenAppReading from '@/assets/damen/app-reading.webp';
 import damenAppOffline from '@/assets/damen/app-offline.webp';
+import damenWebsite from '@/assets/damen/website.webp';
 import damenUiApp from '@/assets/damen/ui-app.webp';
 import damenUiColours from '@/assets/damen/ui-colours.webp';
 import damenUiTypography from '@/assets/damen/ui-typography.webp';
@@ -885,7 +886,7 @@ export const projects: Project[] = [
     cover: { src: damenCover, alt: 'Damen logo above buttons, inputs and toggles, surrounded by type, colour, icon and grid cards', fit: 'cover', tone: 'ink' },
     meta: {
       company: 'Damen',
-      role: 'UI/UX Designer',
+      role: 'Solo UI/UX Designer',
       timeline: '2023',
       domain: 'Fintech',
       tools: ['Figma'],
@@ -910,14 +911,14 @@ export const projects: Project[] = [
         id: 'role',
         label: 'My role',
         question: 'From brand rules to working screens',
-        intro: 'The goal was a single reference that designers and developers could both build from.',
+        intro: 'I was the only designer at the company. The goal was a single reference that developers, and any designer who joined later, could build from.',
         compact: true,
         blocks: [
           { type: 'cards', plain: true, contained: true, columns: 4, items: [
             { title: 'Brand guidelines', text: 'Documented logo versions, correct and incorrect use, brand colours and the typeface.' },
             { title: 'Foundations', text: 'Defined the colour palettes, type scale, icon styles and layout grids.' },
             { title: 'Components', text: 'Designed inputs, buttons and selection controls with their states, in Arabic and English.' },
-            { title: 'Product design', text: 'Used the system to design the collector app for water bill payments.' },
+            { title: 'Product design', text: 'Used the system to design the collector app and the Damen homepage.' },
           ] },
         ],
       },
@@ -966,14 +967,15 @@ export const projects: Project[] = [
         id: 'product',
         label: 'In use',
         question: 'Putting the system to work',
-        intro: 'Collectors use this app on a payment terminal to charge prepaid cards, collect water bills and record meter readings. Its screens are built from the same colours, inputs, buttons and icons.',
+        intro: 'Collectors use this app on a payment terminal to charge prepaid cards, collect water bills and record meter readings. Its screens are built from the same colours, inputs, buttons and icons. The Damen homepage follows the same brand rules on the web.',
         blocks: [
-          { type: 'imageTabs', label: 'Collector app screens', tone: 'surface', items: [
+          { type: 'imageTabs', label: 'Product screens', tone: 'surface', items: [
             { label: 'Sign-in', image: { src: damenAppSignIn, width: 1600, height: 900, alt: 'Collector sign-in screen, empty and with the first field focused', caption: 'Input fields in their default and focus states' } },
             { label: 'Card top-up', image: { src: damenAppTopUp, width: 1600, height: 900, alt: 'Choosing a task, inserting a prepaid card and entering the amount', caption: 'Brand indigo in the header, brighter indigo for actions' } },
             { label: 'Bill collection', image: { src: damenAppBills, width: 1600, height: 900, alt: 'Client list and a client’s bills with full and partial collection buttons', caption: 'Primary and outline buttons separate full and partial collection' } },
             { label: 'Meter reading', image: { src: damenAppReading, width: 1600, height: 900, alt: 'Meter reading form before a reading, after one is recorded, and with a meter problem reported', caption: 'Reporting a meter problem disables the reading field and opens a list of problem types' } },
             { label: 'Offline', image: { src: damenAppOffline, width: 1600, height: 900, alt: 'Pending transactions screen with the upload button disabled while offline and enabled when connected', caption: 'Pending transactions are counted, and upload is available once the connection returns' } },
+            { label: 'Website', image: { src: damenWebsite, width: 1600, height: 900, alt: 'Damen homepage design in Arabic: hero with two buttons, company figures and an invitation for merchants to join', caption: 'Homepage design with the same typeface, indigo and orange' } },
           ] },
         ],
       },
