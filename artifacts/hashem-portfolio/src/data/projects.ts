@@ -885,7 +885,7 @@ export const projects: Project[] = [
     cover: { src: damenCover, alt: 'Damen logo above buttons, inputs and toggles, surrounded by type, colour, icon and grid cards', fit: 'cover', tone: 'ink' },
     meta: {
       company: 'Damen',
-      role: 'UI/UX Designer',
+      role: 'Solo UI/UX Designer',
       timeline: '2023',
       domain: 'Fintech',
       tools: ['Figma'],
@@ -910,7 +910,7 @@ export const projects: Project[] = [
         id: 'role',
         label: 'My role',
         question: 'From brand rules to working screens',
-        intro: 'The goal was a single reference that designers and developers could both build from.',
+        intro: 'I was the only designer at the company. The goal was a single reference that developers, and any designer who joined later, could build from.',
         compact: true,
         blocks: [
           { type: 'cards', plain: true, contained: true, columns: 4, items: [
