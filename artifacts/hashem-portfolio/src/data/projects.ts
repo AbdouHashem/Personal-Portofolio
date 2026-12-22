@@ -45,6 +45,17 @@ import raseedCover from '@/assets/raseed/cover-phones.webp';
 import raseedLogin from '@/assets/raseed/ui-login.webp';
 import raseedLocation from '@/assets/raseed/check-in.gif';
 import rasdStyleGuide from '@/assets/raseed/style-guide.webp';
+import bostaCover from '@/assets/bosta/cover-laptop.webp';
+import bostaForm from '@/assets/bosta/ui-form.webp';
+import bostaOrderType from '@/assets/bosta/ui-order-type.webp';
+import bostaCash from '@/assets/bosta/ui-cash-difference.webp';
+import bostaSideMenu from '@/assets/bosta/ui-side-menu.webp';
+import bostaSuccess from '@/assets/bosta/ui-success.webp';
+import bostaGridExpanded from '@/assets/bosta/grid-expanded.webp';
+import bostaGridCollapsed from '@/assets/bosta/grid-collapsed.webp';
+import bostaGridMobile from '@/assets/bosta/grid-mobile.webp';
+import bostaFlow from '@/assets/bosta/order-flow.mp4';
+import bostaFlowPoster from '@/assets/bosta/order-flow-poster.webp';
 import placeholderCover from '@/assets/covers/placeholder.svg';
 
 /**
@@ -53,7 +64,6 @@ import placeholderCover from '@/assets/covers/placeholder.svg';
  * Guide: docs/AUTHORING-PROJECTS.md
  */
 export const mentorshipProjects: Project[] = [
-  { slug: 'bosta-dashboard-redesign-challenge', title: 'Bosta Dashboard Redesign Challenge' },
   { slug: 'domain-design-system', title: 'Damen Design System' },
 ].map(({ slug, title }): Project => ({
   slug,
@@ -722,6 +732,128 @@ export const projects: Project[] = [
             { title: 'Establish a baseline', text: 'Before launch, I’d use app analytics and tagged support tickets to record check-in completion, location retries and complaints per 1,000 attempts.' },
             { title: 'Test and measure the redesign', text: 'I’d run task-based usability tests on the new flows, then track the same metrics after launch. I’d review the results with Product and Engineering to prioritise fixes by user impact and effort.' },
           ] },
+        ],
+      },
+    ],
+  },
+  {
+    slug: 'bosta-dashboard-redesign-challenge',
+    title: 'Bosta Dashboard Redesign Challenge',
+    caseStudy: {
+      kicker: '',
+      title: 'Simplifying order creation on Bosta’s dashboard',
+      subtitle: 'A design challenge: turning a long, multi-step form into one page for sellers who create orders all day.',
+      hideCover: true,
+      hideTools: true,
+      hideSectionLines: true,
+    },
+    quickLook: {
+      label: 'The redesign at a glance',
+      images: [
+        { src: bostaForm, width: 1600, height: 1000, alt: 'Create New Order page with order details and customer details side by side', caption: 'The whole order on one page' },
+        { src: bostaOrderType, width: 1600, height: 1000, alt: 'Order type dropdown open with Deliver, Exchange, Return and Cash Collection', caption: 'Order types in one dropdown' },
+        { src: bostaCash, width: 1600, height: 1000, alt: 'Cash Difference ticked, showing collect or refund options and an amount field', caption: 'Cash fields shown on request' },
+        { src: bostaSideMenu, width: 1600, height: 1000, alt: 'Create New Order page with the side menu expanded to show its labels', caption: 'Side menu, expanded' },
+        { src: bostaSuccess, width: 1600, height: 1000, alt: 'Order created confirmation with pickup request and air waybill printing', caption: 'Confirmation, pickup and air waybill' },
+      ],
+    },
+    summary: 'A design challenge to make creating delivery orders quicker and easier for e-commerce sellers.',
+    description: 'Simplifying order creation on Bosta’s dashboard',
+    categories: ['Dashboard', 'UX audit', 'Logistics'],
+    cover: { src: bostaCover, alt: 'The redesigned Bosta Create New Order page on a laptop', fit: 'cover', tone: 'ink' },
+    meta: {
+      role: 'UX/UI Designer',
+      timeline: '2024',
+      team: 'Solo design challenge',
+      domain: 'Logistics',
+      tools: ['Figma'],
+    },
+    sections: [
+      {
+        id: 'context',
+        label: 'Context',
+        question: 'A form sellers repeat all day',
+        intro: 'Bosta delivers for e-commerce sellers. A seller creates an order on the dashboard, Bosta assigns a tracking number, picks up the package and delivers it to the customer.',
+        blocks: [
+          { type: 'paragraph', text: 'Large sellers could create 20 to 30 orders within a few hours, and each one needs a lot of information. Any extra step is repeated with every order.' },
+          { type: 'heading', text: 'What customers complained about' },
+          { type: 'cards', columns: 2, items: [
+            { title: 'Tiring data entry', text: '“Entering the data is tiring and difficult, with too many steps.” (translated from Arabic)' },
+            { title: 'Too many clicks', text: '“It is hard to press 3 buttons to create every order.”' },
+            { title: 'Too much scrolling', text: '“Scrolling in the new order creation flow is hindering the user experience.”' },
+            { title: 'Split into steps', text: '“Please have one page instead of ‘Next’ button steps.”' },
+          ] },
+        ],
+      },
+      {
+        id: 'role',
+        label: 'My role',
+        question: 'From audit to prototype',
+        intro: 'I took on the challenge alone, with one goal: make creating an order quick and easy.',
+        compact: true,
+        blocks: [
+          { type: 'cards', plain: true, columns: 2, items: [
+            { title: 'Scoping', text: 'Defined the scope, the goal and the limitations before designing.' },
+            { title: 'UX audit', text: 'Evaluated the existing order creation flow and matched the issues to customer complaints.' },
+            { title: 'UI design', text: 'Rebuilt Bosta’s components in Figma, designed new ones and collected them in a style guide.' },
+            { title: 'Prototyping', text: 'Connected the screens into an interactive prototype of the new flow.' },
+          ] },
+          { type: 'callout', compact: true, label: 'Limitations', text: 'Time was short, users were difficult to reach and I had no data on competitors. The new design also had to stay consistent with Bosta’s design system.' },
+        ],
+      },
+      {
+        id: 'audit',
+        label: 'Audit',
+        question: 'What was slowing sellers down?',
+        intro: 'Without access to users or data, I audited the existing flow to find usability problems quickly and check them against the complaints.',
+        blocks: [
+          { type: 'chips', label: 'What I reviewed it against', items: ['Usability heuristics', 'Accessibility', 'Design patterns', 'Scanning patterns', 'Progressive disclosure'] },
+          { type: 'cards', columns: 2, items: [
+            { title: 'Space was poorly used', text: 'Spacing and grid use needed work, and the side menu took a large share of the screen from the form.' },
+            { title: 'Too much to process', text: 'The form already needed a lot of data. Separate first and last names and an always-visible secondary phone added to the load.' },
+            { title: 'Moving between sections was hard', text: 'Sellers needed a smoother way to reach the part of the order they wanted to fill in.' },
+            { title: 'Text was hard to read', text: 'Colour contrast and font sizes needed work to make the dashboard more accessible.' },
+          ] },
+        ],
+      },
+      {
+        id: 'solution',
+        label: 'Solution',
+        question: 'One page for the whole order',
+        intro: 'How might we make order creation in the Bosta dashboard easy and efficient? I placed order and customer details side by side, with Create Order always in the header.',
+        blocks: [
+          { type: 'clip', title: 'Prototype recording: choosing an order type, adding a cash difference, switching package tabs and creating the order', src: bostaFlow, poster: bostaFlowPoster, width: 766, height: 428, caption: 'The prototype, from choosing an order type to the confirmation.' },
+          { type: 'heading', text: 'How each decision solved a problem' },
+          { type: 'decisions', items: [
+            { title: 'Order type', problem: 'Choosing the order type took up space the form needed.', decision: 'I moved the types into a dropdown, each with a short description.', why: 'It frees up space and shows the options only when the seller needs them.', image: { src: bostaOrderType, width: 1600, height: 1000, alt: 'Order type dropdown open with four order types and their descriptions' }, tone: 'ink' },
+            { title: 'Cash difference', problem: 'Not every exchange involves a price difference, so these fields are not always needed.', decision: 'A checkbox reveals the collect or refund options and the amount.', why: 'Sellers see the extra fields only for the orders that need them.', image: { src: bostaCash, width: 1600, height: 1000, alt: 'Cash Difference ticked with collect, refund and amount fields visible' }, tone: 'ink' },
+            { title: 'Side menu', problem: 'The side menu took space away from the main content.', decision: 'I designed the menu with two states, expanded and collapsed.', why: 'Sellers can collapse it to give the form more room.', image: { src: bostaSideMenu, width: 1600, height: 1000, alt: 'Expanded side menu with labels beside the order form' }, tone: 'ink' },
+            { title: 'Colour and contrast', problem: 'Some text was hard to read, and Bosta’s primary red could be confused with errors.', decision: 'I adjusted placeholder and element colours with WCAG in mind, and used the secondary teal for actions.', why: 'Text is easier to read, and error states keep a distinct meaning.', image: { src: bostaForm, width: 1600, height: 1000, alt: 'Order form with teal actions and adjusted placeholder text' }, tone: 'ink' },
+          ] },
+          { type: 'heading', text: 'A grid that adapts' },
+          { type: 'paragraph', text: 'I built the page on a responsive grid with auto layout. The two panels resize when the menu collapses, and stack into one column on mobile. Tabs keep package and return details in the same place.' },
+          { type: 'twoUp', tone: 'surface', images: [
+            { src: bostaGridExpanded, width: 1209, height: 680, alt: 'Column grid over the order form with the side menu expanded', caption: 'Menu expanded' },
+            { src: bostaGridCollapsed, width: 1209, height: 680, alt: 'Column grid over the order form with the side menu collapsed', caption: 'Menu collapsed, with more room for the form' },
+          ] },
+          { type: 'image', tone: 'surface', image: { src: bostaGridMobile, width: 283, height: 630, alt: 'Order form in a single column on a four-column mobile grid', caption: 'Mobile version' } },
+        ],
+      },
+      {
+        id: 'next',
+        label: 'Next steps',
+        question: 'What I would test next',
+        intro: 'This was a design challenge, so the solution has not been tested with Bosta’s sellers. The next step is usability testing with target users, then iterating on the results.',
+        blocks: [
+          { type: 'cards', columns: 2, items: [
+            { title: 'Success rate', text: 'Can sellers create an order without help?' },
+            { title: 'Time on task', text: 'How long does one order take compared with the current flow?' },
+            { title: 'Conversion rate', text: 'How many started orders are completed?' },
+            { title: 'Retention rate', text: 'Do sellers keep creating orders on the dashboard?' },
+          ] },
+          { type: 'heading', text: 'Ideas beyond this challenge' },
+          { type: 'list', columns: 2, items: ['Smart defaults and auto-fill', 'Bulk order creation', 'Keyboard shortcuts', 'Inline validation', 'Contextual help and guidance', 'User preferences'] },
+          { type: 'callout', label: 'What I learned', text: 'Working within constraints taught me how much small details can improve an experience.' },
         ],
       },
     ],

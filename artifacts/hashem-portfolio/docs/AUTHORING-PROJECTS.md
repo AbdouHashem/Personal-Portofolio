@@ -50,6 +50,7 @@ Order in the array = order on the home page and the case-study number. `sections
 | `numbers` | `{ items: { value, label }[] }` |
 | `path` | `{ items: { label, optional? }[], caption? }` — stepped hierarchy |
 | `video` | `{ title, embedUrl: string \| null, caption? }` — `null` shows an [ADD video] frame |
+| `clip` | `{ title, src, poster, width, height, caption? }` — short silent recording bundled with the site |
 
 An image is `{ src, alt, caption?, width?, height? }`. Add intrinsic dimensions for the intended
 aspect ratio; otherwise a stable 16:9 frame is reserved so lazy image loading cannot shift the page.

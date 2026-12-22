@@ -286,6 +286,14 @@ export function BlockView({ block, open }: { block: Block; open: OpenImage }) {
           {block.caption && <figcaption className="mt-3 text-center text-sm text-[var(--muted-c)]"><AddText text={block.caption} /></figcaption>}
         </figure>
       );
+    case 'clip':
+      return (
+        <figure>
+          <video src={block.src} poster={block.poster} width={block.width} height={block.height} aria-label={block.title} controls muted playsInline preload="none"
+            className="block h-auto w-full rounded-[var(--radius)] border border-[var(--line)]" />
+          {block.caption && <figcaption className="mt-3 text-center text-sm text-[var(--muted-c)]"><AddText text={block.caption} /></figcaption>}
+        </figure>
+      );
     default:
       return assertNever(block);
   }

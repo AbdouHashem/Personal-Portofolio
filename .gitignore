@@ -56,3 +56,5 @@ Thumbs.db
 
 # Large media is not part of the site
 *.mp4
+# Except this short prototype clip (about 300 KB) used in the Bosta case study
+!artifacts/hashem-portfolio/src/assets/bosta/order-flow.mp4
