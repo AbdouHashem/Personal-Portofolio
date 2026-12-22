@@ -22,9 +22,9 @@ function Figure({ image, open, tone = 'paper', className = '', ratio, logo }: { 
       <button type="button" onClick={() => open(image)} className={'figure-btn tone-' + tone} aria-label={t('lightbox.open', { alt: image.alt })}
         data-testid={'button-image-' + image.src.split('/').pop()}>
         {logo && (
-          <span className="mb-5 block">
-            <img src={logo.src} alt={logo.alt} width={258} height={48} className="mx-auto block h-auto max-w-full dark:hidden" />
-            <img src={logo.darkSrc} alt={logo.alt} width={258} height={48} className="mx-auto hidden h-auto max-w-full dark:block" />
+          <span className="mb-3 block">
+            <img src={logo.src} alt={logo.alt} width={112} height={21} className="mx-auto block h-auto w-28 max-w-full dark:hidden" />
+            <img src={logo.darkSrc} alt={logo.alt} width={112} height={21} className="mx-auto hidden h-auto w-28 max-w-full dark:block" />
           </span>
         )}
         <img src={image.src} alt={image.alt} width={image.width ?? 1600} height={image.height ?? 900}
