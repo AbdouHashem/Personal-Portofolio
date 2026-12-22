@@ -86,7 +86,7 @@ export const projects: Project[] = [
     slug: 'insutech-website-revamping',
     title: 'Insutech Website Revamping',
     caseStudy: {
-      kicker: 'Insutech Website Revamping',
+      kicker: '',
       title: 'Simplifying Insutech’s complex digital experience',
       subtitle: 'Redesigning Insutech’s website to reflect its industrial scale, serve diverse audiences, and simplify discovery across its business lines.',
       hideCover: true,
@@ -524,7 +524,7 @@ export const projects: Project[] = [
     slug: 'raseed-attendance-app-redesign',
     title: 'Rasd Attendance App Redesign',
     caseStudy: {
-      kicker: 'Rasd Attendance App Redesign',
+      kicker: '',
       title: 'Redesigning Rasd Attendance to address everyday usability challenges',
       subtitle: 'Employee feedback, customer complaints and Saudi design standards shaped the redesign.',
       hideCover: true,
@@ -743,7 +743,7 @@ export const projects: Project[] = [
     slug: 'bosta-dashboard-redesign-challenge',
     title: 'Bosta Dashboard Redesign Challenge',
     caseStudy: {
-      kicker: 'Bosta Dashboard Redesign Challenge',
+      kicker: '',
       title: 'Simplifying order creation on Bosta’s dashboard',
       subtitle: 'A design challenge: turning a long, multi-step form into one page for sellers who create orders all day.',
       hideCover: true,
@@ -863,7 +863,7 @@ export const projects: Project[] = [
     slug: 'damen-design-system',
     title: 'Damen Design System',
     caseStudy: {
-      kicker: 'Damen Design System',
+      kicker: '',
       title: 'Building one design system for Damen’s payment products',
       subtitle: 'Shared foundations and bilingual components for a growing range of internal and external apps.',
       hideCover: true,
