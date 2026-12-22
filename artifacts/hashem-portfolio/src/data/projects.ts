@@ -56,6 +56,22 @@ import bostaGridCollapsed from '@/assets/bosta/grid-collapsed.webp';
 import bostaGridMobile from '@/assets/bosta/grid-mobile.webp';
 import bostaFlow from '@/assets/bosta/order-flow.mp4';
 import bostaFlowPoster from '@/assets/bosta/order-flow-poster.webp';
+import damenCover from '@/assets/damen/cover.webp';
+import damenBrand from '@/assets/damen/brand.webp';
+import damenColours from '@/assets/damen/colours.webp';
+import damenTypography from '@/assets/damen/typography.webp';
+import damenIcons from '@/assets/damen/icons.webp';
+import damenGrid from '@/assets/damen/grid.webp';
+import damenInputs from '@/assets/damen/inputs.webp';
+import damenButtons from '@/assets/damen/buttons.webp';
+import damenSelection from '@/assets/damen/selection.webp';
+import damenAppSignIn from '@/assets/damen/app-sign-in.webp';
+import damenAppTopUp from '@/assets/damen/app-top-up.webp';
+import damenAppBills from '@/assets/damen/app-bills.webp';
+import damenUiApp from '@/assets/damen/ui-app.webp';
+import damenUiColours from '@/assets/damen/ui-colours.webp';
+import damenUiTypography from '@/assets/damen/ui-typography.webp';
+import damenUiComponents from '@/assets/damen/ui-components.webp';
 import placeholderCover from '@/assets/covers/placeholder.svg';
 
 /**
@@ -63,23 +79,7 @@ import placeholderCover from '@/assets/covers/placeholder.svg';
  * the card, the filters, the /work/:slug page and "Other projects" all derive from it.
  * Guide: docs/AUTHORING-PROJECTS.md
  */
-export const mentorshipProjects: Project[] = [
-  { slug: 'domain-design-system', title: 'Damen Design System' },
-].map(({ slug, title }): Project => ({
-  slug,
-  title,
-  summary: 'Coming soon',
-  description: 'Coming soon',
-  categories: [],
-  cover: { src: placeholderCover, alt: '', fit: 'cover', tone: 'surface' },
-  meta: { role: '', timeline: '', domain: '', tools: [] },
-  caseStudy: { kicker: '', title, subtitle: 'Coming soon', hideCover: true },
-  sections: [],
-  comingSoon: true,
-}));
-
 export const projects: Project[] = [
-  ...mentorshipProjects,
   {
     slug: 'insutech-website-revamping',
     title: 'Insutech Website Revamping',
@@ -853,6 +853,137 @@ export const projects: Project[] = [
             { title: 'Retention rate', text: 'Do sellers keep creating orders on the dashboard?' },
           ] },
           { type: 'callout', label: 'What I learned', text: 'Working within constraints taught me how much small details can improve an experience.' },
+        ],
+      },
+    ],
+  },
+  {
+    slug: 'damen-design-system',
+    title: 'Damen Design System',
+    caseStudy: {
+      kicker: '',
+      title: 'Building one design system for Damen’s payment products',
+      subtitle: 'Shared foundations and bilingual components for a growing range of internal and external apps.',
+      hideCover: true,
+      hideTools: true,
+      hideSectionLines: true,
+    },
+    quickLook: {
+      label: 'The system at a glance',
+      images: [
+        { src: damenUiApp, width: 1600, height: 1000, alt: 'Four collector app screens: sign-in, work scope, client list and bills', caption: 'The system in the collector app' },
+        { src: damenUiComponents, width: 1600, height: 1000, alt: 'Input fields, buttons and option cards in their different states', caption: 'Components in Arabic and English' },
+        { src: damenUiColours, width: 1600, height: 1000, alt: 'Primary, modified primary and secondary palettes with contrast ratios', caption: 'Palettes with contrast ratios' },
+        { src: damenUiTypography, width: 1600, height: 1000, alt: 'DIN Next LT Arabic specimen with display sizes in five weights', caption: 'One typeface for both languages' },
+      ],
+    },
+    summary: 'A style guide and component library that gives an Egyptian e-payment company one visual language.',
+    description: 'Building one design system for Damen’s payment products',
+    categories: ['Design system', 'UI design', 'Fintech'],
+    cover: { src: damenCover, alt: 'Damen logo above buttons, inputs and toggles, surrounded by type, colour, icon and grid cards', fit: 'cover', tone: 'ink' },
+    meta: {
+      company: 'Damen',
+      role: 'UI/UX Designer',
+      timeline: '2023',
+      domain: 'Fintech',
+      tools: ['Figma'],
+    },
+    sections: [
+      {
+        id: 'context',
+        label: 'Context',
+        question: 'More products, less consistency',
+        intro: 'Damen is an Egyptian fintech company founded in 2018. People use its network of outlets to pay for electricity, water, phone bills, school fees and more.',
+        blocks: [
+          { type: 'paragraph', text: 'Damen offers over 500 payment services and also builds apps for other organisations, such as water companies. As the number of projects grew, the same problems kept returning.' },
+          { type: 'cards', columns: 2, items: [
+            { title: 'Apps looked unrelated', text: 'Design varied from one app to the next, and some projects did not follow Damen’s colours and typography.' },
+            { title: 'Similar work, no shared base', text: 'The field collection apps for water companies had much in common, but no central design or development guidelines.' },
+            { title: 'Knowledge was lost in handoffs', text: 'Teams changed and projects moved between people, with no single reference to pick up from.' },
+            { title: 'Tools were out of step', text: 'Design still depended on Adobe XD, and projects used different front-end frameworks without alignment.' },
+          ] },
+        ],
+      },
+      {
+        id: 'role',
+        label: 'My role',
+        question: 'From brand rules to working screens',
+        intro: 'The goal was a single reference that designers and developers could both build from.',
+        compact: true,
+        blocks: [
+          { type: 'cards', plain: true, contained: true, columns: 4, items: [
+            { title: 'Brand guidelines', text: 'Documented logo versions, correct and incorrect use, brand colours and the typeface.' },
+            { title: 'Foundations', text: 'Defined the colour palettes, type scale, icon styles and layout grids.' },
+            { title: 'Components', text: 'Designed inputs, buttons and selection controls with their states, in Arabic and English.' },
+            { title: 'Product design', text: 'Used the system to design the collector app for water bill payments.' },
+          ] },
+        ],
+      },
+      {
+        id: 'foundations',
+        label: 'Foundations',
+        question: 'Agreeing on the basics first',
+        intro: 'Components can only be consistent if the decisions underneath them are. I started with the brand, then turned it into rules for interfaces.',
+        blocks: [
+          { type: 'imageTabs', label: 'Foundations', tone: 'surface', items: [
+            { label: 'Brand', image: { src: damenBrand, width: 1600, height: 900, alt: 'Four Damen logo versions above two incorrect examples and one correct example of the logo on a photo', caption: 'On photos, the logo sits on a white background to stay readable' } },
+            { label: 'Colours', image: { src: damenColours, width: 1600, height: 900, alt: 'Primary, modified primary, secondary, error and warning palettes, each shade labelled with its contrast ratio', caption: 'Each shade shows its hex value and contrast result' } },
+            { label: 'Typography', image: { src: damenTypography, width: 1600, height: 900, alt: 'DIN Next LT Arabic alphabet and display sizes from light to black', caption: 'DIN Next LT Arabic, from light to black' } },
+            { label: 'Icons', image: { src: damenIcons, width: 1600, height: 900, alt: 'Money icons in outline and bold styles', caption: 'The money set, in outline and bold' } },
+            { label: 'Grids', image: { src: damenGrid, width: 1600, height: 900, alt: 'Column grids for a dashboard with a side menu and for a PAX A920 payment terminal', caption: 'Twelve columns on the dashboard, four on the payment terminal' } },
+          ] },
+          { type: 'heading', text: 'Decisions behind the foundations' },
+          { type: 'cards', columns: 3, items: [
+            { title: 'A brighter indigo for interfaces', text: 'Damen’s brand indigo has low saturation. I added a more saturated version so buttons and active states are easier to recognise.' },
+            { title: 'Contrast shown on every shade', text: 'WCAG 2.1 contrast ratios are printed on the palette, so designers can check legibility while choosing a colour.' },
+            { title: 'One typeface, two languages', text: 'DIN Next LT supports Arabic and English in several weights, which keeps both versions of a screen visually close.' },
+          ] },
+        ],
+      },
+      {
+        id: 'components',
+        label: 'Components',
+        question: 'Reusable parts in both directions',
+        intro: 'Damen’s products are used in Arabic, so right-to-left versions are part of the components rather than an adjustment made later.',
+        blocks: [
+          { type: 'imageTabs', label: 'Components', tone: 'surface', items: [
+            { label: 'Input fields', image: { src: damenInputs, width: 1600, height: 900, alt: 'Email field in Arabic and English in default, hover, focus, success, error and disabled states', caption: 'One field in six states, from default to disabled' } },
+            { label: 'Buttons', image: { src: damenButtons, width: 1600, height: 900, alt: 'Buttons in three sizes and three styles, with focus and disabled states', caption: 'Three sizes, three styles and their states' } },
+            { label: 'Selection controls', image: { src: damenSelection, width: 1600, height: 900, alt: 'Checkbox states, radio buttons and two option cards in Arabic', caption: 'Checkboxes, radio buttons and option cards' } },
+          ] },
+          { type: 'heading', text: 'When to use each selection control' },
+          { type: 'paragraph', text: 'The library explains usage as well as appearance, so the choice does not depend on who is designing the screen.' },
+          { type: 'cards', columns: 3, items: [
+            { title: 'Checkboxes', text: 'For independent options, where people can choose none, one or several.' },
+            { title: 'Radio buttons', text: 'For a list of two or more options where only one can be selected.' },
+            { title: 'Toggle switches', text: 'For two opposite options with a default value, where the change applies immediately.' },
+          ] },
+        ],
+      },
+      {
+        id: 'product',
+        label: 'In use',
+        question: 'Putting the system to work',
+        intro: 'Collectors use this app on a payment terminal to charge prepaid cards and collect water bills. Its screens are built from the same colours, inputs, buttons and icons.',
+        blocks: [
+          { type: 'imageTabs', label: 'Collector app screens', tone: 'surface', items: [
+            { label: 'Sign-in', image: { src: damenAppSignIn, width: 1600, height: 900, alt: 'Collector sign-in screen, empty and with the first field focused', caption: 'Input fields in their default and focus states' } },
+            { label: 'Card top-up', image: { src: damenAppTopUp, width: 1600, height: 900, alt: 'Choosing a task, inserting a prepaid card and entering the amount', caption: 'Brand indigo in the header, brighter indigo for actions' } },
+            { label: 'Bill collection', image: { src: damenAppBills, width: 1600, height: 900, alt: 'Client list and a client’s bills with full and partial collection buttons', caption: 'Primary and outline buttons separate full and partial collection' } },
+          ] },
+        ],
+      },
+      {
+        id: 'next',
+        label: 'Reflection',
+        question: 'What the system gives the team',
+        intro: 'Version 1.0 gave Damen a documented starting point for new projects. I do not have adoption or delivery figures, so these are the goals it was designed around.',
+        blocks: [
+          { type: 'cards', columns: 3, items: [
+            { title: 'Consistency', text: 'One visual language across internal products and projects for other companies.' },
+            { title: 'Less repeated work', text: 'Ready-made components to start from instead of redrawing the same screens.' },
+            { title: 'A shared reference', text: 'Designers and developers can discuss the same components, states and rules.' },
+          ] },
         ],
       },
     ],
