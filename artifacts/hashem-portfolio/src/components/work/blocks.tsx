@@ -7,6 +7,7 @@ import { AddText } from '@/lib/add-text';
 import { TreeDiagram } from './tree-diagram';
 import { CompareSlider } from './compare-slider';
 import { Decisions } from './decisions';
+import { ImageTabs } from './image-tabs';
 import { SurveyCards } from './survey-cards';
 
 export type OpenImage = (img: ProjectImage) => void;
@@ -89,6 +90,8 @@ export function BlockView({ block, open }: { block: Block; open: OpenImage }) {
           {block.images.map((im, i) => <Figure key={i} image={im} open={open} tone={block.tone} ratio="aspect-square" className={i === 0 ? 'col-span-2 md:col-span-1' : ''} />)}
         </div>
       );
+    case 'imageTabs':
+      return <ImageTabs label={block.label} items={block.items} tone={block.tone} open={open} />;
     case 'fullBleed':
       return (
         <div className="full-bleed">

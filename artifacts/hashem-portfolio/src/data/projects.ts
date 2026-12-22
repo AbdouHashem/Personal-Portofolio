@@ -833,11 +833,11 @@ export const projects: Project[] = [
           ] },
           { type: 'heading', text: 'A grid that adapts' },
           { type: 'paragraph', text: 'I built the page on a responsive grid with auto layout. The two panels resize when the menu collapses, and stack into one column on mobile. Tabs keep package and return details in the same place.' },
-          { type: 'twoUp', tone: 'surface', images: [
-            { src: bostaGridExpanded, width: 1209, height: 680, alt: 'Column grid over the order form with the side menu expanded', caption: 'Menu expanded' },
-            { src: bostaGridCollapsed, width: 1209, height: 680, alt: 'Column grid over the order form with the side menu collapsed', caption: 'Menu collapsed, with more room for the form' },
+          { type: 'imageTabs', label: 'Grid layouts', tone: 'surface', items: [
+            { label: 'Menu expanded', image: { src: bostaGridExpanded, width: 1209, height: 680, alt: 'Column grid over the order form with the side menu expanded', caption: 'The full menu, with labels beside the form' } },
+            { label: 'Menu collapsed', image: { src: bostaGridCollapsed, width: 1209, height: 680, alt: 'Column grid over the order form with the side menu collapsed', caption: 'Icons only, with more room for the form' } },
+            { label: 'Mobile', image: { src: bostaGridMobile, width: 283, height: 630, alt: 'Order form in a single column on a four-column mobile grid', caption: 'One column on a four-column grid' } },
           ] },
-          { type: 'image', tone: 'surface', image: { src: bostaGridMobile, width: 283, height: 630, alt: 'Order form in a single column on a four-column mobile grid', caption: 'Mobile version' } },
         ],
       },
       {

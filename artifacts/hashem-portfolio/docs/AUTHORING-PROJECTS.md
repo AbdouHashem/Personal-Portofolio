@@ -44,6 +44,7 @@ Order in the array = order on the home page and the case-study number. `sections
 | `image` | `{ image, tone? }` |
 | `twoUp` | `{ images: [img, img], tone? }` |
 | `gallery` | `{ images: img[], tone? }` |
+| `imageTabs` | `{ label, items: { label, image }[], tone? }` — views of one screen, switched with tabs |
 | `fullBleed` | `{ image, tone? }` — edge to edge |
 | `quote` | `{ text, attribution }` — real quotes only |
 | `callout` | `{ label?, text }` |

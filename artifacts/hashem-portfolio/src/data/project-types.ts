@@ -60,6 +60,8 @@ export type Block =
   | { type: 'compare'; before: ProjectImage; after: ProjectImage; beforeLabel?: string; afterLabel?: string; caption?: string; tone?: Tone; notes?: { side: 'before' | 'after'; x: number; y: number; title: string; text?: string }[] }
   | { type: 'twoUp'; images: [ProjectImage, ProjectImage]; tone?: Tone }
   | { type: 'gallery'; images: ProjectImage[]; tone?: Tone }
+  /** Views of one screen in a single frame, switched with tabs (menu states, breakpoints). */
+  | { type: 'imageTabs'; label: string; items: { label: string; image: ProjectImage }[]; tone?: Tone }
   | { type: 'fullBleed'; image: ProjectImage; tone?: Tone }
   | { type: 'quote'; text: string; attribution: string }
   | { type: 'callout'; label?: string; text: string; /** Small note: body-size text and tighter padding. */ compact?: boolean }
