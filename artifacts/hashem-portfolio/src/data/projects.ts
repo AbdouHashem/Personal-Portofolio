@@ -1046,7 +1046,7 @@ export const projects: Project[] = [
             { title: 'Slow to prepare', text: 'One sample took about an hour, between coding the layout, running it on the payment terminal, printing it and taking a photo.' },
             { title: 'Dependent on developers', text: 'Front-end developers had other tasks, so a layout question waited for their time.' },
           ] },
-          { type: 'image', tone: 'surface', image: { src: receiptPrinted, width: 1600, height: 900, alt: 'Photo of a Damen top-up receipt printed on thermal paper, with its codes covered', caption: 'A receipt printed from a Damen payment terminal. Codes are covered.' } },
+          { type: 'image', tone: 'surface', image: { src: receiptPrinted, width: 1600, height: 900, alt: 'Cleaned-up photo of a Damen top-up receipt printed on thermal paper, with its codes covered', caption: 'A receipt printed from a Damen payment terminal, cleaned up for reading. Codes are covered.' } },
         ],
       },
       {
