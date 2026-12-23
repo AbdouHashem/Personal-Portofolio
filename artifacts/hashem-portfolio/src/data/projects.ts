@@ -1018,7 +1018,7 @@ export const projects: Project[] = [
     summary: 'A digital receipt in Figma that cut the time to prepare a client sample from one hour to five minutes.',
     description: 'Getting Damen’s client receipts approved before development',
     categories: ['Process improvement', 'UX design', 'Fintech'],
-    cover: { src: receiptCover, alt: 'A digital Arabic receipt in front of the handwritten sketches it came from', fit: 'cover', tone: 'ink' },
+    cover: { src: receiptCover, alt: 'A clean digital receipt with a green check mark, in front of a crumpled handwritten sketch of the same layout', fit: 'cover', tone: 'ink' },
     meta: {
       company: 'Damen',
       role: 'UX Designer',
