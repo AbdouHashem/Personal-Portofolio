@@ -74,6 +74,11 @@ import damenUiApp from '@/assets/damen/ui-app.webp';
 import damenUiColours from '@/assets/damen/ui-colours.webp';
 import damenUiTypography from '@/assets/damen/ui-typography.webp';
 import damenUiComponents from '@/assets/damen/ui-components.webp';
+import receiptCover from '@/assets/damen-receipts/cover.webp';
+import receiptSketch from '@/assets/damen-receipts/sketch-to-digital.webp';
+import receiptMockup from '@/assets/damen-receipts/mockup.webp';
+import receiptParts from '@/assets/damen-receipts/receipt-parts.webp';
+import receiptPrinted from '@/assets/damen-receipts/printed.webp';
 import placeholderCover from '@/assets/covers/placeholder.svg';
 
 /**
@@ -988,6 +993,110 @@ export const projects: Project[] = [
             { title: 'Less repeated work', text: 'Ready-made components to start from instead of redrawing the same screens.' },
             { title: 'A shared reference', text: 'Designers and developers can discuss the same components, states and rules.' },
           ] },
+        ],
+      },
+    ],
+  },
+  {
+    slug: 'damen-digital-receipts',
+    title: 'Damen: Receipts approved before any code',
+    caseStudy: {
+      kicker: '',
+      title: 'Getting Damen’s client receipts approved before development',
+      subtitle: 'Replacing coded, printed and photographed samples with a digital receipt clients could review first.',
+      hideCover: true,
+      hideTools: true,
+      hideSectionLines: true,
+    },
+    quickLook: {
+      label: 'The receipts at a glance',
+      images: [
+        { src: receiptMockup, width: 1600, height: 1000, alt: 'Digital non-payment notice lying on top of the handwritten sketches', caption: 'A non-payment notice for the same client' },
+        { src: receiptSketch, width: 1600, height: 1000, alt: 'Handwritten receipt sketch next to the same water bill as a clean digital receipt', caption: 'From the client’s sketch to a digital receipt' },
+      ],
+    },
+    summary: 'A digital receipt in Figma that cut the time to prepare a client sample from one hour to five minutes.',
+    description: 'Getting Damen’s client receipts approved before development',
+    categories: ['Process improvement', 'UX design', 'Fintech'],
+    cover: { src: receiptCover, alt: 'A digital Arabic receipt in front of the handwritten sketches it came from', fit: 'cover', tone: 'ink' },
+    meta: {
+      company: 'Damen',
+      role: 'UX Designer',
+      timeline: '2023',
+      team: 'With the business team',
+      domain: 'Fintech',
+      tools: ['Figma'],
+    },
+    sections: [
+      {
+        id: 'context',
+        label: 'Context',
+        question: 'A small receipt with a long approval',
+        intro: 'When Damen signs a client, the printed receipt is part of what it delivers. It is the proof of payment people take away, so the client has to approve its layout.',
+        blocks: [
+          { type: 'heading', text: 'How a receipt was approved' },
+          { type: 'path', items: [
+            { label: 'Client sketches the receipt' },
+            { label: 'Business team adds it to a change request' },
+            { label: 'Developer codes a sample' },
+            { label: 'Sample is printed and photographed' },
+            { label: 'Photo goes back for approval' },
+          ], caption: 'The client only saw the layout after it had been coded and printed.' },
+          { type: 'cards', columns: 2, items: [
+            { title: 'Slow to prepare', text: 'One sample took about an hour, between coding the layout, running it on the payment terminal, printing it and taking a photo.' },
+            { title: 'Dependent on developers', text: 'Front-end developers had other tasks, so a layout question waited for their time.' },
+          ] },
+          { type: 'image', tone: 'surface', image: { src: receiptPrinted, width: 1600, height: 900, alt: 'Photo of a Damen top-up receipt printed on thermal paper, with its codes covered', caption: 'A receipt printed from a Damen payment terminal. Codes are covered.' } },
+        ],
+      },
+      {
+        id: 'role',
+        label: 'My role',
+        question: 'Fixing the process, not only the layout',
+        intro: 'I noticed how much time the approval took, and took the initiative to design the receipt before anyone built it.',
+        compact: true,
+        blocks: [
+          { type: 'cards', plain: true, contained: true, columns: 3, items: [
+            { title: 'Process analysis', text: 'Followed a receipt from sketch to approval and identified where time was lost.' },
+            { title: 'Receipt design', text: 'Turned client sketches into digital receipts in Figma.' },
+            { title: 'Approval', text: 'Worked with the business team to check requirements and apply feedback.' },
+          ] },
+        ],
+      },
+      {
+        id: 'solution',
+        label: 'Solution',
+        question: 'Approve the design, then build it',
+        intro: 'I moved the approval ahead of development. The client reviews a digital receipt that looks like the printed one, and changes are made in Figma instead of code.',
+        blocks: [
+          { type: 'path', items: [
+            { label: 'Client sketches the receipt' },
+            { label: 'I design it in Figma' },
+            { label: 'Business team and client review it' },
+            { label: 'Developer builds the approved layout' },
+          ], caption: 'Development starts once the layout is agreed.' },
+          { type: 'heading', text: 'From a sketch to a receipt' },
+          { type: 'image', tone: 'surface', image: { src: receiptSketch, width: 1600, height: 1000, alt: 'Handwritten water bill sketch on the left and its digital version on the right', caption: 'A water bill for Aswan’s water company: the client’s sketch and my digital version' } },
+          { type: 'heading', text: 'Designing for receipt paper' },
+          { type: 'image', tone: 'surface', image: { src: receiptParts, width: 1600, height: 900, alt: 'The digital receipt split into three parts: bill and meter details, consumption and charges, then payment totals', caption: 'The same receipt in three parts: identification, charges and payment' } },
+          { type: 'cards', columns: 3, items: [
+            { title: 'Looks like the print', text: 'A plain white frame stands in for the paper, with client logos in black and white.' },
+            { title: 'Easy to scan', text: 'Dividers separate the groups, and bold text marks the amounts that matter most.' },
+            { title: 'Quick to change', text: 'Auto layout keeps spacing consistent when a line is added, removed or reordered.' },
+          ] },
+        ],
+      },
+      {
+        id: 'impact',
+        label: 'Impact',
+        question: 'From one hour to five minutes',
+        intro: 'Preparing a receipt sample became a short design task, and developers no longer had to code one just to get an opinion.',
+        blocks: [
+          { type: 'cards', columns: 2, items: [
+            { title: 'Time to prepare one sample', text: 'Coding, printing and photographing were replaced by a Figma file.', stats: [{ value: '1 hour', label: 'Before' }, { value: '5 min', label: 'After' }] },
+            { title: 'What changed for the team', text: 'The business team could bring clients a clear layout sooner, and developers could stay on their other work until it was approved.' },
+          ] },
+          { type: 'callout', label: 'What I learned', text: 'A useful design improvement does not have to be a new screen. Here, it was moving one decision earlier.' },
         ],
       },
     ],

@@ -157,7 +157,7 @@ function CaseStudy({ project }: { project: Project }) {
         <div className="container-site section-y-sm">
           <div className="flex flex-wrap items-end justify-between gap-6">
             <h2 id="others-title" className="display fs-subsection">{t('case.others')}</h2>
-            <Link to="/#work" className="chip" data-testid="link-all-work">{t('case.allWork')}</Link>
+            <Link to="/work" className="chip" data-testid="link-all-work">{t('case.allWork')}</Link>
           </div>
           <ul className="mt-12 grid gap-10 md:grid-cols-2">
             {others.map((p) => <li key={p.slug}><ProjectCard project={p} index={projects.indexOf(p)} size="sm" /></li>)}
