@@ -26,7 +26,7 @@ const en = {
     emailLabel: 'Email {{email}}',
     phoneLabel: 'Call {{phone}}',
     socialMissing: '{{name}} link not added yet',
-    marquee: 'Product design · UX research · Information architecture · Arabic calligraphy · Teaching',
+    marquee: 'Product design · UX research · Information architecture · Teaching',
   },
   phase: {
     label: 'In progress',

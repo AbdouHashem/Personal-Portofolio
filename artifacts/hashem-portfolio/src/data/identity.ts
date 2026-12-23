@@ -1,6 +1,6 @@
 import portrait from '@/assets/portrait-cutout.webp';
 
-export type IdentityIcon = 'science' | 'code' | 'volunteer' | 'teacher' | 'calligraphy' | 'trainer' | 'values' | 'hobbies';
+export type IdentityIcon = 'science' | 'code' | 'volunteer' | 'teacher' | 'trainer' | 'values' | 'hobbies';
 
 export interface IdentityTile {
   id: string;
@@ -53,7 +53,6 @@ export const identity: Identity = {
   tiles: [
     { id: 'science', label: 'Faculty of Science graduate', note: 'Trained to observe before concluding.', icon: 'science', size: 'wide' },
     { id: 'cs', label: 'Computer Science', note: 'Knows how it gets built.', icon: 'code', size: 'square' },
-    { id: 'calligrapher', label: 'Calligrapher', note: 'Proportion, rhythm, the square module.', icon: 'calligraphy', size: 'square' },
     { id: 'teacher', label: 'Teacher', note: 'Explains decisions out loud.', icon: 'teacher', size: 'square' },
     { id: 'trainer', label: 'Trainer', note: 'Turns practice into programs.', icon: 'trainer', size: 'square' },
     { id: 'volunteer', label: 'Volunteer', note: 'Gives time where it counts.', icon: 'volunteer', size: 'square' },

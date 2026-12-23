@@ -1,11 +1,11 @@
 import { useTranslation } from 'react-i18next';
 import { useState } from 'react';
-import { Atom, Code2, HandHeart, GraduationCap, PenTool, Presentation, Compass, Plus, Pause, Play, type LucideIcon } from 'lucide-react';
+import { Atom, Code2, HandHeart, GraduationCap, Presentation, Compass, Plus, Pause, Play, type LucideIcon } from 'lucide-react';
 import { identity, type IdentityIcon } from '@/data/identity';
 
 const icons: Record<IdentityIcon, LucideIcon> = {
   science: Atom, code: Code2, volunteer: HandHeart, teacher: GraduationCap,
-  calligraphy: PenTool, trainer: Presentation, values: Compass, hobbies: Plus,
+  trainer: Presentation, values: Compass, hobbies: Plus,
 };
 
 export function IdentityBento() {
