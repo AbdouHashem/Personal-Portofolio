@@ -49,7 +49,7 @@ export const items: RecognitionItem[] = [
     chips: ['Competition', '[ADD year]'],
     folder: '/recognition/ux-league',
     text: 'Third place in UX League, organized by UX Breakfast. [ADD one line: the challenge and what I designed.]',
-    links: [{ label: 'Details', href: null }],
+    links: [{ label: 'Details', href: 'https://lnkd.in/p/e9McPEtU' }],
   },
   {
     id: 'products-league',
@@ -59,7 +59,7 @@ export const items: RecognitionItem[] = [
     folder: '/recognition/products-league',
     logo: sortedFiles.find((file) => file.path.toLowerCase() === '/recognition/products-league/logo.png')?.url,
     text: 'Fourth place in Products League, organized by UX Breakfast. [ADD one line: the challenge and what I designed.]',
-    links: [{ label: 'Details', href: null }],
+    links: [{ label: 'Details', href: 'https://lnkd.in/p/efHJ3zhk' }],
   },
 ];
 
