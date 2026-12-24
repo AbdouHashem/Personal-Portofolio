@@ -1,12 +1,12 @@
 import path from 'node:path';
 import { readFileSync } from 'node:fs';
-import { build } from 'esbuild';
 import type { Plugin } from 'vite';
+import { publishedProjects } from './content-plugin';
 import { siteOrigin, siteTitle, siteDescription } from '../src/data/seo';
 
 const escape = (s: string) => s.replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[c]!);
 
-/** Generate crawlable, per-route metadata from the same projects.ts used by React.
+/** Generate crawlable, per-route metadata from the same projects.json used by React.
  * No second route list: adding one project object also adds its static head. */
 export function portfolioSeo(root: string, base: string): Plugin {
   let shell = '';
@@ -35,15 +35,7 @@ export function portfolioSeo(root: string, base: string): Plugin {
       const index = bundle['index.html'];
       if (!index || index.type !== 'asset') throw new Error('Missing built HTML shell');
       shell = String(index.source);
-      const result = await build({
-        entryPoints: [path.join(root, 'src/data/projects.ts')],
-        absWorkingDir: root, platform: 'node', format: 'esm', bundle: true,
-        write: false, loader: { '.gif': 'dataurl', '.svg': 'dataurl', '.webp': 'dataurl', '.png': 'dataurl', '.jpg': 'dataurl', '.mp4': 'dataurl' },
-        alias: { '@': path.join(root, 'src') },
-      });
-      const { projects } = await import('data:text/javascript;base64,' + Buffer.from(result.outputFiles[0].text).toString('base64')) as {
-        projects: { slug: string; title: string; summary: string }[];
-      };
+      const projects = publishedProjects(root);
       const slugs = new Set<string>();
       const routes = ['/', '/work'];
       this.emitFile({ type: 'asset', fileName: 'work/index.html',
@@ -58,6 +50,7 @@ export function portfolioSeo(root: string, base: string): Plugin {
         this.emitFile({ type: 'asset', fileName: `work/${project.slug}/index.html`,
           source: head(shell.replace(/<link rel="canonical"[^>]*\/><meta property="og:url"[^>]*\/>/, ''), `${project.title} — Abdulrahman M. Hashem`, project.summary, route, draft) });
       }
+      this.emitFile({ type: 'asset', fileName: 'admin/index.html', source: head(shell, 'Admin', 'Private area.', '/admin', true) });
       this.emitFile({ type: 'asset', fileName: '404.html', source: head(shell, 'Page not found — Abdulrahman M. Hashem', 'This page could not be found.', '/404', true) });
       this.emitFile({ type: 'asset', fileName: 'robots.txt', source: `User-agent: *\nAllow: /\n${siteOrigin ? `Sitemap: ${url('/sitemap.xml')}\n` : ''}` });
       this.emitFile({ type: 'asset', fileName: 'sitemap.xml', source: `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">${siteOrigin ? routes.map(route => `<url><loc>${escape(url(route))}</loc></url>`).join('') : ''}</urlset>\n` });

@@ -37,7 +37,7 @@ export default function WorkPage() {
   return <CaseStudy key={project.slug} project={project} />;
 }
 
-function CaseStudy({ project }: { project: Project }) {
+export function CaseStudy({ project }: { project: Project }) {
   const { t } = useTranslation();
   const title = project.caseStudy?.title ?? project.title;
   const subtitle = project.caseStudy?.subtitle ?? project.summary;

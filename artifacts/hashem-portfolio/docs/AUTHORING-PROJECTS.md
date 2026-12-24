@@ -1,9 +1,31 @@
 # Adding a case study
 
-Add **one object** to the `projects` array in `src/data/projects.ts`. That's all.
+The usual way is **`/admin`** on the site: sign in with Google, edit or add a case, press Publish.
+Each publish is one commit that changes `src/data/projects.json` and adds images under `src/assets/uploads/`.
+
+By hand: add **one object** to `src/data/projects.json`. Pull first, because `/admin` may have saved since.
 The home card, the filter chips (built from `categories`), the `/work/:slug` page, page title and
 meta description, header chips, cover, numbered sections, contents rail, lightbox order and
 "Other projects" are all derived from it. No component, route or filter edits.
+
+Images are written as `"asset:damen/cover.webp"`, a path inside `src/assets`. Only images used by a published
+case are bundled. `"draft": true` keeps a case out of the site, but this repository is public, so a draft can
+still be read on GitHub. The build stops if the content is not valid (`src/admin/validate.mjs`).
+
+## Setting up /admin
+
+`api/admin.mjs` needs three environment variables in Vercel, for Production and Preview:
+
+| name | value |
+|---|---|
+| `GOOGLE_CLIENT_ID` | OAuth client (Web application) with the site's address as an authorised JavaScript origin |
+| `ADMIN_EMAIL` | the only Google account that may sign in |
+| `GITHUB_TOKEN` | fine-grained token for this repository only, Contents: read and write |
+
+The live site saves to `main`. A preview saves to its own branch.
+A new block type also needs an entry in `src/admin/schema.ts` and a rule in `src/admin/validate.mjs`.
+
+## Shape of a case
 
 ```ts
 {
@@ -13,7 +35,7 @@ meta description, header chips, cover, numbered sections, contents rail, lightbo
   description: 'Two lines for the home-page card.',
   categories: ['Mobile app', 'UX research', 'Fintech'], // 2–3; new ones appear as filters automatically
   cover: {
-    src: `${import.meta.env.BASE_URL}images/my-project/cover.webp`,
+    src: 'asset:my-project/cover.webp',
     alt: 'What the image shows',
     fit: 'cover',
     tone: 'ink',
@@ -25,10 +47,6 @@ meta description, header chips, cover, numbered sections, contents rail, lightbo
   ],
 }
 ```
-
-For the example above, upload the image to `public/images/my-project/cover.webp`.
-Public image paths let the entire case-study definition stay inside one object, without even adding imports.
-Use the same base-prefixed URL pattern in each image block. Existing bundled images can also be reused.
 
 Order in the array = order on the home page and the case-study number. `sections: []` shows a
 "being written" page. Any text may contain `[ADD …]`; it renders highlighted as missing content.
@@ -69,7 +87,7 @@ on light cards. Do not add text-only brands or unprovided logos. The marquee sta
 
 ## Search and sharing metadata
 
-The production build derives per-project HTML heads from `projects.ts`, including title, description,
+The production build derives per-project HTML heads from `projects.json`, including title, description,
 Open Graph, and Twitter tags. No separate route list needs editing. Project titles containing
 `[ADD]` are marked `noindex` and excluded from the sitemap.
 

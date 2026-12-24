@@ -136,4 +136,6 @@ export interface Project {
   /** True while the entry is a labelled placeholder. */
   placeholder?: boolean;
   comingSoon?: boolean;
+  /** Saved in /admin but left out of the published site. */
+  draft?: boolean;
 }
