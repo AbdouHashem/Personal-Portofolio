@@ -3155,7 +3155,7 @@
     "meta": {
       "role": "UX/UI Designer",
       "timeline": "2024",
-      "team": "Solo design challenge",
+      "team": "Solo hiring task",
       "domain": "Fintech",
       "tools": [
         "Figma",
@@ -3483,7 +3483,7 @@
         "id": "next",
         "label": "Next steps",
         "question": "What I would test next",
-        "intro": "This was a design challenge, so Super Sahl has not been launched or tested with users. These are the next steps I planned.",
+        "intro": "This was a hiring task, and it took me to the final interview. Super Sahl has not been launched or tested with users, so these are the next steps I planned.",
         "blocks": [
           {
             "type": "cards",
