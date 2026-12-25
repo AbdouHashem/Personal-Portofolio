@@ -3147,8 +3147,8 @@
       "Fintech"
     ],
     "cover": {
-      "src": "asset:sahl/cover-phones.webp",
-      "alt": "Three Sahl app screens: Super Sahl points, home and paying with points",
+      "src": "asset:sahl/cover-rewards.webp",
+      "alt": "Sahl home screen on a phone, with loyalty coins and a rewards medal",
       "fit": "cover",
       "tone": "ink"
     },
