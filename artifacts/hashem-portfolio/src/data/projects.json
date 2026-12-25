@@ -2105,6 +2105,702 @@
     ]
   },
   {
+    "slug": "damen-digital-receipts",
+    "title": "Damen: Receipts approved before any code",
+    "caseStudy": {
+      "kicker": "",
+      "title": "Getting Damen’s client receipts approved before development",
+      "subtitle": "Replacing coded, printed and photographed samples with a digital receipt clients could review first.",
+      "hideCover": true,
+      "hideTools": true,
+      "hideSectionLines": true
+    },
+    "quickLook": {
+      "label": "The receipts at a glance",
+      "images": [
+        {
+          "src": "asset:damen-receipts/mockup.webp",
+          "width": 1600,
+          "height": 1000,
+          "alt": "Digital non-payment notice lying on top of the handwritten sketches",
+          "caption": "A non-payment notice for the same client"
+        },
+        {
+          "src": "asset:damen-receipts/sketch-to-digital.webp",
+          "width": 1600,
+          "height": 1000,
+          "alt": "Handwritten receipt sketch next to the same water bill as a clean digital receipt",
+          "caption": "From the client’s sketch to a digital receipt"
+        }
+      ]
+    },
+    "summary": "A digital receipt in Figma that cut the time to prepare a client sample from one hour to five minutes.",
+    "description": "Getting Damen’s client receipts approved before development",
+    "categories": [
+      "Process improvement",
+      "UX design",
+      "Fintech"
+    ],
+    "cover": {
+      "src": "asset:damen-receipts/cover.webp",
+      "alt": "A clean digital receipt with a green check mark, in front of a crumpled handwritten sketch of the same layout",
+      "fit": "cover",
+      "tone": "ink"
+    },
+    "meta": {
+      "company": "Damen",
+      "role": "UX Designer",
+      "timeline": "2023",
+      "team": "With the business team",
+      "domain": "Fintech",
+      "tools": [
+        "Figma"
+      ]
+    },
+    "sections": [
+      {
+        "id": "context",
+        "label": "Context",
+        "question": "A small receipt with a long approval",
+        "intro": "When Damen signs a client, the printed receipt is part of what it delivers. It is the proof of payment people take away, so the client has to approve its layout.",
+        "blocks": [
+          {
+            "type": "heading",
+            "text": "How a receipt was approved"
+          },
+          {
+            "type": "path",
+            "items": [
+              {
+                "label": "Client sketches the receipt"
+              },
+              {
+                "label": "Business team adds it to a change request"
+              },
+              {
+                "label": "Developer codes a sample"
+              },
+              {
+                "label": "Sample is printed and photographed"
+              },
+              {
+                "label": "Photo goes back for approval"
+              }
+            ],
+            "caption": "The client only saw the layout after it had been coded and printed."
+          },
+          {
+            "type": "cards",
+            "columns": 2,
+            "items": [
+              {
+                "title": "Slow to prepare",
+                "text": "One sample took about an hour, between coding the layout, running it on the payment terminal, printing it and taking a photo."
+              },
+              {
+                "title": "Dependent on developers",
+                "text": "Front-end developers had other tasks, so a layout question waited for their time."
+              }
+            ]
+          },
+          {
+            "type": "image",
+            "tone": "surface",
+            "image": {
+              "src": "asset:damen-receipts/printed.webp",
+              "width": 1600,
+              "height": 900,
+              "alt": "Cleaned-up photo of a Damen top-up receipt printed on thermal paper, with its codes covered",
+              "caption": "A receipt printed from a Damen payment terminal, cleaned up for reading. Codes are covered."
+            }
+          }
+        ]
+      },
+      {
+        "id": "role",
+        "label": "My role",
+        "question": "Fixing the process, not only the layout",
+        "intro": "I noticed how much time the approval took, and took the initiative to design the receipt before anyone built it.",
+        "compact": true,
+        "blocks": [
+          {
+            "type": "cards",
+            "plain": true,
+            "contained": true,
+            "columns": 3,
+            "items": [
+              {
+                "title": "Process analysis",
+                "text": "Followed a receipt from sketch to approval and identified where time was lost."
+              },
+              {
+                "title": "Receipt design",
+                "text": "Turned client sketches into digital receipts in Figma."
+              },
+              {
+                "title": "Approval",
+                "text": "Worked with the business team to check requirements and apply feedback."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "solution",
+        "label": "Solution",
+        "question": "Approve the design, then build it",
+        "intro": "I moved the approval ahead of development. The client reviews a digital receipt that looks like the printed one, and changes are made in Figma instead of code.",
+        "blocks": [
+          {
+            "type": "path",
+            "items": [
+              {
+                "label": "Client sketches the receipt"
+              },
+              {
+                "label": "I design it in Figma"
+              },
+              {
+                "label": "Business team and client review it"
+              },
+              {
+                "label": "Developer builds the approved layout"
+              }
+            ],
+            "caption": "Development starts once the layout is agreed."
+          },
+          {
+            "type": "heading",
+            "text": "From a sketch to a receipt"
+          },
+          {
+            "type": "image",
+            "tone": "surface",
+            "image": {
+              "src": "asset:damen-receipts/sketch-to-digital.webp",
+              "width": 1600,
+              "height": 1000,
+              "alt": "Handwritten water bill sketch on the left and its digital version on the right",
+              "caption": "A water bill for Aswan’s water company: the client’s sketch and my digital version"
+            }
+          },
+          {
+            "type": "heading",
+            "text": "Designing for receipt paper"
+          },
+          {
+            "type": "image",
+            "tone": "surface",
+            "image": {
+              "src": "asset:damen-receipts/receipt-parts.webp",
+              "width": 1600,
+              "height": 900,
+              "alt": "The digital receipt split into three parts: bill and meter details, consumption and charges, then payment totals",
+              "caption": "The same receipt in three parts: identification, charges and payment"
+            }
+          },
+          {
+            "type": "cards",
+            "columns": 3,
+            "items": [
+              {
+                "title": "Looks like the print",
+                "text": "A plain white frame stands in for the paper, with client logos in black and white."
+              },
+              {
+                "title": "Easy to scan",
+                "text": "Dividers separate the groups, and bold text marks the amounts that matter most."
+              },
+              {
+                "title": "Quick to change",
+                "text": "Auto layout keeps spacing consistent when a line is added, removed or reordered."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "impact",
+        "label": "Impact",
+        "question": "From one hour to five minutes",
+        "intro": "Preparing a receipt sample became a short design task, and developers no longer had to code one just to get an opinion.",
+        "blocks": [
+          {
+            "type": "cards",
+            "columns": 2,
+            "items": [
+              {
+                "title": "Time to prepare one sample",
+                "text": "Coding, printing and photographing were replaced by a Figma file.",
+                "stats": [
+                  {
+                    "value": "1 hour",
+                    "label": "Before"
+                  },
+                  {
+                    "value": "5 min",
+                    "label": "After"
+                  }
+                ]
+              },
+              {
+                "title": "What changed for the team",
+                "text": "The business team could bring clients a clear layout sooner, and developers could stay on their other work until it was approved."
+              }
+            ]
+          },
+          {
+            "type": "callout",
+            "label": "What I learned",
+            "text": "A useful design improvement does not have to be a new screen. Here, it was moving one decision earlier."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "sahl-loyalty-program-challenge",
+    "title": "Sahl: Rewards that pay bills",
+    "caseStudy": {
+      "kicker": "",
+      "title": "Designing a loyalty program inside Sahl’s bill payment app",
+      "subtitle": "A design challenge: giving people a reason to keep paying with Sahl, without making a simple app harder to use.",
+      "hideCover": true,
+      "hideTools": true,
+      "hideSectionLines": true
+    },
+    "quickLook": {
+      "label": "Super Sahl at a glance",
+      "images": [
+        {
+          "src": "asset:sahl/gallery-entry.webp",
+          "width": 1440,
+          "height": 1024,
+          "alt": "Sahl feature tutorial, home screen with the Super Sahl banner, and the program page with a points balance",
+          "caption": "Discovering Super Sahl from the home screen"
+        },
+        {
+          "src": "asset:sahl/gallery-cash-back.webp",
+          "width": 1440,
+          "height": 1024,
+          "alt": "Points page with two options, the cash back converter and a success message",
+          "caption": "Turning points into cash back"
+        },
+        {
+          "src": "asset:sahl/gallery-vouchers.webp",
+          "width": 1440,
+          "height": 1024,
+          "alt": "Current voucher offers, the user’s own vouchers and a purchase confirmation",
+          "caption": "Choosing and keeping vouchers"
+        },
+        {
+          "src": "asset:sahl/gallery-pay.webp",
+          "width": 1440,
+          "height": 1024,
+          "alt": "Payment screen with Super Sahl points selected, the balance page and the transaction history",
+          "caption": "Paying with points and tracking them"
+        }
+      ]
+    },
+    "summary": "A design challenge to add a loyalty program to an Egyptian bill payment app.",
+    "description": "Designing a loyalty program inside Sahl’s bill payment app",
+    "categories": [
+      "Design challenge",
+      "UX research",
+      "Fintech"
+    ],
+    "cover": {
+      "src": "asset:sahl/cover-rewards.webp",
+      "alt": "Sahl home screen on a phone, with loyalty coins and a rewards medal",
+      "fit": "cover",
+      "tone": "ink"
+    },
+    "meta": {
+      "role": "UX/UI Designer",
+      "timeline": "2024",
+      "team": "Solo hiring task",
+      "domain": "Fintech",
+      "tools": [
+        "Figma",
+        "FigJam",
+        "Notion"
+      ]
+    },
+    "sections": [
+      {
+        "id": "context",
+        "label": "Context",
+        "question": "A reason to keep coming back",
+        "intro": "Sahl is an Egyptian app for paying household bills. It covers more than 50 services, including electricity, gas, water and mobile, and recharges prepaid cards over NFC.",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "The brief was to design a loyalty program that encourages people to keep using Sahl. The type of reward was open: cash back, points, discount vouchers or something else."
+          },
+          {
+            "type": "heading",
+            "text": "Questions that guided the design"
+          },
+          {
+            "type": "cards",
+            "columns": 3,
+            "items": [
+              {
+                "title": "Valuable",
+                "text": "How might we provide rewards that encourage frequent use of Sahl?"
+              },
+              {
+                "title": "Relevant",
+                "text": "How might we make the rewards useful for the people who earn them?"
+              },
+              {
+                "title": "Seamless",
+                "text": "How might we fit the program into the existing app?"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "role",
+        "label": "My role",
+        "question": "From research to prototype",
+        "intro": "I took on the challenge alone, from the first interviews to a high-fidelity prototype.",
+        "compact": true,
+        "blocks": [
+          {
+            "type": "cards",
+            "plain": true,
+            "contained": true,
+            "columns": 4,
+            "items": [
+              {
+                "title": "Research",
+                "text": "Reviewed existing loyalty programs and interviewed people who use Sahl."
+              },
+              {
+                "title": "Synthesis",
+                "text": "Grouped the interview notes in an affinity map, then set the strategy and success metrics."
+              },
+              {
+                "title": "Structure",
+                "text": "Sketched the ideas and mapped the user flow and information architecture."
+              },
+              {
+                "title": "UI and prototyping",
+                "text": "Designed two concepts in Arabic and connected the screens in Figma."
+              }
+            ]
+          },
+          {
+            "type": "callout",
+            "compact": true,
+            "label": "Limitations",
+            "text": "The plan covered six days, so usability testing did not fit. I interviewed only current Sahl users, not people who use other bill payment apps."
+          }
+        ]
+      },
+      {
+        "id": "discovery",
+        "label": "Discovery",
+        "question": "What makes a reward worth collecting?",
+        "intro": "I compared loyalty programs in Egypt, then ran 15-minute semi-structured interviews with Sahl users about paying bills and the programs they already belong to.",
+        "blocks": [
+          {
+            "type": "table",
+            "caption": "Loyalty programs I compared",
+            "columns": [
+              "Program",
+              "Type",
+              "Benefits",
+              "Open to"
+            ],
+            "rows": [
+              [
+                "Fawry",
+                "Discounts and vouchers",
+                "Wide range of merchants",
+                "All Fawry users"
+              ],
+              [
+                "Vodafone",
+                "Points",
+                "Cash back and a wide range of service providers",
+                "All users"
+              ],
+              [
+                "Etisalat More",
+                "Points",
+                "Wide range of service providers",
+                "Line customers only"
+              ],
+              [
+                "Orange Special",
+                "Points and tiers",
+                "Special discounts",
+                "First Class users"
+              ],
+              [
+                "My McDonald’s",
+                "Points",
+                "Discounts and free meals",
+                "Mobile app users"
+              ]
+            ]
+          },
+          {
+            "type": "heading",
+            "text": "What I heard in the interviews"
+          },
+          {
+            "type": "cards",
+            "columns": 2,
+            "items": [
+              {
+                "title": "Cash back came first",
+                "text": "Most participants preferred cash back they could use to pay their next bill."
+              },
+              {
+                "title": "Too much effort",
+                "text": "Collecting a large number of points before getting anything back put people off."
+              },
+              {
+                "title": "Rewards that don’t fit",
+                "text": "One participant never used their vouchers because all the brands were in Cairo and they lived in another city."
+              },
+              {
+                "title": "Simplicity is why they use Sahl",
+                "text": "People chose Sahl for its NFC recharge and because it is simple and intuitive."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "solution",
+        "label": "Solution",
+        "question": "Super Sahl: points that work like money",
+        "intro": "People earn points when they pay with Sahl, then choose what to do with them: turn them into cash back, buy a voucher or pay a bill directly.",
+        "blocks": [
+          {
+            "type": "heading",
+            "text": "Two ways to place it in the app"
+          },
+          {
+            "type": "paragraph",
+            "text": "Both concepts have a banner on the home screen. The first also adds a Super Sahl tab to the navigation bar. The second keeps the navigation people already know and adds an icon at the top of the home screen instead."
+          },
+          {
+            "type": "imageTabs",
+            "label": "From sketch to concept",
+            "tone": "surface",
+            "items": [
+              {
+                "label": "Entry points",
+                "image": {
+                  "src": "asset:sahl/sketch-entry.webp",
+                  "width": 1200,
+                  "height": 900,
+                  "alt": "Hand-drawn sketch of two home screens, one with an extra navigation tab and one with an icon at the top",
+                  "caption": "First sketch: option 1 adds a tab, option 2 keeps the navigation"
+                }
+              },
+              {
+                "label": "Points flow",
+                "image": {
+                  "src": "asset:sahl/sketch-screens.webp",
+                  "width": 1200,
+                  "height": 900,
+                  "alt": "Hand-drawn sketch linking the points page to cash back and vouchers",
+                  "caption": "From the points balance to cash back or vouchers"
+                }
+              },
+              {
+                "label": "Two concepts",
+                "image": {
+                  "src": "asset:sahl/concepts.webp",
+                  "width": 1200,
+                  "height": 900,
+                  "alt": "Two Sahl home screens, the left with a Super Sahl tab in the navigation bar and the right with a Super Sahl icon at the top",
+                  "caption": "Concept 1 with a new tab, and concept 2 with an icon"
+                }
+              }
+            ]
+          },
+          {
+            "type": "heading",
+            "text": "How each decision answers the research"
+          },
+          {
+            "type": "decisions",
+            "items": [
+              {
+                "title": "Easy to discover",
+                "problem": "A new program is easy to miss, and Sahl’s simplicity is part of why people use it.",
+                "decision": "I added a home banner, an icon marked as new and a short tutorial that points to it.",
+                "why": "People can find the program from the home screen while everything else stays in place.",
+                "image": {
+                  "src": "asset:sahl/ui-entry.webp",
+                  "width": 1200,
+                  "height": 900,
+                  "alt": "Sahl home screen with the Super Sahl banner and icon, beside the program page"
+                },
+                "tone": "ink"
+              },
+              {
+                "title": "Cash back or vouchers",
+                "problem": "Most participants wanted cash back, and others wanted different options.",
+                "decision": "The points page offers both, and the converter shows points and pounds side by side.",
+                "why": "People choose the reward that suits them and see what their points are worth.",
+                "image": {
+                  "src": "asset:sahl/ui-choice.webp",
+                  "width": 1200,
+                  "height": 900,
+                  "alt": "Points page offering cash back and vouchers, beside the cash back converter"
+                },
+                "tone": "ink"
+              },
+              {
+                "title": "Points at checkout",
+                "problem": "People wanted rewards they could use on their bills.",
+                "decision": "I added Super Sahl points to the existing payment methods. Converted cash back also appears in the Sahl balance.",
+                "why": "The reward can be used in the same place people already pay.",
+                "image": {
+                  "src": "asset:sahl/ui-pay.webp",
+                  "width": 1200,
+                  "height": 900,
+                  "alt": "Payment screen with Super Sahl points selected as the method, beside the Sahl balance"
+                },
+                "tone": "ink"
+              },
+              {
+                "title": "Easy to track",
+                "problem": "Points and vouchers give people more to keep track of.",
+                "decision": "I added a Super Sahl filter to the transaction history, and separated valid vouchers from expired ones.",
+                "why": "People can check their rewards without learning a new part of the app.",
+                "image": {
+                  "src": "asset:sahl/ui-history.webp",
+                  "width": 1200,
+                  "height": 900,
+                  "alt": "Transaction history with a Super Sahl filter, beside the list of valid and expired vouchers"
+                },
+                "tone": "ink"
+              }
+            ]
+          },
+          {
+            "type": "heading",
+            "text": "Where it sits in the app"
+          },
+          {
+            "type": "tree",
+            "label": "Super Sahl in Sahl’s information architecture",
+            "interactive": true,
+            "openFirstLevel": true,
+            "root": {
+              "label": "Sahl",
+              "children": [
+                {
+                  "label": "Home",
+                  "children": [
+                    {
+                      "label": "Super Sahl banner and icon"
+                    },
+                    {
+                      "label": "Quick payment"
+                    }
+                  ]
+                },
+                {
+                  "label": "Balance",
+                  "children": [
+                    {
+                      "label": "Balance"
+                    },
+                    {
+                      "label": "Transactions"
+                    }
+                  ]
+                },
+                {
+                  "label": "Account",
+                  "children": [
+                    {
+                      "label": "Super Sahl"
+                    },
+                    {
+                      "label": "My transactions"
+                    },
+                    {
+                      "label": "Payment methods"
+                    }
+                  ]
+                }
+              ]
+            },
+            "caption": "Concept 2, simplified. The main navigation keeps its three tabs."
+          }
+        ]
+      },
+      {
+        "id": "next",
+        "label": "Next steps",
+        "question": "What I would test next",
+        "intro": "This was a hiring task, and it took me to the final interview. Super Sahl has not been launched or tested with users, so these are the next steps I planned.",
+        "blocks": [
+          {
+            "type": "cards",
+            "columns": 2,
+            "items": [
+              {
+                "title": "Usability testing",
+                "text": "Can people join, convert points and use a voucher without help?"
+              },
+              {
+                "title": "Tree and A/B testing",
+                "text": "Which concept makes the program and its history easier to find?"
+              },
+              {
+                "title": "Wider research",
+                "text": "What do loyalty program users who are not on Sahl expect?"
+              },
+              {
+                "title": "Complete prototype",
+                "text": "Connect every screen and interaction in the program."
+              }
+            ]
+          },
+          {
+            "type": "heading",
+            "text": "How I would measure success"
+          },
+          {
+            "type": "cards",
+            "columns": 2,
+            "items": [
+              {
+                "title": "Conversion rate",
+                "text": "How many users join and take part in the program?"
+              },
+              {
+                "title": "Retention rate",
+                "text": "Do more users stay after the program starts?"
+              },
+              {
+                "title": "Frequency of use",
+                "text": "Do people make more transactions with Sahl?"
+              },
+              {
+                "title": "User satisfaction",
+                "text": "How do people rate the program in surveys and feedback?"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
     "slug": "bosta-dashboard-redesign-challenge",
     "title": "Bosta: Order creation on one page",
     "caseStudy": {
@@ -2834,702 +3530,6 @@
               {
                 "title": "A shared reference",
                 "text": "Designers and developers can discuss the same components, states and rules."
-              }
-            ]
-          }
-        ]
-      }
-    ]
-  },
-  {
-    "slug": "damen-digital-receipts",
-    "title": "Damen: Receipts approved before any code",
-    "caseStudy": {
-      "kicker": "",
-      "title": "Getting Damen’s client receipts approved before development",
-      "subtitle": "Replacing coded, printed and photographed samples with a digital receipt clients could review first.",
-      "hideCover": true,
-      "hideTools": true,
-      "hideSectionLines": true
-    },
-    "quickLook": {
-      "label": "The receipts at a glance",
-      "images": [
-        {
-          "src": "asset:damen-receipts/mockup.webp",
-          "width": 1600,
-          "height": 1000,
-          "alt": "Digital non-payment notice lying on top of the handwritten sketches",
-          "caption": "A non-payment notice for the same client"
-        },
-        {
-          "src": "asset:damen-receipts/sketch-to-digital.webp",
-          "width": 1600,
-          "height": 1000,
-          "alt": "Handwritten receipt sketch next to the same water bill as a clean digital receipt",
-          "caption": "From the client’s sketch to a digital receipt"
-        }
-      ]
-    },
-    "summary": "A digital receipt in Figma that cut the time to prepare a client sample from one hour to five minutes.",
-    "description": "Getting Damen’s client receipts approved before development",
-    "categories": [
-      "Process improvement",
-      "UX design",
-      "Fintech"
-    ],
-    "cover": {
-      "src": "asset:damen-receipts/cover.webp",
-      "alt": "A clean digital receipt with a green check mark, in front of a crumpled handwritten sketch of the same layout",
-      "fit": "cover",
-      "tone": "ink"
-    },
-    "meta": {
-      "company": "Damen",
-      "role": "UX Designer",
-      "timeline": "2023",
-      "team": "With the business team",
-      "domain": "Fintech",
-      "tools": [
-        "Figma"
-      ]
-    },
-    "sections": [
-      {
-        "id": "context",
-        "label": "Context",
-        "question": "A small receipt with a long approval",
-        "intro": "When Damen signs a client, the printed receipt is part of what it delivers. It is the proof of payment people take away, so the client has to approve its layout.",
-        "blocks": [
-          {
-            "type": "heading",
-            "text": "How a receipt was approved"
-          },
-          {
-            "type": "path",
-            "items": [
-              {
-                "label": "Client sketches the receipt"
-              },
-              {
-                "label": "Business team adds it to a change request"
-              },
-              {
-                "label": "Developer codes a sample"
-              },
-              {
-                "label": "Sample is printed and photographed"
-              },
-              {
-                "label": "Photo goes back for approval"
-              }
-            ],
-            "caption": "The client only saw the layout after it had been coded and printed."
-          },
-          {
-            "type": "cards",
-            "columns": 2,
-            "items": [
-              {
-                "title": "Slow to prepare",
-                "text": "One sample took about an hour, between coding the layout, running it on the payment terminal, printing it and taking a photo."
-              },
-              {
-                "title": "Dependent on developers",
-                "text": "Front-end developers had other tasks, so a layout question waited for their time."
-              }
-            ]
-          },
-          {
-            "type": "image",
-            "tone": "surface",
-            "image": {
-              "src": "asset:damen-receipts/printed.webp",
-              "width": 1600,
-              "height": 900,
-              "alt": "Cleaned-up photo of a Damen top-up receipt printed on thermal paper, with its codes covered",
-              "caption": "A receipt printed from a Damen payment terminal, cleaned up for reading. Codes are covered."
-            }
-          }
-        ]
-      },
-      {
-        "id": "role",
-        "label": "My role",
-        "question": "Fixing the process, not only the layout",
-        "intro": "I noticed how much time the approval took, and took the initiative to design the receipt before anyone built it.",
-        "compact": true,
-        "blocks": [
-          {
-            "type": "cards",
-            "plain": true,
-            "contained": true,
-            "columns": 3,
-            "items": [
-              {
-                "title": "Process analysis",
-                "text": "Followed a receipt from sketch to approval and identified where time was lost."
-              },
-              {
-                "title": "Receipt design",
-                "text": "Turned client sketches into digital receipts in Figma."
-              },
-              {
-                "title": "Approval",
-                "text": "Worked with the business team to check requirements and apply feedback."
-              }
-            ]
-          }
-        ]
-      },
-      {
-        "id": "solution",
-        "label": "Solution",
-        "question": "Approve the design, then build it",
-        "intro": "I moved the approval ahead of development. The client reviews a digital receipt that looks like the printed one, and changes are made in Figma instead of code.",
-        "blocks": [
-          {
-            "type": "path",
-            "items": [
-              {
-                "label": "Client sketches the receipt"
-              },
-              {
-                "label": "I design it in Figma"
-              },
-              {
-                "label": "Business team and client review it"
-              },
-              {
-                "label": "Developer builds the approved layout"
-              }
-            ],
-            "caption": "Development starts once the layout is agreed."
-          },
-          {
-            "type": "heading",
-            "text": "From a sketch to a receipt"
-          },
-          {
-            "type": "image",
-            "tone": "surface",
-            "image": {
-              "src": "asset:damen-receipts/sketch-to-digital.webp",
-              "width": 1600,
-              "height": 1000,
-              "alt": "Handwritten water bill sketch on the left and its digital version on the right",
-              "caption": "A water bill for Aswan’s water company: the client’s sketch and my digital version"
-            }
-          },
-          {
-            "type": "heading",
-            "text": "Designing for receipt paper"
-          },
-          {
-            "type": "image",
-            "tone": "surface",
-            "image": {
-              "src": "asset:damen-receipts/receipt-parts.webp",
-              "width": 1600,
-              "height": 900,
-              "alt": "The digital receipt split into three parts: bill and meter details, consumption and charges, then payment totals",
-              "caption": "The same receipt in three parts: identification, charges and payment"
-            }
-          },
-          {
-            "type": "cards",
-            "columns": 3,
-            "items": [
-              {
-                "title": "Looks like the print",
-                "text": "A plain white frame stands in for the paper, with client logos in black and white."
-              },
-              {
-                "title": "Easy to scan",
-                "text": "Dividers separate the groups, and bold text marks the amounts that matter most."
-              },
-              {
-                "title": "Quick to change",
-                "text": "Auto layout keeps spacing consistent when a line is added, removed or reordered."
-              }
-            ]
-          }
-        ]
-      },
-      {
-        "id": "impact",
-        "label": "Impact",
-        "question": "From one hour to five minutes",
-        "intro": "Preparing a receipt sample became a short design task, and developers no longer had to code one just to get an opinion.",
-        "blocks": [
-          {
-            "type": "cards",
-            "columns": 2,
-            "items": [
-              {
-                "title": "Time to prepare one sample",
-                "text": "Coding, printing and photographing were replaced by a Figma file.",
-                "stats": [
-                  {
-                    "value": "1 hour",
-                    "label": "Before"
-                  },
-                  {
-                    "value": "5 min",
-                    "label": "After"
-                  }
-                ]
-              },
-              {
-                "title": "What changed for the team",
-                "text": "The business team could bring clients a clear layout sooner, and developers could stay on their other work until it was approved."
-              }
-            ]
-          },
-          {
-            "type": "callout",
-            "label": "What I learned",
-            "text": "A useful design improvement does not have to be a new screen. Here, it was moving one decision earlier."
-          }
-        ]
-      }
-    ]
-  },
-  {
-    "slug": "sahl-loyalty-program-challenge",
-    "title": "Sahl: Rewards that pay bills",
-    "caseStudy": {
-      "kicker": "",
-      "title": "Designing a loyalty program inside Sahl’s bill payment app",
-      "subtitle": "A design challenge: giving people a reason to keep paying with Sahl, without making a simple app harder to use.",
-      "hideCover": true,
-      "hideTools": true,
-      "hideSectionLines": true
-    },
-    "quickLook": {
-      "label": "Super Sahl at a glance",
-      "images": [
-        {
-          "src": "asset:sahl/gallery-entry.webp",
-          "width": 1440,
-          "height": 1024,
-          "alt": "Sahl feature tutorial, home screen with the Super Sahl banner, and the program page with a points balance",
-          "caption": "Discovering Super Sahl from the home screen"
-        },
-        {
-          "src": "asset:sahl/gallery-cash-back.webp",
-          "width": 1440,
-          "height": 1024,
-          "alt": "Points page with two options, the cash back converter and a success message",
-          "caption": "Turning points into cash back"
-        },
-        {
-          "src": "asset:sahl/gallery-vouchers.webp",
-          "width": 1440,
-          "height": 1024,
-          "alt": "Current voucher offers, the user’s own vouchers and a purchase confirmation",
-          "caption": "Choosing and keeping vouchers"
-        },
-        {
-          "src": "asset:sahl/gallery-pay.webp",
-          "width": 1440,
-          "height": 1024,
-          "alt": "Payment screen with Super Sahl points selected, the balance page and the transaction history",
-          "caption": "Paying with points and tracking them"
-        }
-      ]
-    },
-    "summary": "A design challenge to add a loyalty program to an Egyptian bill payment app.",
-    "description": "Designing a loyalty program inside Sahl’s bill payment app",
-    "categories": [
-      "Design challenge",
-      "UX research",
-      "Fintech"
-    ],
-    "cover": {
-      "src": "asset:sahl/cover-rewards.webp",
-      "alt": "Sahl home screen on a phone, with loyalty coins and a rewards medal",
-      "fit": "cover",
-      "tone": "ink"
-    },
-    "meta": {
-      "role": "UX/UI Designer",
-      "timeline": "2024",
-      "team": "Solo hiring task",
-      "domain": "Fintech",
-      "tools": [
-        "Figma",
-        "FigJam",
-        "Notion"
-      ]
-    },
-    "sections": [
-      {
-        "id": "context",
-        "label": "Context",
-        "question": "A reason to keep coming back",
-        "intro": "Sahl is an Egyptian app for paying household bills. It covers more than 50 services, including electricity, gas, water and mobile, and recharges prepaid cards over NFC.",
-        "blocks": [
-          {
-            "type": "paragraph",
-            "text": "The brief was to design a loyalty program that encourages people to keep using Sahl. The type of reward was open: cash back, points, discount vouchers or something else."
-          },
-          {
-            "type": "heading",
-            "text": "Questions that guided the design"
-          },
-          {
-            "type": "cards",
-            "columns": 3,
-            "items": [
-              {
-                "title": "Valuable",
-                "text": "How might we provide rewards that encourage frequent use of Sahl?"
-              },
-              {
-                "title": "Relevant",
-                "text": "How might we make the rewards useful for the people who earn them?"
-              },
-              {
-                "title": "Seamless",
-                "text": "How might we fit the program into the existing app?"
-              }
-            ]
-          }
-        ]
-      },
-      {
-        "id": "role",
-        "label": "My role",
-        "question": "From research to prototype",
-        "intro": "I took on the challenge alone, from the first interviews to a high-fidelity prototype.",
-        "compact": true,
-        "blocks": [
-          {
-            "type": "cards",
-            "plain": true,
-            "contained": true,
-            "columns": 4,
-            "items": [
-              {
-                "title": "Research",
-                "text": "Reviewed existing loyalty programs and interviewed people who use Sahl."
-              },
-              {
-                "title": "Synthesis",
-                "text": "Grouped the interview notes in an affinity map, then set the strategy and success metrics."
-              },
-              {
-                "title": "Structure",
-                "text": "Sketched the ideas and mapped the user flow and information architecture."
-              },
-              {
-                "title": "UI and prototyping",
-                "text": "Designed two concepts in Arabic and connected the screens in Figma."
-              }
-            ]
-          },
-          {
-            "type": "callout",
-            "compact": true,
-            "label": "Limitations",
-            "text": "The plan covered six days, so usability testing did not fit. I interviewed only current Sahl users, not people who use other bill payment apps."
-          }
-        ]
-      },
-      {
-        "id": "discovery",
-        "label": "Discovery",
-        "question": "What makes a reward worth collecting?",
-        "intro": "I compared loyalty programs in Egypt, then ran 15-minute semi-structured interviews with Sahl users about paying bills and the programs they already belong to.",
-        "blocks": [
-          {
-            "type": "table",
-            "caption": "Loyalty programs I compared",
-            "columns": [
-              "Program",
-              "Type",
-              "Benefits",
-              "Open to"
-            ],
-            "rows": [
-              [
-                "Fawry",
-                "Discounts and vouchers",
-                "Wide range of merchants",
-                "All Fawry users"
-              ],
-              [
-                "Vodafone",
-                "Points",
-                "Cash back and a wide range of service providers",
-                "All users"
-              ],
-              [
-                "Etisalat More",
-                "Points",
-                "Wide range of service providers",
-                "Line customers only"
-              ],
-              [
-                "Orange Special",
-                "Points and tiers",
-                "Special discounts",
-                "First Class users"
-              ],
-              [
-                "My McDonald’s",
-                "Points",
-                "Discounts and free meals",
-                "Mobile app users"
-              ]
-            ]
-          },
-          {
-            "type": "heading",
-            "text": "What I heard in the interviews"
-          },
-          {
-            "type": "cards",
-            "columns": 2,
-            "items": [
-              {
-                "title": "Cash back came first",
-                "text": "Most participants preferred cash back they could use to pay their next bill."
-              },
-              {
-                "title": "Too much effort",
-                "text": "Collecting a large number of points before getting anything back put people off."
-              },
-              {
-                "title": "Rewards that don’t fit",
-                "text": "One participant never used their vouchers because all the brands were in Cairo and they lived in another city."
-              },
-              {
-                "title": "Simplicity is why they use Sahl",
-                "text": "People chose Sahl for its NFC recharge and because it is simple and intuitive."
-              }
-            ]
-          }
-        ]
-      },
-      {
-        "id": "solution",
-        "label": "Solution",
-        "question": "Super Sahl: points that work like money",
-        "intro": "People earn points when they pay with Sahl, then choose what to do with them: turn them into cash back, buy a voucher or pay a bill directly.",
-        "blocks": [
-          {
-            "type": "heading",
-            "text": "Two ways to place it in the app"
-          },
-          {
-            "type": "paragraph",
-            "text": "Both concepts have a banner on the home screen. The first also adds a Super Sahl tab to the navigation bar. The second keeps the navigation people already know and adds an icon at the top of the home screen instead."
-          },
-          {
-            "type": "imageTabs",
-            "label": "From sketch to concept",
-            "tone": "surface",
-            "items": [
-              {
-                "label": "Entry points",
-                "image": {
-                  "src": "asset:sahl/sketch-entry.webp",
-                  "width": 1200,
-                  "height": 900,
-                  "alt": "Hand-drawn sketch of two home screens, one with an extra navigation tab and one with an icon at the top",
-                  "caption": "First sketch: option 1 adds a tab, option 2 keeps the navigation"
-                }
-              },
-              {
-                "label": "Points flow",
-                "image": {
-                  "src": "asset:sahl/sketch-screens.webp",
-                  "width": 1200,
-                  "height": 900,
-                  "alt": "Hand-drawn sketch linking the points page to cash back and vouchers",
-                  "caption": "From the points balance to cash back or vouchers"
-                }
-              },
-              {
-                "label": "Two concepts",
-                "image": {
-                  "src": "asset:sahl/concepts.webp",
-                  "width": 1200,
-                  "height": 900,
-                  "alt": "Two Sahl home screens, the left with a Super Sahl tab in the navigation bar and the right with a Super Sahl icon at the top",
-                  "caption": "Concept 1 with a new tab, and concept 2 with an icon"
-                }
-              }
-            ]
-          },
-          {
-            "type": "heading",
-            "text": "How each decision answers the research"
-          },
-          {
-            "type": "decisions",
-            "items": [
-              {
-                "title": "Easy to discover",
-                "problem": "A new program is easy to miss, and Sahl’s simplicity is part of why people use it.",
-                "decision": "I added a home banner, an icon marked as new and a short tutorial that points to it.",
-                "why": "People can find the program from the home screen while everything else stays in place.",
-                "image": {
-                  "src": "asset:sahl/ui-entry.webp",
-                  "width": 1200,
-                  "height": 900,
-                  "alt": "Sahl home screen with the Super Sahl banner and icon, beside the program page"
-                },
-                "tone": "ink"
-              },
-              {
-                "title": "Cash back or vouchers",
-                "problem": "Most participants wanted cash back, and others wanted different options.",
-                "decision": "The points page offers both, and the converter shows points and pounds side by side.",
-                "why": "People choose the reward that suits them and see what their points are worth.",
-                "image": {
-                  "src": "asset:sahl/ui-choice.webp",
-                  "width": 1200,
-                  "height": 900,
-                  "alt": "Points page offering cash back and vouchers, beside the cash back converter"
-                },
-                "tone": "ink"
-              },
-              {
-                "title": "Points at checkout",
-                "problem": "People wanted rewards they could use on their bills.",
-                "decision": "I added Super Sahl points to the existing payment methods. Converted cash back also appears in the Sahl balance.",
-                "why": "The reward can be used in the same place people already pay.",
-                "image": {
-                  "src": "asset:sahl/ui-pay.webp",
-                  "width": 1200,
-                  "height": 900,
-                  "alt": "Payment screen with Super Sahl points selected as the method, beside the Sahl balance"
-                },
-                "tone": "ink"
-              },
-              {
-                "title": "Easy to track",
-                "problem": "Points and vouchers give people more to keep track of.",
-                "decision": "I added a Super Sahl filter to the transaction history, and separated valid vouchers from expired ones.",
-                "why": "People can check their rewards without learning a new part of the app.",
-                "image": {
-                  "src": "asset:sahl/ui-history.webp",
-                  "width": 1200,
-                  "height": 900,
-                  "alt": "Transaction history with a Super Sahl filter, beside the list of valid and expired vouchers"
-                },
-                "tone": "ink"
-              }
-            ]
-          },
-          {
-            "type": "heading",
-            "text": "Where it sits in the app"
-          },
-          {
-            "type": "tree",
-            "label": "Super Sahl in Sahl’s information architecture",
-            "interactive": true,
-            "openFirstLevel": true,
-            "root": {
-              "label": "Sahl",
-              "children": [
-                {
-                  "label": "Home",
-                  "children": [
-                    {
-                      "label": "Super Sahl banner and icon"
-                    },
-                    {
-                      "label": "Quick payment"
-                    }
-                  ]
-                },
-                {
-                  "label": "Balance",
-                  "children": [
-                    {
-                      "label": "Balance"
-                    },
-                    {
-                      "label": "Transactions"
-                    }
-                  ]
-                },
-                {
-                  "label": "Account",
-                  "children": [
-                    {
-                      "label": "Super Sahl"
-                    },
-                    {
-                      "label": "My transactions"
-                    },
-                    {
-                      "label": "Payment methods"
-                    }
-                  ]
-                }
-              ]
-            },
-            "caption": "Concept 2, simplified. The main navigation keeps its three tabs."
-          }
-        ]
-      },
-      {
-        "id": "next",
-        "label": "Next steps",
-        "question": "What I would test next",
-        "intro": "This was a hiring task, and it took me to the final interview. Super Sahl has not been launched or tested with users, so these are the next steps I planned.",
-        "blocks": [
-          {
-            "type": "cards",
-            "columns": 2,
-            "items": [
-              {
-                "title": "Usability testing",
-                "text": "Can people join, convert points and use a voucher without help?"
-              },
-              {
-                "title": "Tree and A/B testing",
-                "text": "Which concept makes the program and its history easier to find?"
-              },
-              {
-                "title": "Wider research",
-                "text": "What do loyalty program users who are not on Sahl expect?"
-              },
-              {
-                "title": "Complete prototype",
-                "text": "Connect every screen and interaction in the program."
-              }
-            ]
-          },
-          {
-            "type": "heading",
-            "text": "How I would measure success"
-          },
-          {
-            "type": "cards",
-            "columns": 2,
-            "items": [
-              {
-                "title": "Conversion rate",
-                "text": "How many users join and take part in the program?"
-              },
-              {
-                "title": "Retention rate",
-                "text": "Do more users stay after the program starts?"
-              },
-              {
-                "title": "Frequency of use",
-                "text": "Do people make more transactions with Sahl?"
-              },
-              {
-                "title": "User satisfaction",
-                "text": "How do people rate the program in surveys and feedback?"
               }
             ]
           }
