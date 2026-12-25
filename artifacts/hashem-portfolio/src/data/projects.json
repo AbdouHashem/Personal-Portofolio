@@ -3096,6 +3096,448 @@
     ]
   },
   {
+    "slug": "sahl-loyalty-program-challenge",
+    "title": "Sahl: Rewards that pay bills",
+    "caseStudy": {
+      "kicker": "",
+      "title": "Designing a loyalty program inside Sahl’s bill payment app",
+      "subtitle": "A design challenge: giving people a reason to keep paying with Sahl, without making a simple app harder to use.",
+      "hideCover": true,
+      "hideTools": true,
+      "hideSectionLines": true
+    },
+    "quickLook": {
+      "label": "Super Sahl at a glance",
+      "images": [
+        {
+          "src": "asset:sahl/gallery-entry.webp",
+          "width": 1440,
+          "height": 1024,
+          "alt": "Sahl feature tutorial, home screen with the Super Sahl banner, and the program page with a points balance",
+          "caption": "Discovering Super Sahl from the home screen"
+        },
+        {
+          "src": "asset:sahl/gallery-cash-back.webp",
+          "width": 1440,
+          "height": 1024,
+          "alt": "Points page with two options, the cash back converter and a success message",
+          "caption": "Turning points into cash back"
+        },
+        {
+          "src": "asset:sahl/gallery-vouchers.webp",
+          "width": 1440,
+          "height": 1024,
+          "alt": "Current voucher offers, the user’s own vouchers and a purchase confirmation",
+          "caption": "Choosing and keeping vouchers"
+        },
+        {
+          "src": "asset:sahl/gallery-pay.webp",
+          "width": 1440,
+          "height": 1024,
+          "alt": "Payment screen with Super Sahl points selected, the balance page and the transaction history",
+          "caption": "Paying with points and tracking them"
+        }
+      ]
+    },
+    "summary": "A design challenge to add a loyalty program to an Egyptian bill payment app.",
+    "description": "Designing a loyalty program inside Sahl’s bill payment app",
+    "categories": [
+      "Design challenge",
+      "UX research",
+      "Fintech"
+    ],
+    "cover": {
+      "src": "asset:sahl/cover-phones.webp",
+      "alt": "Three Sahl app screens: Super Sahl points, home and paying with points",
+      "fit": "cover",
+      "tone": "ink"
+    },
+    "meta": {
+      "role": "UX/UI Designer",
+      "timeline": "2024",
+      "team": "Solo design challenge",
+      "domain": "Fintech",
+      "tools": [
+        "Figma",
+        "FigJam",
+        "Notion"
+      ]
+    },
+    "sections": [
+      {
+        "id": "context",
+        "label": "Context",
+        "question": "A reason to keep coming back",
+        "intro": "Sahl is an Egyptian app for paying household bills. It covers more than 50 services, including electricity, gas, water and mobile, and recharges prepaid cards over NFC.",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "The brief was to design a loyalty program that encourages people to keep using Sahl. The type of reward was open: cash back, points, discount vouchers or something else."
+          },
+          {
+            "type": "heading",
+            "text": "Questions that guided the design"
+          },
+          {
+            "type": "cards",
+            "columns": 3,
+            "items": [
+              {
+                "title": "Valuable",
+                "text": "How might we provide rewards that encourage frequent use of Sahl?"
+              },
+              {
+                "title": "Relevant",
+                "text": "How might we make the rewards useful for the people who earn them?"
+              },
+              {
+                "title": "Seamless",
+                "text": "How might we fit the program into the existing app?"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "role",
+        "label": "My role",
+        "question": "From research to prototype",
+        "intro": "I took on the challenge alone, from the first interviews to a high-fidelity prototype.",
+        "compact": true,
+        "blocks": [
+          {
+            "type": "cards",
+            "plain": true,
+            "contained": true,
+            "columns": 4,
+            "items": [
+              {
+                "title": "Research",
+                "text": "Reviewed existing loyalty programs and interviewed people who use Sahl."
+              },
+              {
+                "title": "Synthesis",
+                "text": "Grouped the interview notes in an affinity map, then set the strategy and success metrics."
+              },
+              {
+                "title": "Structure",
+                "text": "Sketched the ideas and mapped the user flow and information architecture."
+              },
+              {
+                "title": "UI and prototyping",
+                "text": "Designed two concepts in Arabic and connected the screens in Figma."
+              }
+            ]
+          },
+          {
+            "type": "callout",
+            "compact": true,
+            "label": "Limitations",
+            "text": "The plan covered six days, so usability testing did not fit. I interviewed only current Sahl users, not people who use other bill payment apps."
+          }
+        ]
+      },
+      {
+        "id": "discovery",
+        "label": "Discovery",
+        "question": "What makes a reward worth collecting?",
+        "intro": "I compared loyalty programs in Egypt, then ran 15-minute semi-structured interviews with Sahl users about paying bills and the programs they already belong to.",
+        "blocks": [
+          {
+            "type": "table",
+            "caption": "Loyalty programs I compared",
+            "columns": [
+              "Program",
+              "Type",
+              "Benefits",
+              "Open to"
+            ],
+            "rows": [
+              [
+                "Fawry",
+                "Discounts and vouchers",
+                "Wide range of merchants",
+                "All Fawry users"
+              ],
+              [
+                "Vodafone",
+                "Points",
+                "Cash back and a wide range of service providers",
+                "All users"
+              ],
+              [
+                "Etisalat More",
+                "Points",
+                "Wide range of service providers",
+                "Line customers only"
+              ],
+              [
+                "Orange Special",
+                "Points and tiers",
+                "Special discounts",
+                "First Class users"
+              ],
+              [
+                "My McDonald’s",
+                "Points",
+                "Discounts and free meals",
+                "Mobile app users"
+              ]
+            ]
+          },
+          {
+            "type": "heading",
+            "text": "What I heard in the interviews"
+          },
+          {
+            "type": "cards",
+            "columns": 2,
+            "items": [
+              {
+                "title": "Cash back came first",
+                "text": "Most participants preferred cash back they could use to pay their next bill."
+              },
+              {
+                "title": "Too much effort",
+                "text": "Collecting a large number of points before getting anything back put people off."
+              },
+              {
+                "title": "Rewards that don’t fit",
+                "text": "One participant never used their vouchers because all the brands were in Cairo and they lived in another city."
+              },
+              {
+                "title": "Simplicity is why they use Sahl",
+                "text": "People chose Sahl for its NFC recharge and because it is simple and intuitive."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "solution",
+        "label": "Solution",
+        "question": "Super Sahl: points that work like money",
+        "intro": "People earn points when they pay with Sahl, then choose what to do with them: turn them into cash back, buy a voucher or pay a bill directly.",
+        "blocks": [
+          {
+            "type": "heading",
+            "text": "Two ways to place it in the app"
+          },
+          {
+            "type": "paragraph",
+            "text": "Both concepts have a banner on the home screen. The first also adds a Super Sahl tab to the navigation bar. The second keeps the navigation people already know and adds an icon at the top of the home screen instead."
+          },
+          {
+            "type": "imageTabs",
+            "label": "From sketch to concept",
+            "tone": "surface",
+            "items": [
+              {
+                "label": "Entry points",
+                "image": {
+                  "src": "asset:sahl/sketch-entry.webp",
+                  "width": 1200,
+                  "height": 900,
+                  "alt": "Hand-drawn sketch of two home screens, one with an extra navigation tab and one with an icon at the top",
+                  "caption": "First sketch: option 1 adds a tab, option 2 keeps the navigation"
+                }
+              },
+              {
+                "label": "Points flow",
+                "image": {
+                  "src": "asset:sahl/sketch-screens.webp",
+                  "width": 1200,
+                  "height": 900,
+                  "alt": "Hand-drawn sketch linking the points page to cash back and vouchers",
+                  "caption": "From the points balance to cash back or vouchers"
+                }
+              },
+              {
+                "label": "Two concepts",
+                "image": {
+                  "src": "asset:sahl/concepts.webp",
+                  "width": 1200,
+                  "height": 900,
+                  "alt": "Two Sahl home screens, the left with a Super Sahl tab in the navigation bar and the right with a Super Sahl icon at the top",
+                  "caption": "Concept 1 with a new tab, and concept 2 with an icon"
+                }
+              }
+            ]
+          },
+          {
+            "type": "heading",
+            "text": "How each decision answers the research"
+          },
+          {
+            "type": "decisions",
+            "items": [
+              {
+                "title": "Easy to discover",
+                "problem": "A new program is easy to miss, and Sahl’s simplicity is part of why people use it.",
+                "decision": "I added a home banner, an icon marked as new and a short tutorial that points to it.",
+                "why": "People can find the program from the home screen while everything else stays in place.",
+                "image": {
+                  "src": "asset:sahl/ui-entry.webp",
+                  "width": 1200,
+                  "height": 900,
+                  "alt": "Sahl home screen with the Super Sahl banner and icon, beside the program page"
+                },
+                "tone": "ink"
+              },
+              {
+                "title": "Cash back or vouchers",
+                "problem": "Most participants wanted cash back, and others wanted different options.",
+                "decision": "The points page offers both, and the converter shows points and pounds side by side.",
+                "why": "People choose the reward that suits them and see what their points are worth.",
+                "image": {
+                  "src": "asset:sahl/ui-choice.webp",
+                  "width": 1200,
+                  "height": 900,
+                  "alt": "Points page offering cash back and vouchers, beside the cash back converter"
+                },
+                "tone": "ink"
+              },
+              {
+                "title": "Points at checkout",
+                "problem": "People wanted rewards they could use on their bills.",
+                "decision": "I added Super Sahl points to the existing payment methods. Converted cash back also appears in the Sahl balance.",
+                "why": "The reward can be used in the same place people already pay.",
+                "image": {
+                  "src": "asset:sahl/ui-pay.webp",
+                  "width": 1200,
+                  "height": 900,
+                  "alt": "Payment screen with Super Sahl points selected as the method, beside the Sahl balance"
+                },
+                "tone": "ink"
+              },
+              {
+                "title": "Easy to track",
+                "problem": "Points and vouchers give people more to keep track of.",
+                "decision": "I added a Super Sahl filter to the transaction history, and separated valid vouchers from expired ones.",
+                "why": "People can check their rewards without learning a new part of the app.",
+                "image": {
+                  "src": "asset:sahl/ui-history.webp",
+                  "width": 1200,
+                  "height": 900,
+                  "alt": "Transaction history with a Super Sahl filter, beside the list of valid and expired vouchers"
+                },
+                "tone": "ink"
+              }
+            ]
+          },
+          {
+            "type": "heading",
+            "text": "Where it sits in the app"
+          },
+          {
+            "type": "tree",
+            "label": "Super Sahl in Sahl’s information architecture",
+            "interactive": true,
+            "openFirstLevel": true,
+            "root": {
+              "label": "Sahl",
+              "children": [
+                {
+                  "label": "Home",
+                  "children": [
+                    {
+                      "label": "Super Sahl banner and icon"
+                    },
+                    {
+                      "label": "Quick payment"
+                    }
+                  ]
+                },
+                {
+                  "label": "Balance",
+                  "children": [
+                    {
+                      "label": "Balance"
+                    },
+                    {
+                      "label": "Transactions"
+                    }
+                  ]
+                },
+                {
+                  "label": "Account",
+                  "children": [
+                    {
+                      "label": "Super Sahl"
+                    },
+                    {
+                      "label": "My transactions"
+                    },
+                    {
+                      "label": "Payment methods"
+                    }
+                  ]
+                }
+              ]
+            },
+            "caption": "Concept 2, simplified. The main navigation keeps its three tabs."
+          }
+        ]
+      },
+      {
+        "id": "next",
+        "label": "Next steps",
+        "question": "What I would test next",
+        "intro": "This was a design challenge, so Super Sahl has not been launched or tested with users. These are the next steps I planned.",
+        "blocks": [
+          {
+            "type": "cards",
+            "columns": 2,
+            "items": [
+              {
+                "title": "Usability testing",
+                "text": "Can people join, convert points and use a voucher without help?"
+              },
+              {
+                "title": "Tree and A/B testing",
+                "text": "Which concept makes the program and its history easier to find?"
+              },
+              {
+                "title": "Wider research",
+                "text": "What do loyalty program users who are not on Sahl expect?"
+              },
+              {
+                "title": "Complete prototype",
+                "text": "Connect every screen and interaction in the program."
+              }
+            ]
+          },
+          {
+            "type": "heading",
+            "text": "How I would measure success"
+          },
+          {
+            "type": "cards",
+            "columns": 2,
+            "items": [
+              {
+                "title": "Conversion rate",
+                "text": "How many users join and take part in the program?"
+              },
+              {
+                "title": "Retention rate",
+                "text": "Do more users stay after the program starts?"
+              },
+              {
+                "title": "Frequency of use",
+                "text": "Do people make more transactions with Sahl?"
+              },
+              {
+                "title": "User satisfaction",
+                "text": "How do people rate the program in surveys and feedback?"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
     "slug": "project-three",
     "title": "Project name [ADD]",
     "summary": "[ADD one-line summary]",
